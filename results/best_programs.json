@@ -1,0 +1,18 @@
+{
+  "Baseline MLP": {
+    "seed": 2,
+    "program": "SUB(BLUR(SUB(SUB(SUB(MAX(0.64, CHK), EDGE(HST)), EDGE(EDGE(HST))), EDGE(MUL(VST, CHK)))), EDGE(SUB(BLUR(HST), EDGE(HST))))",
+    "english": "(the blur of (((((a constant 0.64 pixel-wise max with a checkerboard pattern) minus the edge map of (horizontal stripes)) minus the edge map of (the edge map of (horizontal stripes))) minus the edge map of ((vertical stripes times a checkerboard pattern)))) minus the edge map of ((the blur of (horizontal stripes) minus the edge map of (horizontal stripes))))",
+    "size": 23,
+    "depth": 6,
+    "train_asr": 0.9
+  },
+  "Soft-voting ensemble": {
+    "seed": 3,
+    "program": "SUB(INV(EDGE(EDGE(EDGE(VST)))), BLUR(EDGE(SHARP(SHARP(HST)))))",
+    "english": "(the inverse (1 - ...) of (the edge map of (the edge map of (the edge map of (vertical stripes)))) minus the blur of (the edge map of (the sharpened version of (the sharpened version of (horizontal stripes)))))",
+    "size": 11,
+    "depth": 5,
+    "train_asr": 0.6
+  }
+}

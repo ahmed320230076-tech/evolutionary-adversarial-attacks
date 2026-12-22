@@ -1,0 +1,14 @@
+target,a,b,n,asr_a,asr_b,only_a,only_b,p_value
+Baseline MLP,GA,Two-phase GA,100,0.85,1,0,15,6.103515625e-05
+Baseline MLP,GA,Random-sign,100,0.85,0.93,1,9,0.021484375
+Baseline MLP,GA,SimBA,100,0.85,1,0,15,6.103515625e-05
+Baseline MLP,GA,GP,100,0.85,0.86,10,11,1
+Soft-voting ensemble,GA,Two-phase GA,100,0.99,0.98,1,0,1
+Soft-voting ensemble,GA,Random-sign,100,0.99,0.68,31,0,9.313225746e-10
+Soft-voting ensemble,GA,SimBA,100,0.99,0.99,0,0,1
+Soft-voting ensemble,GA,GP,100,0.99,0.54,45,0,5.684341886e-14
+both,GA on Baseline MLP,GA on Soft-voting ensemble,100,0.85,0.99,0,14,0.0001220703125
+both,Two-phase GA on Baseline MLP,Two-phase GA on Soft-voting ensemble,100,1,0.98,2,0,0.5
+both,Random-sign on Baseline MLP,Random-sign on Soft-voting ensemble,100,0.93,0.68,25,0,5.960464478e-08
+both,SimBA on Baseline MLP,SimBA on Soft-voting ensemble,100,1,0.99,1,0,1
+both,GP on Baseline MLP,GP on Soft-voting ensemble,100,0.86,0.54,32,0,4.656612873e-10

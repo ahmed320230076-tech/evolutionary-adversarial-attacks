@@ -1,0 +1,11 @@
+target,seed,train_fitness,train_asr,test_asr,size,depth,evolution_queries,chosen
+Baseline MLP,1,-0.1389109995,0.6833333333,0.39,8,5,86340,0
+Baseline MLP,2,-0.6418929724,0.9,0.86,23,6,144000,1
+Baseline MLP,3,-0.6160546349,0.8666666667,0.86,6,5,78840,0
+Baseline MLP,4,-0.1200825451,0.6833333333,0.39,3,2,54600,0
+Baseline MLP,5,-0.2074220642,0.7,0.54,8,4,96000,0
+Soft-voting ensemble,1,0.1562508973,0.4,0.29,8,4,82920,0
+Soft-voting ensemble,2,0.3004770898,0.2166666667,0.14,13,4,69540,0
+Soft-voting ensemble,3,0.05336751991,0.6,0.54,11,5,131760,1
+Soft-voting ensemble,4,0.2965282395,0.2,0.15,9,5,102720,0
+Soft-voting ensemble,5,0.3483665501,0.1166666667,0.04,3,2,53700,0

@@ -1,0 +1,121 @@
+adversarial_set,model,accuracy
+Clean,Baseline MLP,1
+Clean,SVM,1
+Clean,kNN,1
+Clean,RF,0.99
+Clean,LogReg,0.98
+Clean,MLP2,1
+Clean,Soft-voting ensemble,1
+Clean,Hard-voting ensemble,1
+Random +-eps noise (no target),Baseline MLP,0.84
+Random +-eps noise (no target),SVM,0.99
+Random +-eps noise (no target),kNN,0.98
+Random +-eps noise (no target),RF,0.78
+Random +-eps noise (no target),LogReg,0.92
+Random +-eps noise (no target),MLP2,0.88
+Random +-eps noise (no target),Soft-voting ensemble,0.97
+Random +-eps noise (no target),Hard-voting ensemble,0.96
+GA -> Baseline MLP,Baseline MLP,0.15
+GA -> Baseline MLP,SVM,0.98
+GA -> Baseline MLP,kNN,1
+GA -> Baseline MLP,RF,0.82
+GA -> Baseline MLP,LogReg,0.87
+GA -> Baseline MLP,MLP2,0.83
+GA -> Baseline MLP,Soft-voting ensemble,0.99
+GA -> Baseline MLP,Hard-voting ensemble,0.98
+GA -> SVM,Baseline MLP,0.5
+GA -> SVM,SVM,0.59
+GA -> SVM,kNN,0.96
+GA -> SVM,RF,0.53
+GA -> SVM,LogReg,0.64
+GA -> SVM,MLP2,0.54
+GA -> SVM,Soft-voting ensemble,0.81
+GA -> SVM,Hard-voting ensemble,0.76
+GA -> kNN,Baseline MLP,0.93
+GA -> kNN,SVM,0.97
+GA -> kNN,kNN,0.7
+GA -> kNN,RF,0.91
+GA -> kNN,LogReg,0.91
+GA -> kNN,MLP2,0.93
+GA -> kNN,Soft-voting ensemble,0.94
+GA -> kNN,Hard-voting ensemble,0.92
+GA -> RF,Baseline MLP,0.98
+GA -> RF,SVM,1
+GA -> RF,kNN,1
+GA -> RF,RF,0
+GA -> RF,LogReg,0.94
+GA -> RF,MLP2,0.96
+GA -> RF,Soft-voting ensemble,1
+GA -> RF,Hard-voting ensemble,0.98
+GA -> LogReg,Baseline MLP,0.46
+GA -> LogReg,SVM,0.96
+GA -> LogReg,kNN,0.99
+GA -> LogReg,RF,0.68
+GA -> LogReg,LogReg,0
+GA -> LogReg,MLP2,0.6
+GA -> LogReg,Soft-voting ensemble,1
+GA -> LogReg,Hard-voting ensemble,0.82
+GA -> MLP2,Baseline MLP,0.66
+GA -> MLP2,SVM,0.96
+GA -> MLP2,kNN,1
+GA -> MLP2,RF,0.8
+GA -> MLP2,LogReg,0.82
+GA -> MLP2,MLP2,0.2
+GA -> MLP2,Soft-voting ensemble,1
+GA -> MLP2,Hard-voting ensemble,0.89
+GA -> Soft-voting ensemble,Baseline MLP,0.09
+GA -> Soft-voting ensemble,SVM,0.64
+GA -> Soft-voting ensemble,kNN,0.94
+GA -> Soft-voting ensemble,RF,0.26
+GA -> Soft-voting ensemble,LogReg,0.29
+GA -> Soft-voting ensemble,MLP2,0.03
+GA -> Soft-voting ensemble,Soft-voting ensemble,0.01
+GA -> Soft-voting ensemble,Hard-voting ensemble,0.27
+Random-sign -> Baseline MLP,Baseline MLP,0.07
+Random-sign -> Baseline MLP,SVM,0.8
+Random-sign -> Baseline MLP,kNN,0.94
+Random-sign -> Baseline MLP,RF,0.58
+Random-sign -> Baseline MLP,LogReg,0.64
+Random-sign -> Baseline MLP,MLP2,0.42
+Random-sign -> Baseline MLP,Soft-voting ensemble,0.74
+Random-sign -> Baseline MLP,Hard-voting ensemble,0.73
+Random-sign -> Soft-voting ensemble,Baseline MLP,0.37
+Random-sign -> Soft-voting ensemble,SVM,0.56
+Random-sign -> Soft-voting ensemble,kNN,0.88
+Random-sign -> Soft-voting ensemble,RF,0.46
+Random-sign -> Soft-voting ensemble,LogReg,0.48
+Random-sign -> Soft-voting ensemble,MLP2,0.34
+Random-sign -> Soft-voting ensemble,Soft-voting ensemble,0.32
+Random-sign -> Soft-voting ensemble,Hard-voting ensemble,0.4
+SimBA -> Baseline MLP,Baseline MLP,0
+SimBA -> Baseline MLP,SVM,0.97
+SimBA -> Baseline MLP,kNN,1
+SimBA -> Baseline MLP,RF,0.84
+SimBA -> Baseline MLP,LogReg,0.84
+SimBA -> Baseline MLP,MLP2,0.61
+SimBA -> Baseline MLP,Soft-voting ensemble,1
+SimBA -> Baseline MLP,Hard-voting ensemble,0.95
+SimBA -> Soft-voting ensemble,Baseline MLP,0.07
+SimBA -> Soft-voting ensemble,SVM,0.48
+SimBA -> Soft-voting ensemble,kNN,0.92
+SimBA -> Soft-voting ensemble,RF,0.35
+SimBA -> Soft-voting ensemble,LogReg,0.19
+SimBA -> Soft-voting ensemble,MLP2,0.03
+SimBA -> Soft-voting ensemble,Soft-voting ensemble,0.01
+SimBA -> Soft-voting ensemble,Hard-voting ensemble,0.24
+GP -> Baseline MLP,Baseline MLP,0.14
+GP -> Baseline MLP,SVM,0.61
+GP -> Baseline MLP,kNN,0.92
+GP -> Baseline MLP,RF,0.44
+GP -> Baseline MLP,LogReg,0.38
+GP -> Baseline MLP,MLP2,0.16
+GP -> Baseline MLP,Soft-voting ensemble,0.48
+GP -> Baseline MLP,Hard-voting ensemble,0.46
+GP -> Soft-voting ensemble,Baseline MLP,0.15
+GP -> Soft-voting ensemble,SVM,0.57
+GP -> Soft-voting ensemble,kNN,0.92
+GP -> Soft-voting ensemble,RF,0.4
+GP -> Soft-voting ensemble,LogReg,0.44
+GP -> Soft-voting ensemble,MLP2,0.19
+GP -> Soft-voting ensemble,Soft-voting ensemble,0.46
+GP -> Soft-voting ensemble,Hard-voting ensemble,0.45

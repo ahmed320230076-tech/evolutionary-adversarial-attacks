@@ -1,0 +1,10 @@
+{
+  "python": "3.13.1",
+  "numpy": "2.5.5",
+  "scikit-learn": "1.10.0",
+  "pandas": "3.1.2",
+  "matplotlib": "3.11.2",
+  "os": "Windows",
+  "cpu": "11th Gen Intel(R) Core(TM) i5-1135G7 @ 2.40GHz",
+  "blas_threads": 1
+}

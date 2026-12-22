@@ -1,0 +1,2601 @@
+attack,target,seed,image,clean_correct,success,queries,first_success_query,l2,linf
+GA,kNN,0,0,True,1,1800,200,0.630696719,0.2048198364
+GA,kNN,0,1,True,0,1830,-1,,
+GA,kNN,0,2,True,0,1830,-1,,
+GA,kNN,0,3,True,0,1830,-1,,
+GA,kNN,0,4,True,1,750,259,0.8318930416,0.25
+GA,kNN,0,5,True,0,1830,-1,,
+GA,kNN,0,6,True,0,1830,-1,,
+GA,kNN,0,7,True,0,1830,-1,,
+GA,kNN,0,8,True,0,1830,-1,,
+GA,kNN,0,9,True,1,1830,377,0.6898870097,0.25
+GA,kNN,0,10,True,0,1830,-1,,
+GA,kNN,0,11,True,0,1830,-1,,
+GA,kNN,0,12,True,1,1830,96,0.4526680633,0.1943458985
+GA,kNN,0,13,True,0,1830,-1,,
+GA,kNN,0,14,True,0,1830,-1,,
+GA,kNN,0,15,True,1,1830,283,0.6395311953,0.2265955715
+GA,kNN,0,16,True,0,1830,-1,,
+GA,kNN,0,17,True,0,1830,-1,,
+GA,kNN,0,18,True,1,1830,165,0.4369066654,0.1885699434
+GA,kNN,0,19,True,0,1830,-1,,
+GA,kNN,0,20,True,1,1410,72,0.5381988827,0.2157431055
+GA,kNN,0,21,True,1,1440,257,0.5937274802,0.25
+GA,kNN,0,22,True,0,1830,-1,,
+GA,kNN,0,23,True,0,1830,-1,,
+GA,kNN,0,24,True,0,1830,-1,,
+GA,kNN,0,25,True,0,1830,-1,,
+GA,kNN,0,26,True,1,540,221,0.9430686927,0.25
+GA,kNN,0,27,True,0,1830,-1,,
+GA,kNN,0,28,True,1,1830,517,0.7113760705,0.25
+GA,kNN,0,29,True,0,1830,-1,,
+GA,kNN,0,30,True,0,1830,-1,,
+GA,kNN,0,31,True,0,1830,-1,,
+GA,kNN,0,32,True,0,1830,-1,,
+GA,kNN,0,33,True,0,1830,-1,,
+GA,kNN,0,34,True,0,1830,-1,,
+GA,kNN,0,35,True,0,1830,-1,,
+GA,kNN,0,36,True,0,1830,-1,,
+GA,kNN,0,37,True,1,1590,426,0.9146191822,0.25
+GA,kNN,0,38,True,0,1830,-1,,
+GA,kNN,0,39,True,0,1830,-1,,
+GA,kNN,0,40,True,1,1830,2,0.2593777312,0.1135702561
+GA,kNN,0,41,True,0,1830,-1,,
+GA,kNN,0,42,True,1,1830,106,0.6109864399,0.25
+GA,kNN,0,43,True,0,1830,-1,,
+GA,kNN,0,44,True,0,1830,-1,,
+GA,kNN,0,45,True,1,1260,71,0.4473465256,0.2076982757
+GA,kNN,0,46,True,1,1830,29,0.4756101108,0.2006823205
+GA,kNN,0,47,True,0,1830,-1,,
+GA,kNN,0,48,True,1,1830,11,0.2220274769,0.07514061617
+GA,kNN,0,49,True,1,1590,34,0.3900777999,0.1579365673
+GA,kNN,0,50,True,0,1830,-1,,
+GA,kNN,0,51,True,1,1830,198,0.5365955136,0.25
+GA,kNN,0,52,True,0,1830,-1,,
+GA,kNN,0,53,True,0,1830,-1,,
+GA,kNN,0,54,True,0,1830,-1,,
+GA,kNN,0,55,True,0,1830,-1,,
+GA,kNN,0,56,True,0,1830,-1,,
+GA,kNN,0,57,True,1,1830,1002,0.8113362641,0.25
+GA,kNN,0,58,True,0,1830,-1,,
+GA,kNN,0,59,True,0,1830,-1,,
+GA,kNN,0,60,True,0,1830,-1,,
+GA,kNN,0,61,True,1,1830,528,0.7979413276,0.25
+GA,kNN,0,62,True,0,1830,-1,,
+GA,kNN,0,63,True,0,1830,-1,,
+GA,kNN,0,64,True,0,1830,-1,,
+GA,kNN,0,65,True,1,1830,187,0.453191014,0.2180296325
+GA,kNN,0,66,True,0,1830,-1,,
+GA,kNN,0,67,True,0,1830,-1,,
+GA,kNN,0,68,True,0,1830,-1,,
+GA,kNN,0,69,True,0,1830,-1,,
+GA,kNN,0,70,True,0,1830,-1,,
+GA,kNN,0,71,True,0,1830,-1,,
+GA,kNN,0,72,True,0,1830,-1,,
+GA,kNN,0,73,True,0,1830,-1,,
+GA,kNN,0,74,True,1,1830,517,0.7428036169,0.25
+GA,kNN,0,75,True,0,1830,-1,,
+GA,kNN,0,76,True,1,1830,400,0.8434980976,0.25
+GA,kNN,0,77,True,1,1830,464,0.6596509113,0.25
+GA,kNN,0,78,True,0,1830,-1,,
+GA,kNN,0,79,True,0,1830,-1,,
+GA,kNN,0,80,True,1,1830,115,0.5477389785,0.25
+GA,kNN,0,81,True,0,1830,-1,,
+GA,kNN,0,82,True,1,1830,10,0.2688039604,0.1089355908
+GA,kNN,0,83,True,0,1830,-1,,
+GA,kNN,0,84,True,0,1830,-1,,
+GA,kNN,0,85,True,1,1710,548,0.7261338516,0.25
+GA,kNN,0,86,True,0,1830,-1,,
+GA,kNN,0,87,True,0,1830,-1,,
+GA,kNN,0,88,True,0,1830,-1,,
+GA,kNN,0,89,True,1,1830,133,0.5364766534,0.2149348214
+GA,kNN,0,90,True,1,1830,490,0.6892646994,0.25
+GA,kNN,0,91,True,0,1830,-1,,
+GA,kNN,0,92,True,0,1830,-1,,
+GA,kNN,0,93,True,0,1830,-1,,
+GA,kNN,0,94,True,1,1410,623,1.011281312,0.25
+GA,kNN,0,95,True,0,1830,-1,,
+GA,kNN,0,96,True,0,1830,-1,,
+GA,kNN,0,97,True,0,1830,-1,,
+GA,kNN,0,98,True,0,1830,-1,,
+GA,kNN,0,99,True,0,1830,-1,,
+GA,kNN,1,0,True,1,1830,160,0.6425383046,0.25
+GA,kNN,1,1,True,0,1830,-1,,
+GA,kNN,1,2,True,0,1830,-1,,
+GA,kNN,1,3,True,0,1830,-1,,
+GA,kNN,1,4,True,0,1830,-1,,
+GA,kNN,1,5,True,0,1830,-1,,
+GA,kNN,1,6,True,0,1830,-1,,
+GA,kNN,1,7,True,0,1830,-1,,
+GA,kNN,1,8,True,0,1830,-1,,
+GA,kNN,1,9,True,0,1830,-1,,
+GA,kNN,1,10,True,0,1830,-1,,
+GA,kNN,1,11,True,0,1830,-1,,
+GA,kNN,1,12,True,1,1830,90,0.4399440038,0.2163854975
+GA,kNN,1,13,True,1,1830,417,0.7376039641,0.25
+GA,kNN,1,14,True,0,1830,-1,,
+GA,kNN,1,15,True,1,1830,260,0.6418583062,0.25
+GA,kNN,1,16,True,0,1830,-1,,
+GA,kNN,1,17,True,0,1830,-1,,
+GA,kNN,1,18,True,1,1770,169,0.4740910407,0.1772764295
+GA,kNN,1,19,True,0,1830,-1,,
+GA,kNN,1,20,True,1,1680,44,0.4786384662,0.1875
+GA,kNN,1,21,True,1,1590,384,0.5581212466,0.2208278588
+GA,kNN,1,22,True,0,1830,-1,,
+GA,kNN,1,23,True,0,1830,-1,,
+GA,kNN,1,24,True,0,1830,-1,,
+GA,kNN,1,25,True,0,1830,-1,,
+GA,kNN,1,26,True,1,1830,1194,0.9083498438,0.25
+GA,kNN,1,27,True,0,1830,-1,,
+GA,kNN,1,28,True,1,1830,538,0.7060751133,0.25
+GA,kNN,1,29,True,0,1830,-1,,
+GA,kNN,1,30,True,0,1830,-1,,
+GA,kNN,1,31,True,0,1830,-1,,
+GA,kNN,1,32,True,0,1830,-1,,
+GA,kNN,1,33,True,0,1830,-1,,
+GA,kNN,1,34,True,0,1830,-1,,
+GA,kNN,1,35,True,1,1710,1017,0.8307827408,0.25
+GA,kNN,1,36,True,0,1830,-1,,
+GA,kNN,1,37,True,1,1410,358,0.8683437025,0.25
+GA,kNN,1,38,True,0,1830,-1,,
+GA,kNN,1,39,True,0,1830,-1,,
+GA,kNN,1,40,True,1,1140,3,0.3534080354,0.1368529688
+GA,kNN,1,41,True,0,1830,-1,,
+GA,kNN,1,42,True,1,1830,215,0.6129688998,0.25
+GA,kNN,1,43,True,0,1830,-1,,
+GA,kNN,1,44,True,0,1830,-1,,
+GA,kNN,1,45,True,1,1620,2,0.3872836183,0.1416829067
+GA,kNN,1,46,True,1,1830,6,0.4933191045,0.2063288873
+GA,kNN,1,47,True,0,1830,-1,,
+GA,kNN,1,48,True,1,1830,7,0.2746872039,0.08222751003
+GA,kNN,1,49,True,1,1830,14,0.4068835805,0.145467694
+GA,kNN,1,50,True,0,1830,-1,,
+GA,kNN,1,51,True,1,900,68,0.6453907384,0.2172245733
+GA,kNN,1,52,True,0,1830,-1,,
+GA,kNN,1,53,True,0,1830,-1,,
+GA,kNN,1,54,True,0,1830,-1,,
+GA,kNN,1,55,True,0,1830,-1,,
+GA,kNN,1,56,True,0,1830,-1,,
+GA,kNN,1,57,True,0,1830,-1,,
+GA,kNN,1,58,True,1,1830,427,0.6858389177,0.25
+GA,kNN,1,59,True,1,1830,732,0.7416591659,0.25
+GA,kNN,1,60,True,0,1830,-1,,
+GA,kNN,1,61,True,1,1830,395,0.8017721124,0.25
+GA,kNN,1,62,True,0,1830,-1,,
+GA,kNN,1,63,True,0,1830,-1,,
+GA,kNN,1,64,True,0,1830,-1,,
+GA,kNN,1,65,True,1,1830,53,0.4605317805,0.1567880918
+GA,kNN,1,66,True,0,1830,-1,,
+GA,kNN,1,67,True,0,1830,-1,,
+GA,kNN,1,68,True,0,1830,-1,,
+GA,kNN,1,69,True,0,1830,-1,,
+GA,kNN,1,70,True,0,1830,-1,,
+GA,kNN,1,71,True,0,1830,-1,,
+GA,kNN,1,72,True,0,1830,-1,,
+GA,kNN,1,73,True,0,1830,-1,,
+GA,kNN,1,74,True,1,1830,330,0.6680746134,0.25
+GA,kNN,1,75,True,0,1830,-1,,
+GA,kNN,1,76,True,1,1800,243,0.6033131453,0.25
+GA,kNN,1,77,True,1,1830,485,0.6236746031,0.25
+GA,kNN,1,78,True,0,1830,-1,,
+GA,kNN,1,79,True,0,1830,-1,,
+GA,kNN,1,80,True,1,1830,770,0.656300675,0.25
+GA,kNN,1,81,True,0,1830,-1,,
+GA,kNN,1,82,True,1,1830,2,0.2469637301,0.125
+GA,kNN,1,83,True,0,1830,-1,,
+GA,kNN,1,84,True,0,1830,-1,,
+GA,kNN,1,85,True,1,1830,191,0.7740905439,0.25
+GA,kNN,1,86,True,0,1830,-1,,
+GA,kNN,1,87,True,0,1830,-1,,
+GA,kNN,1,88,True,0,1830,-1,,
+GA,kNN,1,89,True,1,1830,64,0.5183443555,0.1951561222
+GA,kNN,1,90,True,1,1830,1066,0.7802092233,0.25
+GA,kNN,1,91,True,0,1830,-1,,
+GA,kNN,1,92,True,0,1830,-1,,
+GA,kNN,1,93,True,1,1710,305,0.6764928693,0.25
+GA,kNN,1,94,True,1,1830,773,1.00653353,0.25
+GA,kNN,1,95,True,0,1830,-1,,
+GA,kNN,1,96,True,0,1830,-1,,
+GA,kNN,1,97,True,0,1830,-1,,
+GA,kNN,1,98,True,0,1830,-1,,
+GA,kNN,1,99,True,1,1830,833,0.9396024324,0.25
+GA,kNN,2,0,True,1,1830,290,0.6337649986,0.25
+GA,kNN,2,1,True,0,1830,-1,,
+GA,kNN,2,2,True,0,1830,-1,,
+GA,kNN,2,3,True,0,1830,-1,,
+GA,kNN,2,4,True,0,1830,-1,,
+GA,kNN,2,5,True,0,1830,-1,,
+GA,kNN,2,6,True,0,1830,-1,,
+GA,kNN,2,7,True,0,1830,-1,,
+GA,kNN,2,8,True,0,1830,-1,,
+GA,kNN,2,9,True,0,1830,-1,,
+GA,kNN,2,10,True,0,1830,-1,,
+GA,kNN,2,11,True,0,1830,-1,,
+GA,kNN,2,12,True,1,1830,102,0.4668843462,0.2297586331
+GA,kNN,2,13,True,0,1830,-1,,
+GA,kNN,2,14,True,0,1830,-1,,
+GA,kNN,2,15,True,1,1830,245,0.5973476456,0.25
+GA,kNN,2,16,True,0,1830,-1,,
+GA,kNN,2,17,True,0,1830,-1,,
+GA,kNN,2,18,True,1,1320,15,0.5759202055,0.2088949772
+GA,kNN,2,19,True,0,1830,-1,,
+GA,kNN,2,20,True,1,1830,45,0.4209321393,0.1898212165
+GA,kNN,2,21,True,1,1830,613,0.5938659773,0.2038478951
+GA,kNN,2,22,True,0,1830,-1,,
+GA,kNN,2,23,True,0,1830,-1,,
+GA,kNN,2,24,True,0,1830,-1,,
+GA,kNN,2,25,True,0,1830,-1,,
+GA,kNN,2,26,True,0,1830,-1,,
+GA,kNN,2,27,True,0,1830,-1,,
+GA,kNN,2,28,True,1,1830,382,0.7206975711,0.25
+GA,kNN,2,29,True,0,1830,-1,,
+GA,kNN,2,30,True,0,1830,-1,,
+GA,kNN,2,31,True,0,1830,-1,,
+GA,kNN,2,32,True,0,1830,-1,,
+GA,kNN,2,33,True,0,1830,-1,,
+GA,kNN,2,34,True,0,1830,-1,,
+GA,kNN,2,35,True,0,1830,-1,,
+GA,kNN,2,36,True,0,1830,-1,,
+GA,kNN,2,37,True,1,1830,945,0.9225654731,0.25
+GA,kNN,2,38,True,0,1830,-1,,
+GA,kNN,2,39,True,0,1830,-1,,
+GA,kNN,2,40,True,1,1830,2,0.263230276,0.125
+GA,kNN,2,41,True,0,1830,-1,,
+GA,kNN,2,42,True,1,1830,345,0.5950457199,0.25
+GA,kNN,2,43,True,0,1830,-1,,
+GA,kNN,2,44,True,0,1830,-1,,
+GA,kNN,2,45,True,1,1200,10,0.4526150162,0.1759059909
+GA,kNN,2,46,True,1,1830,60,0.4762789088,0.1809790016
+GA,kNN,2,47,True,0,1830,-1,,
+GA,kNN,2,48,True,1,1830,4,0.2390809419,0.125
+GA,kNN,2,49,True,1,1830,85,0.4329412457,0.170904728
+GA,kNN,2,50,True,0,1830,-1,,
+GA,kNN,2,51,True,1,1830,86,0.5004876178,0.2287470135
+GA,kNN,2,52,True,0,1830,-1,,
+GA,kNN,2,53,True,0,1830,-1,,
+GA,kNN,2,54,True,0,1830,-1,,
+GA,kNN,2,55,True,0,1830,-1,,
+GA,kNN,2,56,True,0,1830,-1,,
+GA,kNN,2,57,True,0,1830,-1,,
+GA,kNN,2,58,True,0,1830,-1,,
+GA,kNN,2,59,True,0,1830,-1,,
+GA,kNN,2,60,True,0,1830,-1,,
+GA,kNN,2,61,True,1,1620,375,0.793901957,0.25
+GA,kNN,2,62,True,0,1830,-1,,
+GA,kNN,2,63,True,0,1830,-1,,
+GA,kNN,2,64,True,0,1830,-1,,
+GA,kNN,2,65,True,1,1830,68,0.5230104992,0.1747178681
+GA,kNN,2,66,True,0,1830,-1,,
+GA,kNN,2,67,True,0,1830,-1,,
+GA,kNN,2,68,True,0,1830,-1,,
+GA,kNN,2,69,True,0,1830,-1,,
+GA,kNN,2,70,True,0,1830,-1,,
+GA,kNN,2,71,True,0,1830,-1,,
+GA,kNN,2,72,True,0,1830,-1,,
+GA,kNN,2,73,True,0,1830,-1,,
+GA,kNN,2,74,True,0,1830,-1,,
+GA,kNN,2,75,True,0,1830,-1,,
+GA,kNN,2,76,True,1,1830,680,0.6584767338,0.25
+GA,kNN,2,77,True,0,1830,-1,,
+GA,kNN,2,78,True,0,1830,-1,,
+GA,kNN,2,79,True,0,1830,-1,,
+GA,kNN,2,80,True,1,1830,1173,0.7748915872,0.25
+GA,kNN,2,81,True,1,1830,950,1.022648987,0.25
+GA,kNN,2,82,True,1,1830,10,0.2449818548,0.09115837706
+GA,kNN,2,83,True,0,1830,-1,,
+GA,kNN,2,84,True,0,1830,-1,,
+GA,kNN,2,85,True,1,1830,779,0.84000682,0.25
+GA,kNN,2,86,True,0,1830,-1,,
+GA,kNN,2,87,True,0,1830,-1,,
+GA,kNN,2,88,True,0,1830,-1,,
+GA,kNN,2,89,True,1,1560,19,0.5876480361,0.2319936295
+GA,kNN,2,90,True,1,1830,696,0.7649467957,0.25
+GA,kNN,2,91,True,0,1830,-1,,
+GA,kNN,2,92,True,0,1830,-1,,
+GA,kNN,2,93,True,1,1830,428,0.6281925487,0.2248029978
+GA,kNN,2,94,True,1,1620,565,1.021094907,0.25
+GA,kNN,2,95,True,0,1830,-1,,
+GA,kNN,2,96,True,0,1830,-1,,
+GA,kNN,2,97,True,0,1830,-1,,
+GA,kNN,2,98,True,0,1830,-1,,
+GA,kNN,2,99,True,0,1830,-1,,
+GA,kNN,3,0,True,1,1830,522,0.6700985631,0.25
+GA,kNN,3,1,True,0,1830,-1,,
+GA,kNN,3,2,True,0,1830,-1,,
+GA,kNN,3,3,True,0,1830,-1,,
+GA,kNN,3,4,True,0,1830,-1,,
+GA,kNN,3,5,True,0,1830,-1,,
+GA,kNN,3,6,True,0,1830,-1,,
+GA,kNN,3,7,True,0,1830,-1,,
+GA,kNN,3,8,True,0,1830,-1,,
+GA,kNN,3,9,True,0,1830,-1,,
+GA,kNN,3,10,True,0,1830,-1,,
+GA,kNN,3,11,True,0,1830,-1,,
+GA,kNN,3,12,True,1,1830,33,0.4637212752,0.2123419015
+GA,kNN,3,13,True,1,1830,135,0.6842772638,0.25
+GA,kNN,3,14,True,0,1830,-1,,
+GA,kNN,3,15,True,1,1830,247,0.6417209951,0.25
+GA,kNN,3,16,True,0,1830,-1,,
+GA,kNN,3,17,True,0,1830,-1,,
+GA,kNN,3,18,True,1,1110,35,0.4779227332,0.1712963417
+GA,kNN,3,19,True,0,1830,-1,,
+GA,kNN,3,20,True,1,1590,45,0.5127029355,0.1875
+GA,kNN,3,21,True,1,1800,275,0.5704478345,0.1994990021
+GA,kNN,3,22,True,0,1830,-1,,
+GA,kNN,3,23,True,0,1830,-1,,
+GA,kNN,3,24,True,0,1830,-1,,
+GA,kNN,3,25,True,0,1830,-1,,
+GA,kNN,3,26,True,1,1650,530,0.7558418087,0.25
+GA,kNN,3,27,True,0,1830,-1,,
+GA,kNN,3,28,True,1,1680,467,0.7036985212,0.25
+GA,kNN,3,29,True,0,1830,-1,,
+GA,kNN,3,30,True,0,1830,-1,,
+GA,kNN,3,31,True,0,1830,-1,,
+GA,kNN,3,32,True,0,1830,-1,,
+GA,kNN,3,33,True,0,1830,-1,,
+GA,kNN,3,34,True,0,1830,-1,,
+GA,kNN,3,35,True,1,1830,509,0.67996258,0.25
+GA,kNN,3,36,True,0,1830,-1,,
+GA,kNN,3,37,True,1,1830,704,0.9442845296,0.25
+GA,kNN,3,38,True,0,1830,-1,,
+GA,kNN,3,39,True,0,1830,-1,,
+GA,kNN,3,40,True,1,1830,3,0.2187084145,0.08611543324
+GA,kNN,3,41,True,0,1830,-1,,
+GA,kNN,3,42,True,1,1140,289,0.7087361576,0.236552078
+GA,kNN,3,43,True,0,1830,-1,,
+GA,kNN,3,44,True,0,1830,-1,,
+GA,kNN,3,45,True,1,1830,7,0.3353722957,0.131536159
+GA,kNN,3,46,True,1,1830,94,0.4377503345,0.173837525
+GA,kNN,3,47,True,0,1830,-1,,
+GA,kNN,3,48,True,1,1830,5,0.2414348943,0.08143660964
+GA,kNN,3,49,True,1,1650,19,0.4654037925,0.2184242081
+GA,kNN,3,50,True,0,1830,-1,,
+GA,kNN,3,51,True,1,1200,142,0.6139759627,0.25
+GA,kNN,3,52,True,0,1830,-1,,
+GA,kNN,3,53,True,0,1830,-1,,
+GA,kNN,3,54,True,0,1830,-1,,
+GA,kNN,3,55,True,0,1830,-1,,
+GA,kNN,3,56,True,0,1830,-1,,
+GA,kNN,3,57,True,0,1830,-1,,
+GA,kNN,3,58,True,1,1080,224,0.8047347735,0.25
+GA,kNN,3,59,True,0,1830,-1,,
+GA,kNN,3,60,True,0,1830,-1,,
+GA,kNN,3,61,True,1,1650,269,0.8040788914,0.25
+GA,kNN,3,62,True,0,1830,-1,,
+GA,kNN,3,63,True,0,1830,-1,,
+GA,kNN,3,64,True,1,1830,1520,1.089219121,0.25
+GA,kNN,3,65,True,1,1260,100,0.4336261695,0.2042075802
+GA,kNN,3,66,True,0,1830,-1,,
+GA,kNN,3,67,True,0,1830,-1,,
+GA,kNN,3,68,True,0,1830,-1,,
+GA,kNN,3,69,True,0,1830,-1,,
+GA,kNN,3,70,True,0,1830,-1,,
+GA,kNN,3,71,True,0,1830,-1,,
+GA,kNN,3,72,True,0,1830,-1,,
+GA,kNN,3,73,True,0,1830,-1,,
+GA,kNN,3,74,True,1,1830,365,0.749975757,0.25
+GA,kNN,3,75,True,0,1830,-1,,
+GA,kNN,3,76,True,0,1830,-1,,
+GA,kNN,3,77,True,1,1830,439,0.7011977187,0.25
+GA,kNN,3,78,True,0,1830,-1,,
+GA,kNN,3,79,True,0,1830,-1,,
+GA,kNN,3,80,True,1,1830,304,0.6038679427,0.2457851237
+GA,kNN,3,81,True,1,1830,847,1.022451773,0.25
+GA,kNN,3,82,True,1,1590,20,0.2853103921,0.125
+GA,kNN,3,83,True,0,1830,-1,,
+GA,kNN,3,84,True,0,1830,-1,,
+GA,kNN,3,85,True,1,1830,649,0.8326602901,0.25
+GA,kNN,3,86,True,0,1830,-1,,
+GA,kNN,3,87,True,0,1830,-1,,
+GA,kNN,3,88,True,0,1830,-1,,
+GA,kNN,3,89,True,1,1830,170,0.5363956938,0.1741224781
+GA,kNN,3,90,True,1,1830,496,0.6524243342,0.25
+GA,kNN,3,91,True,0,1830,-1,,
+GA,kNN,3,92,True,0,1830,-1,,
+GA,kNN,3,93,True,0,1830,-1,,
+GA,kNN,3,94,True,1,1830,711,1.021001926,0.25
+GA,kNN,3,95,True,0,1830,-1,,
+GA,kNN,3,96,True,0,1830,-1,,
+GA,kNN,3,97,True,0,1830,-1,,
+GA,kNN,3,98,True,0,1830,-1,,
+GA,kNN,3,99,True,0,1830,-1,,
+GA,kNN,4,0,True,1,1230,67,0.6334279592,0.1711709442
+GA,kNN,4,1,True,0,1830,-1,,
+GA,kNN,4,2,True,0,1830,-1,,
+GA,kNN,4,3,True,0,1830,-1,,
+GA,kNN,4,4,True,0,1830,-1,,
+GA,kNN,4,5,True,0,1830,-1,,
+GA,kNN,4,6,True,0,1830,-1,,
+GA,kNN,4,7,True,0,1830,-1,,
+GA,kNN,4,8,True,0,1830,-1,,
+GA,kNN,4,9,True,0,1830,-1,,
+GA,kNN,4,10,True,0,1830,-1,,
+GA,kNN,4,11,True,0,1830,-1,,
+GA,kNN,4,12,True,1,1830,82,0.5108350664,0.2259576907
+GA,kNN,4,13,True,1,1830,308,0.7181230462,0.25
+GA,kNN,4,14,True,0,1830,-1,,
+GA,kNN,4,15,True,1,1830,107,0.6350359847,0.25
+GA,kNN,4,16,True,0,1830,-1,,
+GA,kNN,4,17,True,0,1830,-1,,
+GA,kNN,4,18,True,1,1830,14,0.4389932231,0.2113834796
+GA,kNN,4,19,True,0,1830,-1,,
+GA,kNN,4,20,True,1,1830,34,0.4543165008,0.2005204314
+GA,kNN,4,21,True,1,1260,251,0.5379025911,0.2136377576
+GA,kNN,4,22,True,0,1830,-1,,
+GA,kNN,4,23,True,0,1830,-1,,
+GA,kNN,4,24,True,0,1830,-1,,
+GA,kNN,4,25,True,0,1830,-1,,
+GA,kNN,4,26,True,1,1830,702,0.8499920746,0.25
+GA,kNN,4,27,True,0,1830,-1,,
+GA,kNN,4,28,True,1,1830,363,0.6574243399,0.25
+GA,kNN,4,29,True,0,1830,-1,,
+GA,kNN,4,30,True,0,1830,-1,,
+GA,kNN,4,31,True,0,1830,-1,,
+GA,kNN,4,32,True,0,1830,-1,,
+GA,kNN,4,33,True,0,1830,-1,,
+GA,kNN,4,34,True,0,1830,-1,,
+GA,kNN,4,35,True,1,1830,408,0.6690537664,0.25
+GA,kNN,4,36,True,0,1830,-1,,
+GA,kNN,4,37,True,1,1830,385,0.8729128907,0.25
+GA,kNN,4,38,True,0,1830,-1,,
+GA,kNN,4,39,True,0,1830,-1,,
+GA,kNN,4,40,True,1,1830,21,0.3254102628,0.1157385785
+GA,kNN,4,41,True,0,1830,-1,,
+GA,kNN,4,42,True,1,1830,214,0.5752644335,0.25
+GA,kNN,4,43,True,0,1830,-1,,
+GA,kNN,4,44,True,0,1830,-1,,
+GA,kNN,4,45,True,1,1830,6,0.3711500154,0.1976444893
+GA,kNN,4,46,True,1,1680,70,0.4284109564,0.1538631331
+GA,kNN,4,47,True,0,1830,-1,,
+GA,kNN,4,48,True,1,1620,7,0.3096959279,0.1392715937
+GA,kNN,4,49,True,1,1830,58,0.4239547209,0.2460250799
+GA,kNN,4,50,True,0,1830,-1,,
+GA,kNN,4,51,True,1,1830,262,0.5429627785,0.25
+GA,kNN,4,52,True,0,1830,-1,,
+GA,kNN,4,53,True,0,1830,-1,,
+GA,kNN,4,54,True,0,1830,-1,,
+GA,kNN,4,55,True,0,1830,-1,,
+GA,kNN,4,56,True,0,1830,-1,,
+GA,kNN,4,57,True,0,1830,-1,,
+GA,kNN,4,58,True,1,1830,408,0.6992523069,0.2484568657
+GA,kNN,4,59,True,1,1830,627,0.7905274255,0.25
+GA,kNN,4,60,True,0,1830,-1,,
+GA,kNN,4,61,True,1,1830,515,0.8112305212,0.25
+GA,kNN,4,62,True,0,1830,-1,,
+GA,kNN,4,63,True,0,1830,-1,,
+GA,kNN,4,64,True,0,1830,-1,,
+GA,kNN,4,65,True,1,1470,1,0.5219763686,0.2027897798
+GA,kNN,4,66,True,0,1830,-1,,
+GA,kNN,4,67,True,0,1830,-1,,
+GA,kNN,4,68,True,0,1830,-1,,
+GA,kNN,4,69,True,0,1830,-1,,
+GA,kNN,4,70,True,0,1830,-1,,
+GA,kNN,4,71,True,0,1830,-1,,
+GA,kNN,4,72,True,0,1830,-1,,
+GA,kNN,4,73,True,0,1830,-1,,
+GA,kNN,4,74,True,0,1830,-1,,
+GA,kNN,4,75,True,0,1830,-1,,
+GA,kNN,4,76,True,0,1830,-1,,
+GA,kNN,4,77,True,0,1830,-1,,
+GA,kNN,4,78,True,0,1830,-1,,
+GA,kNN,4,79,True,0,1830,-1,,
+GA,kNN,4,80,True,1,1830,623,0.5861092344,0.25
+GA,kNN,4,81,True,1,1830,1108,1.008999943,0.25
+GA,kNN,4,82,True,1,1830,6,0.227275067,0.09109100885
+GA,kNN,4,83,True,0,1830,-1,,
+GA,kNN,4,84,True,0,1830,-1,,
+GA,kNN,4,85,True,1,1830,314,0.8289376396,0.25
+GA,kNN,4,86,True,0,1830,-1,,
+GA,kNN,4,87,True,0,1830,-1,,
+GA,kNN,4,88,True,0,1830,-1,,
+GA,kNN,4,89,True,1,1830,351,0.5836860356,0.25
+GA,kNN,4,90,True,1,1410,267,0.7974089678,0.25
+GA,kNN,4,91,True,0,1830,-1,,
+GA,kNN,4,92,True,0,1830,-1,,
+GA,kNN,4,93,True,1,1050,66,0.6937342019,0.23370383
+GA,kNN,4,94,True,1,1830,458,0.9855548985,0.25
+GA,kNN,4,95,True,0,1830,-1,,
+GA,kNN,4,96,True,0,1830,-1,,
+GA,kNN,4,97,True,0,1830,-1,,
+GA,kNN,4,98,True,0,1830,-1,,
+GA,kNN,4,99,True,0,1830,-1,,
+Two-phase GA,kNN,0,0,True,1,1470,171,0.6588302381,0.2494149387
+Two-phase GA,kNN,0,1,True,0,1830,-1,,
+Two-phase GA,kNN,0,2,True,0,1830,-1,,
+Two-phase GA,kNN,0,3,True,0,1830,-1,,
+Two-phase GA,kNN,0,4,True,0,1830,-1,,
+Two-phase GA,kNN,0,5,True,0,1830,-1,,
+Two-phase GA,kNN,0,6,True,0,1830,-1,,
+Two-phase GA,kNN,0,7,True,0,1830,-1,,
+Two-phase GA,kNN,0,8,True,0,1830,-1,,
+Two-phase GA,kNN,0,9,True,1,1830,186,0.66069681,0.25
+Two-phase GA,kNN,0,10,True,1,1830,498,0.8562720873,0.25
+Two-phase GA,kNN,0,11,True,0,1830,-1,,
+Two-phase GA,kNN,0,12,True,1,1830,96,0.4741353087,0.1958880131
+Two-phase GA,kNN,0,13,True,1,1830,497,0.726765197,0.25
+Two-phase GA,kNN,0,14,True,0,1830,-1,,
+Two-phase GA,kNN,0,15,True,1,1710,282,0.6572302275,0.25
+Two-phase GA,kNN,0,16,True,0,1830,-1,,
+Two-phase GA,kNN,0,17,True,1,1830,1777,1.249373926,0.25
+Two-phase GA,kNN,0,18,True,1,1830,147,0.4817225076,0.1909492232
+Two-phase GA,kNN,0,19,True,0,1830,-1,,
+Two-phase GA,kNN,0,20,True,1,1830,72,0.4312280054,0.206001661
+Two-phase GA,kNN,0,21,True,0,1830,-1,,
+Two-phase GA,kNN,0,22,True,0,1830,-1,,
+Two-phase GA,kNN,0,23,True,0,1830,-1,,
+Two-phase GA,kNN,0,24,True,0,1830,-1,,
+Two-phase GA,kNN,0,25,True,0,1830,-1,,
+Two-phase GA,kNN,0,26,True,1,1830,147,0.7019030541,0.25
+Two-phase GA,kNN,0,27,True,1,1830,1601,1.262633252,0.25
+Two-phase GA,kNN,0,28,True,1,1830,517,0.7565067952,0.25
+Two-phase GA,kNN,0,29,True,0,1830,-1,,
+Two-phase GA,kNN,0,30,True,1,1830,1003,0.9324566287,0.25
+Two-phase GA,kNN,0,31,True,0,1830,-1,,
+Two-phase GA,kNN,0,32,True,0,1830,-1,,
+Two-phase GA,kNN,0,33,True,1,1590,293,0.6521508507,0.25
+Two-phase GA,kNN,0,34,True,0,1830,-1,,
+Two-phase GA,kNN,0,35,True,1,1830,434,0.6152909049,0.25
+Two-phase GA,kNN,0,36,True,0,1830,-1,,
+Two-phase GA,kNN,0,37,True,1,1830,355,0.855033711,0.25
+Two-phase GA,kNN,0,38,True,0,1830,-1,,
+Two-phase GA,kNN,0,39,True,0,1830,-1,,
+Two-phase GA,kNN,0,40,True,1,1830,2,0.2593777312,0.1135702561
+Two-phase GA,kNN,0,41,True,0,1830,-1,,
+Two-phase GA,kNN,0,42,True,1,1590,112,0.6394326482,0.25
+Two-phase GA,kNN,0,43,True,0,1830,-1,,
+Two-phase GA,kNN,0,44,True,0,1830,-1,,
+Two-phase GA,kNN,0,45,True,1,1830,71,0.3702633187,0.1522921795
+Two-phase GA,kNN,0,46,True,1,1830,29,0.4756101108,0.2006823205
+Two-phase GA,kNN,0,47,True,0,1830,-1,,
+Two-phase GA,kNN,0,48,True,1,1830,11,0.2220274769,0.07514061617
+Two-phase GA,kNN,0,49,True,1,1560,34,0.4621941868,0.1717286499
+Two-phase GA,kNN,0,50,True,0,1830,-1,,
+Two-phase GA,kNN,0,51,True,1,1170,231,0.6742237548,0.25
+Two-phase GA,kNN,0,52,True,0,1830,-1,,
+Two-phase GA,kNN,0,53,True,0,1830,-1,,
+Two-phase GA,kNN,0,54,True,0,1830,-1,,
+Two-phase GA,kNN,0,55,True,0,1830,-1,,
+Two-phase GA,kNN,0,56,True,1,1830,1410,0.9149419388,0.25
+Two-phase GA,kNN,0,57,True,1,1830,1500,1.031507415,0.25
+Two-phase GA,kNN,0,58,True,1,1830,409,0.8415667999,0.25
+Two-phase GA,kNN,0,59,True,1,1830,758,0.8745531777,0.25
+Two-phase GA,kNN,0,60,True,1,1830,1320,1.006591677,0.25
+Two-phase GA,kNN,0,61,True,1,1830,366,0.7923931268,0.25
+Two-phase GA,kNN,0,62,True,0,1830,-1,,
+Two-phase GA,kNN,0,63,True,0,1830,-1,,
+Two-phase GA,kNN,0,64,True,1,1830,943,1.04157565,0.25
+Two-phase GA,kNN,0,65,True,1,1680,63,0.5107648751,0.2486932593
+Two-phase GA,kNN,0,66,True,0,1830,-1,,
+Two-phase GA,kNN,0,67,True,0,1830,-1,,
+Two-phase GA,kNN,0,68,True,0,1830,-1,,
+Two-phase GA,kNN,0,69,True,0,1830,-1,,
+Two-phase GA,kNN,0,70,True,0,1830,-1,,
+Two-phase GA,kNN,0,71,True,0,1830,-1,,
+Two-phase GA,kNN,0,72,True,0,1830,-1,,
+Two-phase GA,kNN,0,73,True,0,1830,-1,,
+Two-phase GA,kNN,0,74,True,1,1830,749,0.7585485462,0.25
+Two-phase GA,kNN,0,75,True,0,1830,-1,,
+Two-phase GA,kNN,0,76,True,1,1770,260,0.692189528,0.25
+Two-phase GA,kNN,0,77,True,1,1830,385,0.6544250389,0.25
+Two-phase GA,kNN,0,78,True,0,1830,-1,,
+Two-phase GA,kNN,0,79,True,0,1830,-1,,
+Two-phase GA,kNN,0,80,True,1,1830,174,0.5391472486,0.25
+Two-phase GA,kNN,0,81,True,0,1830,-1,,
+Two-phase GA,kNN,0,82,True,1,1830,10,0.2688039604,0.1089355908
+Two-phase GA,kNN,0,83,True,0,1830,-1,,
+Two-phase GA,kNN,0,84,True,0,1830,-1,,
+Two-phase GA,kNN,0,85,True,1,1830,440,0.7593685889,0.25
+Two-phase GA,kNN,0,86,True,0,1830,-1,,
+Two-phase GA,kNN,0,87,True,0,1830,-1,,
+Two-phase GA,kNN,0,88,True,0,1830,-1,,
+Two-phase GA,kNN,0,89,True,1,1020,75,0.6085710325,0.25
+Two-phase GA,kNN,0,90,True,1,1830,784,0.7292614531,0.25
+Two-phase GA,kNN,0,91,True,1,1830,1539,1.130115626,0.25
+Two-phase GA,kNN,0,92,True,0,1830,-1,,
+Two-phase GA,kNN,0,93,True,1,1830,335,0.6435961954,0.25
+Two-phase GA,kNN,0,94,True,1,1830,552,1.03230477,0.25
+Two-phase GA,kNN,0,95,True,0,1830,-1,,
+Two-phase GA,kNN,0,96,True,0,1830,-1,,
+Two-phase GA,kNN,0,97,True,0,1830,-1,,
+Two-phase GA,kNN,0,98,True,0,1830,-1,,
+Two-phase GA,kNN,0,99,True,1,1830,894,0.9584753609,0.25
+Two-phase GA,kNN,1,0,True,1,1830,58,0.668944302,0.25
+Two-phase GA,kNN,1,1,True,0,1830,-1,,
+Two-phase GA,kNN,1,2,True,0,1830,-1,,
+Two-phase GA,kNN,1,3,True,0,1830,-1,,
+Two-phase GA,kNN,1,4,True,0,1830,-1,,
+Two-phase GA,kNN,1,5,True,0,1830,-1,,
+Two-phase GA,kNN,1,6,True,0,1830,-1,,
+Two-phase GA,kNN,1,7,True,0,1830,-1,,
+Two-phase GA,kNN,1,8,True,0,1830,-1,,
+Two-phase GA,kNN,1,9,True,0,1830,-1,,
+Two-phase GA,kNN,1,10,True,0,1830,-1,,
+Two-phase GA,kNN,1,11,True,0,1830,-1,,
+Two-phase GA,kNN,1,12,True,1,1440,90,0.4997190365,0.25
+Two-phase GA,kNN,1,13,True,1,1800,285,0.7034109002,0.25
+Two-phase GA,kNN,1,14,True,0,1830,-1,,
+Two-phase GA,kNN,1,15,True,1,1800,184,0.5718401325,0.2115401509
+Two-phase GA,kNN,1,16,True,0,1830,-1,,
+Two-phase GA,kNN,1,17,True,1,1830,1541,1.047529052,0.25
+Two-phase GA,kNN,1,18,True,1,1830,135,0.4895872494,0.1875
+Two-phase GA,kNN,1,19,True,0,1830,-1,,
+Two-phase GA,kNN,1,20,True,1,1830,44,0.4422249137,0.2010021678
+Two-phase GA,kNN,1,21,True,1,1830,155,0.5591088618,0.1918711582
+Two-phase GA,kNN,1,22,True,0,1830,-1,,
+Two-phase GA,kNN,1,23,True,0,1830,-1,,
+Two-phase GA,kNN,1,24,True,0,1830,-1,,
+Two-phase GA,kNN,1,25,True,0,1830,-1,,
+Two-phase GA,kNN,1,26,True,1,1800,383,0.6794816478,0.25
+Two-phase GA,kNN,1,27,True,0,1830,-1,,
+Two-phase GA,kNN,1,28,True,1,1830,643,0.7180431656,0.25
+Two-phase GA,kNN,1,29,True,0,1830,-1,,
+Two-phase GA,kNN,1,30,True,0,1830,-1,,
+Two-phase GA,kNN,1,31,True,0,1830,-1,,
+Two-phase GA,kNN,1,32,True,0,1830,-1,,
+Two-phase GA,kNN,1,33,True,0,1830,-1,,
+Two-phase GA,kNN,1,34,True,0,1830,-1,,
+Two-phase GA,kNN,1,35,True,1,1830,746,0.7230392392,0.25
+Two-phase GA,kNN,1,36,True,0,1830,-1,,
+Two-phase GA,kNN,1,37,True,1,1830,449,0.8675660681,0.25
+Two-phase GA,kNN,1,38,True,0,1830,-1,,
+Two-phase GA,kNN,1,39,True,0,1830,-1,,
+Two-phase GA,kNN,1,40,True,1,1140,3,0.3534080354,0.1368529688
+Two-phase GA,kNN,1,41,True,0,1830,-1,,
+Two-phase GA,kNN,1,42,True,1,1830,144,0.6108672916,0.25
+Two-phase GA,kNN,1,43,True,0,1830,-1,,
+Two-phase GA,kNN,1,44,True,0,1830,-1,,
+Two-phase GA,kNN,1,45,True,1,1620,2,0.3872836183,0.1416829067
+Two-phase GA,kNN,1,46,True,1,1830,6,0.4933191045,0.2063288873
+Two-phase GA,kNN,1,47,True,0,1830,-1,,
+Two-phase GA,kNN,1,48,True,1,1830,7,0.2746872039,0.08222751003
+Two-phase GA,kNN,1,49,True,1,1830,14,0.4068835805,0.145467694
+Two-phase GA,kNN,1,50,True,0,1830,-1,,
+Two-phase GA,kNN,1,51,True,1,1230,68,0.6204501352,0.25
+Two-phase GA,kNN,1,52,True,0,1830,-1,,
+Two-phase GA,kNN,1,53,True,0,1830,-1,,
+Two-phase GA,kNN,1,54,True,0,1830,-1,,
+Two-phase GA,kNN,1,55,True,0,1830,-1,,
+Two-phase GA,kNN,1,56,True,0,1830,-1,,
+Two-phase GA,kNN,1,57,True,0,1830,-1,,
+Two-phase GA,kNN,1,58,True,1,1380,364,0.8325764762,0.25
+Two-phase GA,kNN,1,59,True,0,1830,-1,,
+Two-phase GA,kNN,1,60,True,1,1830,832,0.9793038515,0.25
+Two-phase GA,kNN,1,61,True,1,1560,344,0.8109670249,0.25
+Two-phase GA,kNN,1,62,True,0,1830,-1,,
+Two-phase GA,kNN,1,63,True,0,1830,-1,,
+Two-phase GA,kNN,1,64,True,1,1830,1558,1.097533401,0.25
+Two-phase GA,kNN,1,65,True,1,1830,78,0.4885427773,0.2274974171
+Two-phase GA,kNN,1,66,True,0,1830,-1,,
+Two-phase GA,kNN,1,67,True,0,1830,-1,,
+Two-phase GA,kNN,1,68,True,0,1830,-1,,
+Two-phase GA,kNN,1,69,True,0,1830,-1,,
+Two-phase GA,kNN,1,70,True,0,1830,-1,,
+Two-phase GA,kNN,1,71,True,0,1830,-1,,
+Two-phase GA,kNN,1,72,True,0,1830,-1,,
+Two-phase GA,kNN,1,73,True,0,1830,-1,,
+Two-phase GA,kNN,1,74,True,1,1830,378,0.7150226512,0.25
+Two-phase GA,kNN,1,75,True,0,1830,-1,,
+Two-phase GA,kNN,1,76,True,1,1440,314,0.6859405173,0.1998854952
+Two-phase GA,kNN,1,77,True,1,1620,304,0.6677141473,0.25
+Two-phase GA,kNN,1,78,True,0,1830,-1,,
+Two-phase GA,kNN,1,79,True,0,1830,-1,,
+Two-phase GA,kNN,1,80,True,1,1650,470,0.7301119721,0.25
+Two-phase GA,kNN,1,81,True,1,1830,1125,1.069828594,0.25
+Two-phase GA,kNN,1,82,True,1,1830,2,0.2469637301,0.125
+Two-phase GA,kNN,1,83,True,0,1830,-1,,
+Two-phase GA,kNN,1,84,True,0,1830,-1,,
+Two-phase GA,kNN,1,85,True,1,1830,191,0.7740905439,0.25
+Two-phase GA,kNN,1,86,True,0,1830,-1,,
+Two-phase GA,kNN,1,87,True,0,1830,-1,,
+Two-phase GA,kNN,1,88,True,0,1830,-1,,
+Two-phase GA,kNN,1,89,True,1,1620,97,0.4792933328,0.25
+Two-phase GA,kNN,1,90,True,1,1830,1174,0.9168502713,0.25
+Two-phase GA,kNN,1,91,True,1,1830,1014,0.8930371089,0.25
+Two-phase GA,kNN,1,92,True,0,1830,-1,,
+Two-phase GA,kNN,1,93,True,1,1740,162,0.643131736,0.2366853031
+Two-phase GA,kNN,1,94,True,1,1830,663,0.9987421083,0.25
+Two-phase GA,kNN,1,95,True,0,1830,-1,,
+Two-phase GA,kNN,1,96,True,0,1830,-1,,
+Two-phase GA,kNN,1,97,True,0,1830,-1,,
+Two-phase GA,kNN,1,98,True,0,1830,-1,,
+Two-phase GA,kNN,1,99,True,1,1830,679,1.094832486,0.25
+Two-phase GA,kNN,2,0,True,1,1260,164,0.7178731439,0.25
+Two-phase GA,kNN,2,1,True,0,1830,-1,,
+Two-phase GA,kNN,2,2,True,0,1830,-1,,
+Two-phase GA,kNN,2,3,True,0,1830,-1,,
+Two-phase GA,kNN,2,4,True,0,1830,-1,,
+Two-phase GA,kNN,2,5,True,0,1830,-1,,
+Two-phase GA,kNN,2,6,True,0,1830,-1,,
+Two-phase GA,kNN,2,7,True,0,1830,-1,,
+Two-phase GA,kNN,2,8,True,0,1830,-1,,
+Two-phase GA,kNN,2,9,True,0,1830,-1,,
+Two-phase GA,kNN,2,10,True,0,1830,-1,,
+Two-phase GA,kNN,2,11,True,0,1830,-1,,
+Two-phase GA,kNN,2,12,True,1,1830,76,0.4557616597,0.1887725794
+Two-phase GA,kNN,2,13,True,1,1830,427,0.680071455,0.25
+Two-phase GA,kNN,2,14,True,0,1830,-1,,
+Two-phase GA,kNN,2,15,True,1,1830,232,0.6062117962,0.25
+Two-phase GA,kNN,2,16,True,0,1830,-1,,
+Two-phase GA,kNN,2,17,True,0,1830,-1,,
+Two-phase GA,kNN,2,18,True,1,1320,15,0.5759202055,0.2088949772
+Two-phase GA,kNN,2,19,True,0,1830,-1,,
+Two-phase GA,kNN,2,20,True,1,1260,45,0.5028786712,0.25
+Two-phase GA,kNN,2,21,True,1,1830,1036,0.9703117869,0.25
+Two-phase GA,kNN,2,22,True,0,1830,-1,,
+Two-phase GA,kNN,2,23,True,0,1830,-1,,
+Two-phase GA,kNN,2,24,True,0,1830,-1,,
+Two-phase GA,kNN,2,25,True,0,1830,-1,,
+Two-phase GA,kNN,2,26,True,1,1830,745,0.838706527,0.25
+Two-phase GA,kNN,2,27,True,1,1830,1762,1.09924573,0.25
+Two-phase GA,kNN,2,28,True,1,1830,459,0.6930525486,0.25
+Two-phase GA,kNN,2,29,True,0,1830,-1,,
+Two-phase GA,kNN,2,30,True,1,1830,760,0.8601978802,0.25
+Two-phase GA,kNN,2,31,True,0,1830,-1,,
+Two-phase GA,kNN,2,32,True,0,1830,-1,,
+Two-phase GA,kNN,2,33,True,0,1830,-1,,
+Two-phase GA,kNN,2,34,True,0,1830,-1,,
+Two-phase GA,kNN,2,35,True,1,1830,1563,1.024123829,0.25
+Two-phase GA,kNN,2,36,True,0,1830,-1,,
+Two-phase GA,kNN,2,37,True,1,1230,307,0.9275052752,0.25
+Two-phase GA,kNN,2,38,True,0,1830,-1,,
+Two-phase GA,kNN,2,39,True,0,1830,-1,,
+Two-phase GA,kNN,2,40,True,1,1830,2,0.263230276,0.125
+Two-phase GA,kNN,2,41,True,0,1830,-1,,
+Two-phase GA,kNN,2,42,True,1,1830,198,0.5909149877,0.2144090154
+Two-phase GA,kNN,2,43,True,0,1830,-1,,
+Two-phase GA,kNN,2,44,True,0,1830,-1,,
+Two-phase GA,kNN,2,45,True,1,1200,10,0.4526150162,0.1759059909
+Two-phase GA,kNN,2,46,True,1,1680,60,0.4742881001,0.1936578106
+Two-phase GA,kNN,2,47,True,1,1650,1241,1.07516721,0.25
+Two-phase GA,kNN,2,48,True,1,1830,4,0.2390809419,0.125
+Two-phase GA,kNN,2,49,True,1,1830,105,0.4223425868,0.1818130551
+Two-phase GA,kNN,2,50,True,0,1830,-1,,
+Two-phase GA,kNN,2,51,True,1,1830,86,0.5219593587,0.2211057696
+Two-phase GA,kNN,2,52,True,0,1830,-1,,
+Two-phase GA,kNN,2,53,True,0,1830,-1,,
+Two-phase GA,kNN,2,54,True,0,1830,-1,,
+Two-phase GA,kNN,2,55,True,0,1830,-1,,
+Two-phase GA,kNN,2,56,True,0,1830,-1,,
+Two-phase GA,kNN,2,57,True,0,1830,-1,,
+Two-phase GA,kNN,2,58,True,1,1830,561,0.7004807745,0.25
+Two-phase GA,kNN,2,59,True,1,1830,608,0.7783001546,0.25
+Two-phase GA,kNN,2,60,True,1,1830,633,0.8767537387,0.25
+Two-phase GA,kNN,2,61,True,1,1830,372,0.8270940121,0.25
+Two-phase GA,kNN,2,62,True,0,1830,-1,,
+Two-phase GA,kNN,2,63,True,0,1830,-1,,
+Two-phase GA,kNN,2,64,True,0,1830,-1,,
+Two-phase GA,kNN,2,65,True,1,1830,68,0.4881188999,0.2006278376
+Two-phase GA,kNN,2,66,True,1,1830,1181,0.9991585668,0.25
+Two-phase GA,kNN,2,67,True,0,1830,-1,,
+Two-phase GA,kNN,2,68,True,0,1830,-1,,
+Two-phase GA,kNN,2,69,True,0,1830,-1,,
+Two-phase GA,kNN,2,70,True,0,1830,-1,,
+Two-phase GA,kNN,2,71,True,0,1830,-1,,
+Two-phase GA,kNN,2,72,True,0,1830,-1,,
+Two-phase GA,kNN,2,73,True,0,1830,-1,,
+Two-phase GA,kNN,2,74,True,1,1830,444,0.829001456,0.25
+Two-phase GA,kNN,2,75,True,0,1830,-1,,
+Two-phase GA,kNN,2,76,True,1,1830,686,0.6987394996,0.25
+Two-phase GA,kNN,2,77,True,1,1830,235,0.6313964169,0.25
+Two-phase GA,kNN,2,78,True,0,1830,-1,,
+Two-phase GA,kNN,2,79,True,0,1830,-1,,
+Two-phase GA,kNN,2,80,True,0,1830,-1,,
+Two-phase GA,kNN,2,81,True,1,1830,1116,1.054395625,0.25
+Two-phase GA,kNN,2,82,True,1,1830,10,0.2449818548,0.09115837706
+Two-phase GA,kNN,2,83,True,0,1830,-1,,
+Two-phase GA,kNN,2,84,True,0,1830,-1,,
+Two-phase GA,kNN,2,85,True,1,1830,550,0.8564426136,0.25
+Two-phase GA,kNN,2,86,True,0,1830,-1,,
+Two-phase GA,kNN,2,87,True,0,1830,-1,,
+Two-phase GA,kNN,2,88,True,0,1830,-1,,
+Two-phase GA,kNN,2,89,True,1,1560,19,0.5876480361,0.2319936295
+Two-phase GA,kNN,2,90,True,1,1830,311,0.7463554564,0.25
+Two-phase GA,kNN,2,91,True,1,1830,881,0.8325476836,0.25
+Two-phase GA,kNN,2,92,True,0,1830,-1,,
+Two-phase GA,kNN,2,93,True,1,1830,246,0.6464665603,0.2082480408
+Two-phase GA,kNN,2,94,True,1,1830,424,0.9804466312,0.25
+Two-phase GA,kNN,2,95,True,0,1830,-1,,
+Two-phase GA,kNN,2,96,True,0,1830,-1,,
+Two-phase GA,kNN,2,97,True,0,1830,-1,,
+Two-phase GA,kNN,2,98,True,0,1830,-1,,
+Two-phase GA,kNN,2,99,True,1,1830,806,0.9022168741,0.25
+Two-phase GA,kNN,3,0,True,1,1560,318,0.7569412692,0.25
+Two-phase GA,kNN,3,1,True,0,1830,-1,,
+Two-phase GA,kNN,3,2,True,0,1830,-1,,
+Two-phase GA,kNN,3,3,True,0,1830,-1,,
+Two-phase GA,kNN,3,4,True,0,1830,-1,,
+Two-phase GA,kNN,3,5,True,0,1830,-1,,
+Two-phase GA,kNN,3,6,True,0,1830,-1,,
+Two-phase GA,kNN,3,7,True,0,1830,-1,,
+Two-phase GA,kNN,3,8,True,0,1830,-1,,
+Two-phase GA,kNN,3,9,True,1,1830,553,0.7449133202,0.25
+Two-phase GA,kNN,3,10,True,0,1830,-1,,
+Two-phase GA,kNN,3,11,True,0,1830,-1,,
+Two-phase GA,kNN,3,12,True,1,1830,33,0.4637212752,0.2123419015
+Two-phase GA,kNN,3,13,True,1,1080,153,0.7208664199,0.25
+Two-phase GA,kNN,3,14,True,0,1830,-1,,
+Two-phase GA,kNN,3,15,True,1,1830,256,0.5930118064,0.25
+Two-phase GA,kNN,3,16,True,0,1830,-1,,
+Two-phase GA,kNN,3,17,True,0,1830,-1,,
+Two-phase GA,kNN,3,18,True,1,1830,35,0.4551139954,0.2378506952
+Two-phase GA,kNN,3,19,True,0,1830,-1,,
+Two-phase GA,kNN,3,20,True,1,1470,35,0.4666141041,0.1956676894
+Two-phase GA,kNN,3,21,True,1,1830,397,0.5934233788,0.2034857788
+Two-phase GA,kNN,3,22,True,0,1830,-1,,
+Two-phase GA,kNN,3,23,True,0,1830,-1,,
+Two-phase GA,kNN,3,24,True,0,1830,-1,,
+Two-phase GA,kNN,3,25,True,0,1830,-1,,
+Two-phase GA,kNN,3,26,True,1,1830,1072,0.8656012063,0.25
+Two-phase GA,kNN,3,27,True,0,1830,-1,,
+Two-phase GA,kNN,3,28,True,1,1830,996,0.9698434593,0.25
+Two-phase GA,kNN,3,29,True,0,1830,-1,,
+Two-phase GA,kNN,3,30,True,0,1830,-1,,
+Two-phase GA,kNN,3,31,True,0,1830,-1,,
+Two-phase GA,kNN,3,32,True,0,1830,-1,,
+Two-phase GA,kNN,3,33,True,0,1830,-1,,
+Two-phase GA,kNN,3,34,True,0,1830,-1,,
+Two-phase GA,kNN,3,35,True,1,1830,398,0.7635091943,0.25
+Two-phase GA,kNN,3,36,True,0,1830,-1,,
+Two-phase GA,kNN,3,37,True,1,1140,339,0.8992109378,0.25
+Two-phase GA,kNN,3,38,True,0,1830,-1,,
+Two-phase GA,kNN,3,39,True,0,1830,-1,,
+Two-phase GA,kNN,3,40,True,1,1830,3,0.2187084145,0.08611543324
+Two-phase GA,kNN,3,41,True,0,1830,-1,,
+Two-phase GA,kNN,3,42,True,1,1350,133,0.6336071242,0.25
+Two-phase GA,kNN,3,43,True,0,1830,-1,,
+Two-phase GA,kNN,3,44,True,0,1830,-1,,
+Two-phase GA,kNN,3,45,True,1,1830,7,0.3353722957,0.131536159
+Two-phase GA,kNN,3,46,True,1,1830,94,0.4122842156,0.1836668965
+Two-phase GA,kNN,3,47,True,0,1830,-1,,
+Two-phase GA,kNN,3,48,True,1,1830,5,0.2414348943,0.08143660964
+Two-phase GA,kNN,3,49,True,1,1650,19,0.4654037925,0.2184242081
+Two-phase GA,kNN,3,50,True,0,1830,-1,,
+Two-phase GA,kNN,3,51,True,1,1830,128,0.4998871559,0.2052198226
+Two-phase GA,kNN,3,52,True,0,1830,-1,,
+Two-phase GA,kNN,3,53,True,0,1830,-1,,
+Two-phase GA,kNN,3,54,True,0,1830,-1,,
+Two-phase GA,kNN,3,55,True,0,1830,-1,,
+Two-phase GA,kNN,3,56,True,0,1830,-1,,
+Two-phase GA,kNN,3,57,True,1,1830,339,0.7714820879,0.25
+Two-phase GA,kNN,3,58,True,1,1830,221,0.7530197226,0.25
+Two-phase GA,kNN,3,59,True,1,1830,718,0.8118206527,0.25
+Two-phase GA,kNN,3,60,True,0,1830,-1,,
+Two-phase GA,kNN,3,61,True,1,1830,316,0.769953567,0.25
+Two-phase GA,kNN,3,62,True,0,1830,-1,,
+Two-phase GA,kNN,3,63,True,0,1830,-1,,
+Two-phase GA,kNN,3,64,True,1,1830,663,0.920785402,0.25
+Two-phase GA,kNN,3,65,True,1,1830,94,0.4319846725,0.1630830779
+Two-phase GA,kNN,3,66,True,1,1830,1795,1.096583493,0.25
+Two-phase GA,kNN,3,67,True,0,1830,-1,,
+Two-phase GA,kNN,3,68,True,0,1830,-1,,
+Two-phase GA,kNN,3,69,True,0,1830,-1,,
+Two-phase GA,kNN,3,70,True,0,1830,-1,,
+Two-phase GA,kNN,3,71,True,0,1830,-1,,
+Two-phase GA,kNN,3,72,True,0,1830,-1,,
+Two-phase GA,kNN,3,73,True,0,1830,-1,,
+Two-phase GA,kNN,3,74,True,1,1830,317,0.6980101412,0.25
+Two-phase GA,kNN,3,75,True,0,1830,-1,,
+Two-phase GA,kNN,3,76,True,1,1830,338,0.6258995863,0.25
+Two-phase GA,kNN,3,77,True,1,1830,210,0.6582425746,0.25
+Two-phase GA,kNN,3,78,True,0,1830,-1,,
+Two-phase GA,kNN,3,79,True,0,1830,-1,,
+Two-phase GA,kNN,3,80,True,1,1830,339,0.5823881495,0.1975301878
+Two-phase GA,kNN,3,81,True,1,1830,591,0.9861637907,0.25
+Two-phase GA,kNN,3,82,True,1,1590,20,0.2853103921,0.125
+Two-phase GA,kNN,3,83,True,0,1830,-1,,
+Two-phase GA,kNN,3,84,True,0,1830,-1,,
+Two-phase GA,kNN,3,85,True,1,1170,395,0.8352826071,0.25
+Two-phase GA,kNN,3,86,True,0,1830,-1,,
+Two-phase GA,kNN,3,87,True,0,1830,-1,,
+Two-phase GA,kNN,3,88,True,0,1830,-1,,
+Two-phase GA,kNN,3,89,True,1,1680,84,0.5007978585,0.1990255307
+Two-phase GA,kNN,3,90,True,1,1830,364,0.7801367008,0.25
+Two-phase GA,kNN,3,91,True,1,1830,789,0.9289972361,0.25
+Two-phase GA,kNN,3,92,True,0,1830,-1,,
+Two-phase GA,kNN,3,93,True,1,1830,283,0.672574114,0.25
+Two-phase GA,kNN,3,94,True,1,1830,562,0.9735215415,0.25
+Two-phase GA,kNN,3,95,True,0,1830,-1,,
+Two-phase GA,kNN,3,96,True,0,1830,-1,,
+Two-phase GA,kNN,3,97,True,0,1830,-1,,
+Two-phase GA,kNN,3,98,True,0,1830,-1,,
+Two-phase GA,kNN,3,99,True,1,1830,939,0.9352818343,0.25
+Two-phase GA,kNN,4,0,True,1,1410,67,0.625002791,0.1775831726
+Two-phase GA,kNN,4,1,True,0,1830,-1,,
+Two-phase GA,kNN,4,2,True,0,1830,-1,,
+Two-phase GA,kNN,4,3,True,0,1830,-1,,
+Two-phase GA,kNN,4,4,True,1,1830,483,0.7292865739,0.25
+Two-phase GA,kNN,4,5,True,0,1830,-1,,
+Two-phase GA,kNN,4,6,True,0,1830,-1,,
+Two-phase GA,kNN,4,7,True,0,1830,-1,,
+Two-phase GA,kNN,4,8,True,0,1830,-1,,
+Two-phase GA,kNN,4,9,True,1,1830,475,0.7333791952,0.25
+Two-phase GA,kNN,4,10,True,0,1830,-1,,
+Two-phase GA,kNN,4,11,True,0,1830,-1,,
+Two-phase GA,kNN,4,12,True,1,1830,82,0.5108350664,0.2259576907
+Two-phase GA,kNN,4,13,True,1,1830,519,0.7363181476,0.25
+Two-phase GA,kNN,4,14,True,0,1830,-1,,
+Two-phase GA,kNN,4,15,True,1,1830,107,0.6151535567,0.2465156414
+Two-phase GA,kNN,4,16,True,0,1830,-1,,
+Two-phase GA,kNN,4,17,True,0,1830,-1,,
+Two-phase GA,kNN,4,18,True,1,1830,14,0.4389932231,0.2113834796
+Two-phase GA,kNN,4,19,True,0,1830,-1,,
+Two-phase GA,kNN,4,20,True,1,1830,34,0.4543165008,0.2005204314
+Two-phase GA,kNN,4,21,True,0,1830,-1,,
+Two-phase GA,kNN,4,22,True,0,1830,-1,,
+Two-phase GA,kNN,4,23,True,0,1830,-1,,
+Two-phase GA,kNN,4,24,True,0,1830,-1,,
+Two-phase GA,kNN,4,25,True,0,1830,-1,,
+Two-phase GA,kNN,4,26,True,1,1830,965,0.8777638688,0.25
+Two-phase GA,kNN,4,27,True,1,1830,195,0.6722817513,0.2269887418
+Two-phase GA,kNN,4,28,True,1,1830,394,0.7141327482,0.25
+Two-phase GA,kNN,4,29,True,0,1830,-1,,
+Two-phase GA,kNN,4,30,True,0,1830,-1,,
+Two-phase GA,kNN,4,31,True,0,1830,-1,,
+Two-phase GA,kNN,4,32,True,0,1830,-1,,
+Two-phase GA,kNN,4,33,True,0,1830,-1,,
+Two-phase GA,kNN,4,34,True,0,1830,-1,,
+Two-phase GA,kNN,4,35,True,1,1830,365,0.6346465839,0.25
+Two-phase GA,kNN,4,36,True,0,1830,-1,,
+Two-phase GA,kNN,4,37,True,1,1770,416,0.8533974715,0.25
+Two-phase GA,kNN,4,38,True,0,1830,-1,,
+Two-phase GA,kNN,4,39,True,0,1830,-1,,
+Two-phase GA,kNN,4,40,True,1,1830,21,0.3254102628,0.1157385785
+Two-phase GA,kNN,4,41,True,0,1830,-1,,
+Two-phase GA,kNN,4,42,True,1,1830,243,0.5890073507,0.25
+Two-phase GA,kNN,4,43,True,0,1830,-1,,
+Two-phase GA,kNN,4,44,True,0,1830,-1,,
+Two-phase GA,kNN,4,45,True,1,1830,6,0.3711500154,0.1976444893
+Two-phase GA,kNN,4,46,True,1,1830,70,0.4703619308,0.158811636
+Two-phase GA,kNN,4,47,True,0,1830,-1,,
+Two-phase GA,kNN,4,48,True,1,1620,7,0.3096959279,0.1392715937
+Two-phase GA,kNN,4,49,True,1,1830,58,0.4520149616,0.25
+Two-phase GA,kNN,4,50,True,0,1830,-1,,
+Two-phase GA,kNN,4,51,True,1,1830,293,0.5239920588,0.25
+Two-phase GA,kNN,4,52,True,0,1830,-1,,
+Two-phase GA,kNN,4,53,True,0,1830,-1,,
+Two-phase GA,kNN,4,54,True,0,1830,-1,,
+Two-phase GA,kNN,4,55,True,0,1830,-1,,
+Two-phase GA,kNN,4,56,True,1,1830,1388,0.9238698194,0.25
+Two-phase GA,kNN,4,57,True,1,1830,831,0.8550445748,0.25
+Two-phase GA,kNN,4,58,True,1,1830,276,0.6993405241,0.25
+Two-phase GA,kNN,4,59,True,1,1740,441,0.8009350138,0.25
+Two-phase GA,kNN,4,60,True,0,1830,-1,,
+Two-phase GA,kNN,4,61,True,1,1830,434,0.8569062636,0.25
+Two-phase GA,kNN,4,62,True,0,1830,-1,,
+Two-phase GA,kNN,4,63,True,0,1830,-1,,
+Two-phase GA,kNN,4,64,True,0,1830,-1,,
+Two-phase GA,kNN,4,65,True,1,1470,1,0.5219763686,0.2027897798
+Two-phase GA,kNN,4,66,True,0,1830,-1,,
+Two-phase GA,kNN,4,67,True,0,1830,-1,,
+Two-phase GA,kNN,4,68,True,0,1830,-1,,
+Two-phase GA,kNN,4,69,True,0,1830,-1,,
+Two-phase GA,kNN,4,70,True,0,1830,-1,,
+Two-phase GA,kNN,4,71,True,0,1830,-1,,
+Two-phase GA,kNN,4,72,True,0,1830,-1,,
+Two-phase GA,kNN,4,73,True,0,1830,-1,,
+Two-phase GA,kNN,4,74,True,1,1830,693,0.7037460111,0.2368999129
+Two-phase GA,kNN,4,75,True,0,1830,-1,,
+Two-phase GA,kNN,4,76,True,1,1830,417,0.6677132995,0.25
+Two-phase GA,kNN,4,77,True,1,1830,517,0.6545901189,0.25
+Two-phase GA,kNN,4,78,True,0,1830,-1,,
+Two-phase GA,kNN,4,79,True,0,1830,-1,,
+Two-phase GA,kNN,4,80,True,1,1830,348,0.5415016594,0.25
+Two-phase GA,kNN,4,81,True,1,1830,864,1.060918072,0.25
+Two-phase GA,kNN,4,82,True,1,1830,6,0.227275067,0.09109100885
+Two-phase GA,kNN,4,83,True,0,1830,-1,,
+Two-phase GA,kNN,4,84,True,0,1830,-1,,
+Two-phase GA,kNN,4,85,True,1,1830,314,0.7580731788,0.25
+Two-phase GA,kNN,4,86,True,0,1830,-1,,
+Two-phase GA,kNN,4,87,True,0,1830,-1,,
+Two-phase GA,kNN,4,88,True,0,1830,-1,,
+Two-phase GA,kNN,4,89,True,1,1830,210,0.5250174992,0.196687801
+Two-phase GA,kNN,4,90,True,1,1530,339,0.7978807914,0.25
+Two-phase GA,kNN,4,91,True,0,1830,-1,,
+Two-phase GA,kNN,4,92,True,0,1830,-1,,
+Two-phase GA,kNN,4,93,True,1,1830,321,0.6606602594,0.25
+Two-phase GA,kNN,4,94,True,1,1830,520,0.9939500889,0.25
+Two-phase GA,kNN,4,95,True,0,1830,-1,,
+Two-phase GA,kNN,4,96,True,0,1830,-1,,
+Two-phase GA,kNN,4,97,True,0,1830,-1,,
+Two-phase GA,kNN,4,98,True,0,1830,-1,,
+Two-phase GA,kNN,4,99,True,1,1830,1153,1.187094815,0.25
+Random-sign,kNN,0,0,True,1,30,13,1.621390221,0.25
+Random-sign,kNN,0,1,True,0,1830,-1,,
+Random-sign,kNN,0,2,True,0,1830,-1,,
+Random-sign,kNN,0,3,True,0,1830,-1,,
+Random-sign,kNN,0,4,True,1,60,46,1.657134198,0.25
+Random-sign,kNN,0,5,True,0,1830,-1,,
+Random-sign,kNN,0,6,True,0,1830,-1,,
+Random-sign,kNN,0,7,True,0,1830,-1,,
+Random-sign,kNN,0,8,True,0,1830,-1,,
+Random-sign,kNN,0,9,True,1,360,334,1.666536453,0.25
+Random-sign,kNN,0,10,True,1,570,560,1.600781059,0.25
+Random-sign,kNN,0,11,True,0,1830,-1,,
+Random-sign,kNN,0,12,True,1,30,17,1.584840292,0.25
+Random-sign,kNN,0,13,True,1,30,27,1.516832637,0.25
+Random-sign,kNN,0,14,True,0,1830,-1,,
+Random-sign,kNN,0,15,True,1,30,29,1.646492484,0.25
+Random-sign,kNN,0,16,True,0,1830,-1,,
+Random-sign,kNN,0,17,True,1,60,58,1.620185175,0.25
+Random-sign,kNN,0,18,True,1,30,21,1.49608865,0.25
+Random-sign,kNN,0,19,True,1,1710,1709,1.693277148,0.25
+Random-sign,kNN,0,20,True,1,30,2,1.644118305,0.25
+Random-sign,kNN,0,21,True,1,60,31,1.645305823,0.25
+Random-sign,kNN,0,22,True,0,1830,-1,,
+Random-sign,kNN,0,23,True,0,1830,-1,,
+Random-sign,kNN,0,24,True,0,1830,-1,,
+Random-sign,kNN,0,25,True,0,1830,-1,,
+Random-sign,kNN,0,26,True,1,120,91,1.510380747,0.25
+Random-sign,kNN,0,27,True,1,480,454,1.604437207,0.25
+Random-sign,kNN,0,28,True,1,60,54,1.594668853,0.25
+Random-sign,kNN,0,29,True,0,1830,-1,,
+Random-sign,kNN,0,30,True,1,270,266,1.583607432,0.25
+Random-sign,kNN,0,31,True,0,1830,-1,,
+Random-sign,kNN,0,32,True,0,1830,-1,,
+Random-sign,kNN,0,33,True,1,90,69,1.635781541,0.25
+Random-sign,kNN,0,34,True,0,1830,-1,,
+Random-sign,kNN,0,35,True,1,120,107,1.615355998,0.25
+Random-sign,kNN,0,36,True,0,1830,-1,,
+Random-sign,kNN,0,37,True,1,30,3,1.67355348,0.25
+Random-sign,kNN,0,38,True,0,1830,-1,,
+Random-sign,kNN,0,39,True,0,1830,-1,,
+Random-sign,kNN,0,40,True,1,30,1,1.533480518,0.25
+Random-sign,kNN,0,41,True,1,780,780,1.705918008,0.25
+Random-sign,kNN,0,42,True,1,60,43,1.625,0.25
+Random-sign,kNN,0,43,True,1,270,243,1.635781541,0.25
+Random-sign,kNN,0,44,True,1,1290,1266,1.557491974,0.25
+Random-sign,kNN,0,45,True,1,30,8,1.530931089,0.25
+Random-sign,kNN,0,46,True,1,30,8,1.618979231,0.25
+Random-sign,kNN,0,47,True,1,1590,1575,1.650047348,0.25
+Random-sign,kNN,0,48,True,1,30,7,1.393343551,0.25
+Random-sign,kNN,0,49,True,1,30,2,1.597116542,0.25
+Random-sign,kNN,0,50,True,0,1830,-1,,
+Random-sign,kNN,0,51,True,1,30,6,1.452368755,0.25
+Random-sign,kNN,0,52,True,0,1830,-1,,
+Random-sign,kNN,0,53,True,0,1830,-1,,
+Random-sign,kNN,0,54,True,0,1830,-1,,
+Random-sign,kNN,0,55,True,0,1830,-1,,
+Random-sign,kNN,0,56,True,1,690,668,1.725271718,0.25
+Random-sign,kNN,0,57,True,1,60,56,1.677050983,0.25
+Random-sign,kNN,0,58,True,1,90,65,1.582373613,0.25
+Random-sign,kNN,0,59,True,0,1830,-1,,
+Random-sign,kNN,0,60,True,0,1830,-1,,
+Random-sign,kNN,0,61,True,1,540,540,1.684024198,0.25
+Random-sign,kNN,0,62,True,0,1830,-1,,
+Random-sign,kNN,0,63,True,0,1830,-1,,
+Random-sign,kNN,0,64,True,0,1830,-1,,
+Random-sign,kNN,0,65,True,1,30,4,1.523257201,0.25
+Random-sign,kNN,0,66,True,1,840,832,1.534753645,0.25
+Random-sign,kNN,0,67,True,1,360,333,1.67588596,0.25
+Random-sign,kNN,0,68,True,0,1830,-1,,
+Random-sign,kNN,0,69,True,0,1830,-1,,
+Random-sign,kNN,0,70,True,0,1830,-1,,
+Random-sign,kNN,0,71,True,1,960,931,1.614146446,0.25
+Random-sign,kNN,0,72,True,0,1830,-1,,
+Random-sign,kNN,0,73,True,0,1830,-1,,
+Random-sign,kNN,0,74,True,1,60,54,1.659489756,0.25
+Random-sign,kNN,0,75,True,1,1200,1198,1.645305823,0.25
+Random-sign,kNN,0,76,True,1,60,33,1.645305823,0.25
+Random-sign,kNN,0,77,True,1,60,34,1.382084024,0.25
+Random-sign,kNN,0,78,True,0,1830,-1,,
+Random-sign,kNN,0,79,True,1,1440,1438,1.51425518,0.25
+Random-sign,kNN,0,80,True,1,30,12,1.549949596,0.25
+Random-sign,kNN,0,81,True,1,1590,1573,1.583607432,0.25
+Random-sign,kNN,0,82,True,1,30,3,1.438858054,0.25
+Random-sign,kNN,0,83,True,0,1830,-1,,
+Random-sign,kNN,0,84,True,0,1830,-1,,
+Random-sign,kNN,0,85,True,1,60,31,1.795175827,0.25
+Random-sign,kNN,0,86,True,0,1830,-1,,
+Random-sign,kNN,0,87,True,0,1830,-1,,
+Random-sign,kNN,0,88,True,1,1230,1221,1.636975107,0.25
+Random-sign,kNN,0,89,True,1,60,33,1.67588596,0.25
+Random-sign,kNN,0,90,True,1,210,207,1.618979231,0.25
+Random-sign,kNN,0,91,True,1,60,49,1.66887874,0.25
+Random-sign,kNN,0,92,True,0,1830,-1,,
+Random-sign,kNN,0,93,True,1,30,10,1.648863245,0.25
+Random-sign,kNN,0,94,True,1,60,48,1.661841975,0.25
+Random-sign,kNN,0,95,True,0,1830,-1,,
+Random-sign,kNN,0,96,True,0,1830,-1,,
+Random-sign,kNN,0,97,True,0,1830,-1,,
+Random-sign,kNN,0,98,True,0,1830,-1,,
+Random-sign,kNN,0,99,True,1,600,591,1.67355348,0.25
+Random-sign,kNN,1,0,True,1,30,5,1.651230602,0.25
+Random-sign,kNN,1,1,True,0,1830,-1,,
+Random-sign,kNN,1,2,True,0,1830,-1,,
+Random-sign,kNN,1,3,True,0,1830,-1,,
+Random-sign,kNN,1,4,True,1,330,305,1.710491523,0.25
+Random-sign,kNN,1,5,True,0,1830,-1,,
+Random-sign,kNN,1,6,True,1,420,391,1.77218086,0.25
+Random-sign,kNN,1,7,True,0,1830,-1,,
+Random-sign,kNN,1,8,True,0,1830,-1,,
+Random-sign,kNN,1,9,True,1,1140,1133,1.49608865,0.25
+Random-sign,kNN,1,10,True,1,240,221,1.589762168,0.25
+Random-sign,kNN,1,11,True,0,1830,-1,,
+Random-sign,kNN,1,12,True,1,30,3,1.640550594,0.25
+Random-sign,kNN,1,13,True,1,60,55,1.557491974,0.25
+Random-sign,kNN,1,14,True,0,1830,-1,,
+Random-sign,kNN,1,15,True,1,30,7,1.471075287,0.25
+Random-sign,kNN,1,16,True,0,1830,-1,,
+Random-sign,kNN,1,17,True,1,30,20,1.671217745,0.25
+Random-sign,kNN,1,18,True,1,30,12,1.640550594,0.25
+Random-sign,kNN,1,19,True,0,1830,-1,,
+Random-sign,kNN,1,20,True,1,30,1,1.532206334,0.25
+Random-sign,kNN,1,21,True,1,30,6,1.494782593,0.25
+Random-sign,kNN,1,22,True,0,1830,-1,,
+Random-sign,kNN,1,23,True,0,1830,-1,,
+Random-sign,kNN,1,24,True,0,1830,-1,,
+Random-sign,kNN,1,25,True,0,1830,-1,,
+Random-sign,kNN,1,26,True,1,30,23,1.626201479,0.25
+Random-sign,kNN,1,27,True,1,630,609,1.422475835,0.25
+Random-sign,kNN,1,28,True,1,180,158,1.530931089,0.25
+Random-sign,kNN,1,29,True,0,1830,-1,,
+Random-sign,kNN,1,30,True,1,1800,1775,1.582373613,0.25
+Random-sign,kNN,1,31,True,0,1830,-1,,
+Random-sign,kNN,1,32,True,0,1830,-1,,
+Random-sign,kNN,1,33,True,1,90,80,1.600781059,0.25
+Random-sign,kNN,1,34,True,1,480,456,1.600781059,0.25
+Random-sign,kNN,1,35,True,1,60,36,1.618979231,0.25
+Random-sign,kNN,1,36,True,0,1830,-1,,
+Random-sign,kNN,1,37,True,1,60,52,1.655955162,0.25
+Random-sign,kNN,1,38,True,0,1830,-1,,
+Random-sign,kNN,1,39,True,0,1830,-1,,
+Random-sign,kNN,1,40,True,1,30,5,1.587303137,0.25
+Random-sign,kNN,1,41,True,1,1230,1219,1.521974458,0.25
+Random-sign,kNN,1,42,True,1,30,4,1.622594373,0.25
+Random-sign,kNN,1,43,True,0,1830,-1,,
+Random-sign,kNN,1,44,True,1,1050,1033,1.633391793,0.25
+Random-sign,kNN,1,45,True,1,30,2,1.503901177,0.25
+Random-sign,kNN,1,46,True,1,30,3,1.552467794,0.25
+Random-sign,kNN,1,47,True,0,1830,-1,,
+Random-sign,kNN,1,48,True,1,30,2,1.410064272,0.25
+Random-sign,kNN,1,49,True,1,30,10,1.516832637,0.25
+Random-sign,kNN,1,50,True,0,1830,-1,,
+Random-sign,kNN,1,51,True,1,30,15,1.606870017,0.25
+Random-sign,kNN,1,52,True,0,1830,-1,,
+Random-sign,kNN,1,53,True,0,1830,-1,,
+Random-sign,kNN,1,54,True,0,1830,-1,,
+Random-sign,kNN,1,55,True,0,1830,-1,,
+Random-sign,kNN,1,56,True,1,990,966,1.552467794,0.25
+Random-sign,kNN,1,57,True,1,330,326,1.572468203,0.25
+Random-sign,kNN,1,58,True,1,30,17,1.621390221,0.25
+Random-sign,kNN,1,59,True,1,150,140,1.693277148,0.25
+Random-sign,kNN,1,60,True,0,1830,-1,,
+Random-sign,kNN,1,61,True,1,330,310,1.701332199,0.25
+Random-sign,kNN,1,62,True,0,1830,-1,,
+Random-sign,kNN,1,63,True,0,1830,-1,,
+Random-sign,kNN,1,64,True,1,810,794,1.589762168,0.25
+Random-sign,kNN,1,65,True,1,30,18,1.593443598,0.25
+Random-sign,kNN,1,66,True,1,90,76,1.6875,0.25
+Random-sign,kNN,1,67,True,1,600,581,1.652413008,0.25
+Random-sign,kNN,1,68,True,0,1830,-1,,
+Random-sign,kNN,1,69,True,0,1830,-1,,
+Random-sign,kNN,1,70,True,1,1110,1092,1.564998003,0.25
+Random-sign,kNN,1,71,True,1,240,231,1.629800601,0.25
+Random-sign,kNN,1,72,True,1,420,411,1.661841975,0.25
+Random-sign,kNN,1,73,True,1,300,281,1.755571488,0.25
+Random-sign,kNN,1,74,True,1,60,32,1.690968657,0.25
+Random-sign,kNN,1,75,True,1,180,178,1.753345017,0.25
+Random-sign,kNN,1,76,True,1,90,76,1.655955162,0.25
+Random-sign,kNN,1,77,True,1,30,21,1.594668853,0.25
+Random-sign,kNN,1,78,True,0,1830,-1,,
+Random-sign,kNN,1,79,True,0,1830,-1,,
+Random-sign,kNN,1,80,True,1,120,119,1.541103501,0.25
+Random-sign,kNN,1,81,True,0,1830,-1,,
+Random-sign,kNN,1,82,True,1,30,7,1.451023346,0.25
+Random-sign,kNN,1,83,True,0,1830,-1,,
+Random-sign,kNN,1,84,True,1,30,13,1.595893167,0.25
+Random-sign,kNN,1,85,True,1,30,8,1.703626646,0.25
+Random-sign,kNN,1,86,True,0,1830,-1,,
+Random-sign,kNN,1,87,True,0,1830,-1,,
+Random-sign,kNN,1,88,True,0,1830,-1,,
+Random-sign,kNN,1,89,True,1,30,3,1.590990258,0.25
+Random-sign,kNN,1,90,True,1,690,674,1.636975107,0.25
+Random-sign,kNN,1,91,True,1,330,320,1.663016837,0.25
+Random-sign,kNN,1,92,True,0,1830,-1,,
+Random-sign,kNN,1,93,True,1,30,29,1.590990258,0.25
+Random-sign,kNN,1,94,True,1,210,188,1.623797632,0.25
+Random-sign,kNN,1,95,True,0,1830,-1,,
+Random-sign,kNN,1,96,True,0,1830,-1,,
+Random-sign,kNN,1,97,True,0,1830,-1,,
+Random-sign,kNN,1,98,True,0,1830,-1,,
+Random-sign,kNN,1,99,True,1,1380,1376,1.537296735,0.25
+Random-sign,kNN,2,0,True,1,30,26,1.693277148,0.25
+Random-sign,kNN,2,1,True,0,1830,-1,,
+Random-sign,kNN,2,2,True,0,1830,-1,,
+Random-sign,kNN,2,3,True,0,1830,-1,,
+Random-sign,kNN,2,4,True,1,90,90,1.541103501,0.25
+Random-sign,kNN,2,5,True,0,1830,-1,,
+Random-sign,kNN,2,6,True,0,1830,-1,,
+Random-sign,kNN,2,7,True,0,1830,-1,,
+Random-sign,kNN,2,8,True,0,1830,-1,,
+Random-sign,kNN,2,9,True,1,150,143,1.667708008,0.25
+Random-sign,kNN,2,10,True,1,120,92,1.627402071,0.25
+Random-sign,kNN,2,11,True,0,1830,-1,,
+Random-sign,kNN,2,12,True,1,30,13,1.5625,0.25
+Random-sign,kNN,2,13,True,1,60,51,1.586072193,0.25
+Random-sign,kNN,2,14,True,0,1830,-1,,
+Random-sign,kNN,2,15,True,1,30,20,1.726403415,0.25
+Random-sign,kNN,2,16,True,0,1830,-1,,
+Random-sign,kNN,2,17,True,1,210,205,1.682864002,0.25
+Random-sign,kNN,2,18,True,1,30,9,1.642929929,0.25
+Random-sign,kNN,2,19,True,1,1530,1502,1.756683665,0.25
+Random-sign,kNN,2,20,True,1,30,3,1.532206334,0.25
+Random-sign,kNN,2,21,True,1,30,9,1.650047348,0.25
+Random-sign,kNN,2,22,True,0,1830,-1,,
+Random-sign,kNN,2,23,True,0,1830,-1,,
+Random-sign,kNN,2,24,True,0,1830,-1,,
+Random-sign,kNN,2,25,True,0,1830,-1,,
+Random-sign,kNN,2,26,True,1,120,91,1.717328958,0.25
+Random-sign,kNN,2,27,True,1,570,546,1.457737974,0.25
+Random-sign,kNN,2,28,True,1,60,48,1.595893167,0.25
+Random-sign,kNN,2,29,True,0,1830,-1,,
+Random-sign,kNN,2,30,True,0,1830,-1,,
+Random-sign,kNN,2,31,True,0,1830,-1,,
+Random-sign,kNN,2,32,True,0,1830,-1,,
+Random-sign,kNN,2,33,True,1,60,40,1.678215198,0.25
+Random-sign,kNN,2,34,True,1,1380,1367,1.61172462,0.25
+Random-sign,kNN,2,35,True,1,30,30,1.652413008,0.25
+Random-sign,kNN,2,36,True,0,1830,-1,,
+Random-sign,kNN,2,37,True,1,60,58,1.626201479,0.25
+Random-sign,kNN,2,38,True,0,1830,-1,,
+Random-sign,kNN,2,39,True,0,1830,-1,,
+Random-sign,kNN,2,40,True,1,30,1,1.516832637,0.25
+Random-sign,kNN,2,41,True,1,870,869,1.728664586,0.25
+Random-sign,kNN,2,42,True,1,60,44,1.559997997,0.25
+Random-sign,kNN,2,43,True,0,1830,-1,,
+Random-sign,kNN,2,44,True,1,330,310,1.697884713,0.25
+Random-sign,kNN,2,45,True,1,30,4,1.489546911,0.25
+Random-sign,kNN,2,46,True,1,30,14,1.61172462,0.25
+Random-sign,kNN,2,47,True,1,240,217,1.5922174,0.25
+Random-sign,kNN,2,48,True,1,30,1,1.465754925,0.25
+Random-sign,kNN,2,49,True,1,30,7,1.55623745,0.25
+Random-sign,kNN,2,50,True,0,1830,-1,,
+Random-sign,kNN,2,51,True,1,30,8,1.51425518,0.25
+Random-sign,kNN,2,52,True,0,1830,-1,,
+Random-sign,kNN,2,53,True,0,1830,-1,,
+Random-sign,kNN,2,54,True,0,1830,-1,,
+Random-sign,kNN,2,55,True,0,1830,-1,,
+Random-sign,kNN,2,56,True,1,270,241,1.711632992,0.25
+Random-sign,kNN,2,57,True,1,300,298,1.640550594,0.25
+Random-sign,kNN,2,58,True,1,180,152,1.610512341,0.25
+Random-sign,kNN,2,59,True,1,930,919,1.641740692,0.25
+Random-sign,kNN,2,60,True,0,1830,-1,,
+Random-sign,kNN,2,61,True,1,330,320,1.645305823,0.25
+Random-sign,kNN,2,62,True,0,1830,-1,,
+Random-sign,kNN,2,63,True,0,1830,-1,,
+Random-sign,kNN,2,64,True,0,1830,-1,,
+Random-sign,kNN,2,65,True,1,30,18,1.573709789,0.25
+Random-sign,kNN,2,66,True,1,1530,1503,1.658312395,0.25
+Random-sign,kNN,2,67,True,1,1590,1587,1.665364074,0.25
+Random-sign,kNN,2,68,True,0,1830,-1,,
+Random-sign,kNN,2,69,True,0,1830,-1,,
+Random-sign,kNN,2,70,True,0,1830,-1,,
+Random-sign,kNN,2,71,True,0,1830,-1,,
+Random-sign,kNN,2,72,True,0,1830,-1,,
+Random-sign,kNN,2,73,True,0,1830,-1,,
+Random-sign,kNN,2,74,True,1,90,72,1.701332199,0.25
+Random-sign,kNN,2,75,True,0,1830,-1,,
+Random-sign,kNN,2,76,True,1,30,29,1.532206334,0.25
+Random-sign,kNN,2,77,True,1,60,60,1.578666368,0.25
+Random-sign,kNN,2,78,True,0,1830,-1,,
+Random-sign,kNN,2,79,True,0,1830,-1,,
+Random-sign,kNN,2,80,True,1,90,80,1.641740692,0.25
+Random-sign,kNN,2,81,True,0,1830,-1,,
+Random-sign,kNN,2,82,True,1,30,11,1.542370335,0.25
+Random-sign,kNN,2,83,True,0,1830,-1,,
+Random-sign,kNN,2,84,True,0,1830,-1,,
+Random-sign,kNN,2,85,True,1,30,4,1.623797632,0.25
+Random-sign,kNN,2,86,True,0,1830,-1,,
+Random-sign,kNN,2,87,True,0,1830,-1,,
+Random-sign,kNN,2,88,True,1,1410,1381,1.599560487,0.25
+Random-sign,kNN,2,89,True,1,30,27,1.612935988,0.25
+Random-sign,kNN,2,90,True,1,780,751,1.584840292,0.25
+Random-sign,kNN,2,91,True,1,450,438,1.598338982,0.25
+Random-sign,kNN,2,92,True,0,1830,-1,,
+Random-sign,kNN,2,93,True,1,30,21,1.730922803,0.25
+Random-sign,kNN,2,94,True,1,270,253,1.626201479,0.25
+Random-sign,kNN,2,95,True,0,1830,-1,,
+Random-sign,kNN,2,96,True,1,60,53,1.719602062,0.25
+Random-sign,kNN,2,97,True,0,1830,-1,,
+Random-sign,kNN,2,98,True,0,1830,-1,,
+Random-sign,kNN,2,99,True,1,450,444,1.552467794,0.25
+Random-sign,kNN,3,0,True,1,30,4,1.600781059,0.25
+Random-sign,kNN,3,1,True,0,1830,-1,,
+Random-sign,kNN,3,2,True,0,1830,-1,,
+Random-sign,kNN,3,3,True,0,1830,-1,,
+Random-sign,kNN,3,4,True,1,390,387,1.482976315,0.25
+Random-sign,kNN,3,5,True,0,1830,-1,,
+Random-sign,kNN,3,6,True,0,1830,-1,,
+Random-sign,kNN,3,7,True,0,1830,-1,,
+Random-sign,kNN,3,8,True,0,1830,-1,,
+Random-sign,kNN,3,9,True,1,300,275,1.615355998,0.25
+Random-sign,kNN,3,10,True,1,60,42,1.710491523,0.25
+Random-sign,kNN,3,11,True,0,1830,-1,,
+Random-sign,kNN,3,12,True,1,30,13,1.638167803,0.25
+Random-sign,kNN,3,13,True,1,60,40,1.516832637,0.25
+Random-sign,kNN,3,14,True,0,1830,-1,,
+Random-sign,kNN,3,15,True,1,360,341,1.620185175,0.25
+Random-sign,kNN,3,16,True,0,1830,-1,,
+Random-sign,kNN,3,17,True,1,150,145,1.635781541,0.25
+Random-sign,kNN,3,18,True,1,30,16,1.690968657,0.25
+Random-sign,kNN,3,19,True,0,1830,-1,,
+Random-sign,kNN,3,20,True,1,30,5,1.525819452,0.25
+Random-sign,kNN,3,21,True,1,30,16,1.614146446,0.25
+Random-sign,kNN,3,22,True,0,1830,-1,,
+Random-sign,kNN,3,23,True,0,1830,-1,,
+Random-sign,kNN,3,24,True,0,1830,-1,,
+Random-sign,kNN,3,25,True,0,1830,-1,,
+Random-sign,kNN,3,26,True,1,60,43,1.690968657,0.25
+Random-sign,kNN,3,27,True,1,1470,1448,1.690968657,0.25
+Random-sign,kNN,3,28,True,1,150,146,1.587303137,0.25
+Random-sign,kNN,3,29,True,0,1830,-1,,
+Random-sign,kNN,3,30,True,1,1080,1054,1.629800601,0.25
+Random-sign,kNN,3,31,True,0,1830,-1,,
+Random-sign,kNN,3,32,True,0,1830,-1,,
+Random-sign,kNN,3,33,True,1,60,35,1.588533128,0.25
+Random-sign,kNN,3,34,True,0,1830,-1,,
+Random-sign,kNN,3,35,True,1,60,53,1.623797632,0.25
+Random-sign,kNN,3,36,True,0,1830,-1,,
+Random-sign,kNN,3,37,True,1,30,4,1.652413008,0.25
+Random-sign,kNN,3,38,True,0,1830,-1,,
+Random-sign,kNN,3,39,True,0,1830,-1,,
+Random-sign,kNN,3,40,True,1,30,7,1.490857555,0.25
+Random-sign,kNN,3,41,True,1,600,583,1.538566703,0.25
+Random-sign,kNN,3,42,True,1,90,74,1.577428683,0.25
+Random-sign,kNN,3,43,True,0,1830,-1,,
+Random-sign,kNN,3,44,True,1,930,907,1.594668853,0.25
+Random-sign,kNN,3,45,True,1,30,2,1.465754925,0.25
+Random-sign,kNN,3,46,True,1,30,16,1.665364074,0.25
+Random-sign,kNN,3,47,True,1,1080,1058,1.71391365,0.25
+Random-sign,kNN,3,48,True,1,30,6,1.37783798,0.25
+Random-sign,kNN,3,49,True,1,30,9,1.48033991,0.25
+Random-sign,kNN,3,50,True,0,1830,-1,,
+Random-sign,kNN,3,51,True,1,30,8,1.534753645,0.25
+Random-sign,kNN,3,52,True,0,1830,-1,,
+Random-sign,kNN,3,53,True,0,1830,-1,,
+Random-sign,kNN,3,54,True,0,1830,-1,,
+Random-sign,kNN,3,55,True,0,1830,-1,,
+Random-sign,kNN,3,56,True,1,90,65,1.590990258,0.25
+Random-sign,kNN,3,57,True,1,1080,1073,1.738803468,0.25
+Random-sign,kNN,3,58,True,1,30,23,1.610512341,0.25
+Random-sign,kNN,3,59,True,0,1830,-1,,
+Random-sign,kNN,3,60,True,1,420,403,1.797350481,0.25
+Random-sign,kNN,3,61,True,1,240,238,1.625,0.25
+Random-sign,kNN,3,62,True,0,1830,-1,,
+Random-sign,kNN,3,63,True,0,1830,-1,,
+Random-sign,kNN,3,64,True,0,1830,-1,,
+Random-sign,kNN,3,65,True,1,30,2,1.485608041,0.25
+Random-sign,kNN,3,66,True,1,90,90,1.539835624,0.25
+Random-sign,kNN,3,67,True,1,480,469,1.66887874,0.25
+Random-sign,kNN,3,68,True,0,1830,-1,,
+Random-sign,kNN,3,69,True,0,1830,-1,,
+Random-sign,kNN,3,70,True,1,1560,1557,1.648863245,0.25
+Random-sign,kNN,3,71,True,0,1830,-1,,
+Random-sign,kNN,3,72,True,0,1830,-1,,
+Random-sign,kNN,3,73,True,1,1350,1322,1.707062535,0.25
+Random-sign,kNN,3,74,True,1,120,118,1.590990258,0.25
+Random-sign,kNN,3,75,True,0,1830,-1,,
+Random-sign,kNN,3,76,True,1,30,21,1.54616461,0.25
+Random-sign,kNN,3,77,True,1,90,79,1.665364074,0.25
+Random-sign,kNN,3,78,True,0,1830,-1,,
+Random-sign,kNN,3,79,True,0,1830,-1,,
+Random-sign,kNN,3,80,True,1,30,20,1.67588596,0.25
+Random-sign,kNN,3,81,True,1,900,899,1.680541207,0.25
+Random-sign,kNN,3,82,True,1,30,1,1.501301519,0.25
+Random-sign,kNN,3,83,True,0,1830,-1,,
+Random-sign,kNN,3,84,True,1,1560,1556,1.636975107,0.25
+Random-sign,kNN,3,85,True,1,60,44,1.603219417,0.25
+Random-sign,kNN,3,86,True,0,1830,-1,,
+Random-sign,kNN,3,87,True,0,1830,-1,,
+Random-sign,kNN,3,88,True,0,1830,-1,,
+Random-sign,kNN,3,89,True,1,60,31,1.680541207,0.25
+Random-sign,kNN,3,90,True,1,30,20,1.609299149,0.25
+Random-sign,kNN,3,91,True,1,870,861,1.587303137,0.25
+Random-sign,kNN,3,92,True,0,1830,-1,,
+Random-sign,kNN,3,93,True,1,30,5,1.529654781,0.25
+Random-sign,kNN,3,94,True,1,1200,1199,1.615355998,0.25
+Random-sign,kNN,3,95,True,0,1830,-1,,
+Random-sign,kNN,3,96,True,1,240,217,1.625,0.25
+Random-sign,kNN,3,97,True,0,1830,-1,,
+Random-sign,kNN,3,98,True,0,1830,-1,,
+Random-sign,kNN,3,99,True,1,480,451,1.66887874,0.25
+Random-sign,kNN,4,0,True,1,60,50,1.582373613,0.25
+Random-sign,kNN,4,1,True,1,390,364,1.653594569,0.25
+Random-sign,kNN,4,2,True,0,1830,-1,,
+Random-sign,kNN,4,3,True,0,1830,-1,,
+Random-sign,kNN,4,4,True,1,240,230,1.605654072,0.25
+Random-sign,kNN,4,5,True,0,1830,-1,,
+Random-sign,kNN,4,6,True,0,1830,-1,,
+Random-sign,kNN,4,7,True,0,1830,-1,,
+Random-sign,kNN,4,8,True,0,1830,-1,,
+Random-sign,kNN,4,9,True,1,1320,1311,1.578666368,0.25
+Random-sign,kNN,4,10,True,1,840,827,1.664190869,0.25
+Random-sign,kNN,4,11,True,0,1830,-1,,
+Random-sign,kNN,4,12,True,1,30,2,1.569982086,0.25
+Random-sign,kNN,4,13,True,1,30,5,1.572468203,0.25
+Random-sign,kNN,4,14,True,0,1830,-1,,
+Random-sign,kNN,4,15,True,1,120,117,1.616564645,0.25
+Random-sign,kNN,4,16,True,0,1830,-1,,
+Random-sign,kNN,4,17,True,1,210,200,1.576190027,0.25
+Random-sign,kNN,4,18,True,1,30,21,1.625,0.25
+Random-sign,kNN,4,19,True,0,1830,-1,,
+Random-sign,kNN,4,20,True,1,30,5,1.603219417,0.25
+Random-sign,kNN,4,21,True,1,120,103,1.622594373,0.25
+Random-sign,kNN,4,22,True,0,1830,-1,,
+Random-sign,kNN,4,23,True,0,1830,-1,,
+Random-sign,kNN,4,24,True,0,1830,-1,,
+Random-sign,kNN,4,25,True,0,1830,-1,,
+Random-sign,kNN,4,26,True,1,30,7,1.639359631,0.25
+Random-sign,kNN,4,27,True,1,180,165,1.530931089,0.25
+Random-sign,kNN,4,28,True,1,120,117,1.579903082,0.25
+Random-sign,kNN,4,29,True,0,1830,-1,,
+Random-sign,kNN,4,30,True,1,630,617,1.572468203,0.25
+Random-sign,kNN,4,31,True,0,1830,-1,,
+Random-sign,kNN,4,32,True,1,1200,1195,1.621390221,0.25
+Random-sign,kNN,4,33,True,1,240,231,1.603219417,0.25
+Random-sign,kNN,4,34,True,1,1560,1548,1.620185175,0.25
+Random-sign,kNN,4,35,True,1,30,3,1.5922174,0.25
+Random-sign,kNN,4,36,True,0,1830,-1,,
+Random-sign,kNN,4,37,True,1,30,9,1.642929929,0.25
+Random-sign,kNN,4,38,True,0,1830,-1,,
+Random-sign,kNN,4,39,True,0,1830,-1,,
+Random-sign,kNN,4,40,True,1,30,2,1.582373613,0.25
+Random-sign,kNN,4,41,True,1,660,638,1.701332199,0.25
+Random-sign,kNN,4,42,True,1,30,4,1.572468203,0.25
+Random-sign,kNN,4,43,True,0,1830,-1,,
+Random-sign,kNN,4,44,True,1,540,524,1.622594373,0.25
+Random-sign,kNN,4,45,True,1,30,2,1.511673328,0.25
+Random-sign,kNN,4,46,True,1,30,7,1.582373613,0.25
+Random-sign,kNN,4,47,True,0,1830,-1,,
+Random-sign,kNN,4,48,True,1,30,3,1.501301519,0.25
+Random-sign,kNN,4,49,True,1,30,21,1.595893167,0.25
+Random-sign,kNN,4,50,True,0,1830,-1,,
+Random-sign,kNN,4,51,True,1,30,9,1.587303137,0.25
+Random-sign,kNN,4,52,True,0,1830,-1,,
+Random-sign,kNN,4,53,True,0,1830,-1,,
+Random-sign,kNN,4,54,True,0,1830,-1,,
+Random-sign,kNN,4,55,True,0,1830,-1,,
+Random-sign,kNN,4,56,True,1,1170,1156,1.559997997,0.25
+Random-sign,kNN,4,57,True,1,870,842,1.606870017,0.25
+Random-sign,kNN,4,58,True,1,150,144,1.598338982,0.25
+Random-sign,kNN,4,59,True,0,1830,-1,,
+Random-sign,kNN,4,60,True,0,1830,-1,,
+Random-sign,kNN,4,61,True,1,1290,1275,1.5637495,0.25
+Random-sign,kNN,4,62,True,0,1830,-1,,
+Random-sign,kNN,4,63,True,0,1830,-1,,
+Random-sign,kNN,4,64,True,0,1830,-1,,
+Random-sign,kNN,4,65,True,1,30,2,1.506496349,0.25
+Random-sign,kNN,4,66,True,1,90,89,1.707062535,0.25
+Random-sign,kNN,4,67,True,1,510,508,1.652413008,0.25
+Random-sign,kNN,4,68,True,0,1830,-1,,
+Random-sign,kNN,4,69,True,0,1830,-1,,
+Random-sign,kNN,4,70,True,0,1830,-1,,
+Random-sign,kNN,4,71,True,0,1830,-1,,
+Random-sign,kNN,4,72,True,0,1830,-1,,
+Random-sign,kNN,4,73,True,0,1830,-1,,
+Random-sign,kNN,4,74,True,1,300,289,1.602000702,0.25
+Random-sign,kNN,4,75,True,0,1830,-1,,
+Random-sign,kNN,4,76,True,1,180,151,1.56873755,0.25
+Random-sign,kNN,4,77,True,1,30,29,1.605654072,0.25
+Random-sign,kNN,4,78,True,0,1830,-1,,
+Random-sign,kNN,4,79,True,1,90,65,1.609299149,0.25
+Random-sign,kNN,4,80,True,1,30,7,1.511673328,0.25
+Random-sign,kNN,4,81,True,1,1410,1400,1.642929929,0.25
+Random-sign,kNN,4,82,True,1,30,1,1.509087058,0.25
+Random-sign,kNN,4,83,True,0,1830,-1,,
+Random-sign,kNN,4,84,True,0,1830,-1,,
+Random-sign,kNN,4,85,True,1,30,2,1.599560487,0.25
+Random-sign,kNN,4,86,True,0,1830,-1,,
+Random-sign,kNN,4,87,True,0,1830,-1,,
+Random-sign,kNN,4,88,True,1,1680,1670,1.695582496,0.25
+Random-sign,kNN,4,89,True,1,30,21,1.543636129,0.25
+Random-sign,kNN,4,90,True,1,300,294,1.654775287,0.25
+Random-sign,kNN,4,91,True,1,510,489,1.578666368,0.25
+Random-sign,kNN,4,92,True,0,1830,-1,,
+Random-sign,kNN,4,93,True,1,30,7,1.612935988,0.25
+Random-sign,kNN,4,94,True,1,270,266,1.696733995,0.25
+Random-sign,kNN,4,95,True,0,1830,-1,,
+Random-sign,kNN,4,96,True,1,360,344,1.701332199,0.25
+Random-sign,kNN,4,97,True,0,1830,-1,,
+Random-sign,kNN,4,98,True,0,1830,-1,,
+Random-sign,kNN,4,99,True,1,540,540,1.593443598,0.25
+SimBA,kNN,0,0,True,0,98,-1,,
+SimBA,kNN,0,1,True,0,98,-1,,
+SimBA,kNN,0,2,True,0,96,-1,,
+SimBA,kNN,0,3,True,0,94,-1,,
+SimBA,kNN,0,4,True,0,85,-1,,
+SimBA,kNN,0,5,True,0,94,-1,,
+SimBA,kNN,0,6,True,0,92,-1,,
+SimBA,kNN,0,7,True,0,93,-1,,
+SimBA,kNN,0,8,True,0,86,-1,,
+SimBA,kNN,0,9,True,0,91,-1,,
+SimBA,kNN,0,10,True,0,94,-1,,
+SimBA,kNN,0,11,True,0,92,-1,,
+SimBA,kNN,0,12,True,1,32,32,1.131923142,0.25
+SimBA,kNN,0,13,True,0,83,-1,,
+SimBA,kNN,0,14,True,0,89,-1,,
+SimBA,kNN,0,15,True,1,45,45,1.098649739,0.25
+SimBA,kNN,0,16,True,0,97,-1,,
+SimBA,kNN,0,17,True,0,94,-1,,
+SimBA,kNN,0,18,True,0,89,-1,,
+SimBA,kNN,0,19,True,0,97,-1,,
+SimBA,kNN,0,20,True,0,95,-1,,
+SimBA,kNN,0,21,True,0,99,-1,,
+SimBA,kNN,0,22,True,0,91,-1,,
+SimBA,kNN,0,23,True,0,92,-1,,
+SimBA,kNN,0,24,True,0,95,-1,,
+SimBA,kNN,0,25,True,0,97,-1,,
+SimBA,kNN,0,26,True,1,120,120,1.277815519,0.25
+SimBA,kNN,0,27,True,0,91,-1,,
+SimBA,kNN,0,28,True,1,80,80,1.380670127,0.25
+SimBA,kNN,0,29,True,0,92,-1,,
+SimBA,kNN,0,30,True,0,90,-1,,
+SimBA,kNN,0,31,True,0,90,-1,,
+SimBA,kNN,0,32,True,0,91,-1,,
+SimBA,kNN,0,33,True,0,90,-1,,
+SimBA,kNN,0,34,True,0,84,-1,,
+SimBA,kNN,0,35,True,0,94,-1,,
+SimBA,kNN,0,36,True,0,92,-1,,
+SimBA,kNN,0,37,True,0,87,-1,,
+SimBA,kNN,0,38,True,0,93,-1,,
+SimBA,kNN,0,39,True,0,93,-1,,
+SimBA,kNN,0,40,True,1,13,13,0.6123724357,0.25
+SimBA,kNN,0,41,True,0,89,-1,,
+SimBA,kNN,0,42,True,0,99,-1,,
+SimBA,kNN,0,43,True,0,88,-1,,
+SimBA,kNN,0,44,True,0,89,-1,,
+SimBA,kNN,0,45,True,1,60,60,1.4375,0.25
+SimBA,kNN,0,46,True,1,30,30,1.04208325,0.25
+SimBA,kNN,0,47,True,0,91,-1,,
+SimBA,kNN,0,48,True,1,12,12,0.6281172263,0.25
+SimBA,kNN,0,49,True,0,97,-1,,
+SimBA,kNN,0,50,True,0,99,-1,,
+SimBA,kNN,0,51,True,0,91,-1,,
+SimBA,kNN,0,52,True,0,91,-1,,
+SimBA,kNN,0,53,True,0,89,-1,,
+SimBA,kNN,0,54,True,0,98,-1,,
+SimBA,kNN,0,55,True,0,89,-1,,
+SimBA,kNN,0,56,True,0,91,-1,,
+SimBA,kNN,0,57,True,0,97,-1,,
+SimBA,kNN,0,58,True,0,91,-1,,
+SimBA,kNN,0,59,True,0,96,-1,,
+SimBA,kNN,0,60,True,0,98,-1,,
+SimBA,kNN,0,61,True,0,88,-1,,
+SimBA,kNN,0,62,True,0,88,-1,,
+SimBA,kNN,0,63,True,0,100,-1,,
+SimBA,kNN,0,64,True,0,86,-1,,
+SimBA,kNN,0,65,True,0,94,-1,,
+SimBA,kNN,0,66,True,0,89,-1,,
+SimBA,kNN,0,67,True,0,93,-1,,
+SimBA,kNN,0,68,True,0,98,-1,,
+SimBA,kNN,0,69,True,0,93,-1,,
+SimBA,kNN,0,70,True,0,94,-1,,
+SimBA,kNN,0,71,True,0,88,-1,,
+SimBA,kNN,0,72,True,0,93,-1,,
+SimBA,kNN,0,73,True,0,93,-1,,
+SimBA,kNN,0,74,True,0,92,-1,,
+SimBA,kNN,0,75,True,0,90,-1,,
+SimBA,kNN,0,76,True,0,93,-1,,
+SimBA,kNN,0,77,True,0,84,-1,,
+SimBA,kNN,0,78,True,0,97,-1,,
+SimBA,kNN,0,79,True,0,87,-1,,
+SimBA,kNN,0,80,True,0,89,-1,,
+SimBA,kNN,0,81,True,0,88,-1,,
+SimBA,kNN,0,82,True,1,30,30,1.04208325,0.25
+SimBA,kNN,0,83,True,0,94,-1,,
+SimBA,kNN,0,84,True,0,92,-1,,
+SimBA,kNN,0,85,True,1,88,88,1.352081728,0.25
+SimBA,kNN,0,86,True,0,95,-1,,
+SimBA,kNN,0,87,True,0,94,-1,,
+SimBA,kNN,0,88,True,0,83,-1,,
+SimBA,kNN,0,89,True,0,97,-1,,
+SimBA,kNN,0,90,True,1,143,143,1.235857496,0.25
+SimBA,kNN,0,91,True,0,85,-1,,
+SimBA,kNN,0,92,True,0,94,-1,,
+SimBA,kNN,0,93,True,0,94,-1,,
+SimBA,kNN,0,94,True,1,84,84,1.640550594,0.25
+SimBA,kNN,0,95,True,0,95,-1,,
+SimBA,kNN,0,96,True,0,87,-1,,
+SimBA,kNN,0,97,True,0,88,-1,,
+SimBA,kNN,0,98,True,0,97,-1,,
+SimBA,kNN,0,99,True,0,92,-1,,
+SimBA,kNN,1,0,True,0,98,-1,,
+SimBA,kNN,1,1,True,0,98,-1,,
+SimBA,kNN,1,2,True,0,96,-1,,
+SimBA,kNN,1,3,True,0,94,-1,,
+SimBA,kNN,1,4,True,0,85,-1,,
+SimBA,kNN,1,5,True,0,94,-1,,
+SimBA,kNN,1,6,True,0,92,-1,,
+SimBA,kNN,1,7,True,0,93,-1,,
+SimBA,kNN,1,8,True,0,86,-1,,
+SimBA,kNN,1,9,True,0,91,-1,,
+SimBA,kNN,1,10,True,0,94,-1,,
+SimBA,kNN,1,11,True,0,92,-1,,
+SimBA,kNN,1,12,True,1,30,30,1.098649739,0.25
+SimBA,kNN,1,13,True,0,83,-1,,
+SimBA,kNN,1,14,True,0,89,-1,,
+SimBA,kNN,1,15,True,1,102,102,1.240589578,0.25
+SimBA,kNN,1,16,True,0,97,-1,,
+SimBA,kNN,1,17,True,0,94,-1,,
+SimBA,kNN,1,18,True,0,89,-1,,
+SimBA,kNN,1,19,True,0,97,-1,,
+SimBA,kNN,1,20,True,0,95,-1,,
+SimBA,kNN,1,21,True,0,99,-1,,
+SimBA,kNN,1,22,True,0,91,-1,,
+SimBA,kNN,1,23,True,0,92,-1,,
+SimBA,kNN,1,24,True,0,95,-1,,
+SimBA,kNN,1,25,True,0,97,-1,,
+SimBA,kNN,1,26,True,1,47,47,0.9164298937,0.25
+SimBA,kNN,1,27,True,0,91,-1,,
+SimBA,kNN,1,28,True,1,127,127,1.303540851,0.25
+SimBA,kNN,1,29,True,0,92,-1,,
+SimBA,kNN,1,30,True,0,90,-1,,
+SimBA,kNN,1,31,True,0,90,-1,,
+SimBA,kNN,1,32,True,0,91,-1,,
+SimBA,kNN,1,33,True,0,90,-1,,
+SimBA,kNN,1,34,True,0,84,-1,,
+SimBA,kNN,1,35,True,0,94,-1,,
+SimBA,kNN,1,36,True,0,92,-1,,
+SimBA,kNN,1,37,True,0,87,-1,,
+SimBA,kNN,1,38,True,0,93,-1,,
+SimBA,kNN,1,39,True,0,93,-1,,
+SimBA,kNN,1,40,True,1,5,5,0.4330127019,0.25
+SimBA,kNN,1,41,True,0,89,-1,,
+SimBA,kNN,1,42,True,0,99,-1,,
+SimBA,kNN,1,43,True,0,88,-1,,
+SimBA,kNN,1,44,True,0,89,-1,,
+SimBA,kNN,1,45,True,1,44,44,1.313987253,0.25
+SimBA,kNN,1,46,True,1,39,39,1.197327754,0.25
+SimBA,kNN,1,47,True,0,91,-1,,
+SimBA,kNN,1,48,True,1,9,9,0.5038911093,0.25
+SimBA,kNN,1,49,True,0,97,-1,,
+SimBA,kNN,1,50,True,0,99,-1,,
+SimBA,kNN,1,51,True,0,91,-1,,
+SimBA,kNN,1,52,True,0,91,-1,,
+SimBA,kNN,1,53,True,0,89,-1,,
+SimBA,kNN,1,54,True,0,98,-1,,
+SimBA,kNN,1,55,True,0,89,-1,,
+SimBA,kNN,1,56,True,0,91,-1,,
+SimBA,kNN,1,57,True,0,97,-1,,
+SimBA,kNN,1,58,True,0,91,-1,,
+SimBA,kNN,1,59,True,0,96,-1,,
+SimBA,kNN,1,60,True,0,98,-1,,
+SimBA,kNN,1,61,True,0,88,-1,,
+SimBA,kNN,1,62,True,0,88,-1,,
+SimBA,kNN,1,63,True,0,100,-1,,
+SimBA,kNN,1,64,True,0,86,-1,,
+SimBA,kNN,1,65,True,0,94,-1,,
+SimBA,kNN,1,66,True,0,89,-1,,
+SimBA,kNN,1,67,True,0,93,-1,,
+SimBA,kNN,1,68,True,0,98,-1,,
+SimBA,kNN,1,69,True,0,93,-1,,
+SimBA,kNN,1,70,True,0,94,-1,,
+SimBA,kNN,1,71,True,0,88,-1,,
+SimBA,kNN,1,72,True,0,93,-1,,
+SimBA,kNN,1,73,True,0,93,-1,,
+SimBA,kNN,1,74,True,0,92,-1,,
+SimBA,kNN,1,75,True,0,90,-1,,
+SimBA,kNN,1,76,True,0,93,-1,,
+SimBA,kNN,1,77,True,0,84,-1,,
+SimBA,kNN,1,78,True,0,97,-1,,
+SimBA,kNN,1,79,True,0,87,-1,,
+SimBA,kNN,1,80,True,0,89,-1,,
+SimBA,kNN,1,81,True,0,88,-1,,
+SimBA,kNN,1,82,True,1,29,29,0.8385254916,0.25
+SimBA,kNN,1,83,True,0,94,-1,,
+SimBA,kNN,1,84,True,0,92,-1,,
+SimBA,kNN,1,85,True,1,78,78,1.162567202,0.25
+SimBA,kNN,1,86,True,0,95,-1,,
+SimBA,kNN,1,87,True,0,94,-1,,
+SimBA,kNN,1,88,True,0,83,-1,,
+SimBA,kNN,1,89,True,0,97,-1,,
+SimBA,kNN,1,90,True,1,91,91,1.182555496,0.25
+SimBA,kNN,1,91,True,0,85,-1,,
+SimBA,kNN,1,92,True,0,94,-1,,
+SimBA,kNN,1,93,True,0,94,-1,,
+SimBA,kNN,1,94,True,1,75,75,1.719602062,0.25
+SimBA,kNN,1,95,True,0,95,-1,,
+SimBA,kNN,1,96,True,0,87,-1,,
+SimBA,kNN,1,97,True,0,88,-1,,
+SimBA,kNN,1,98,True,0,97,-1,,
+SimBA,kNN,1,99,True,0,92,-1,,
+SimBA,kNN,2,0,True,0,98,-1,,
+SimBA,kNN,2,1,True,0,98,-1,,
+SimBA,kNN,2,2,True,0,96,-1,,
+SimBA,kNN,2,3,True,0,94,-1,,
+SimBA,kNN,2,4,True,0,85,-1,,
+SimBA,kNN,2,5,True,0,94,-1,,
+SimBA,kNN,2,6,True,0,92,-1,,
+SimBA,kNN,2,7,True,0,93,-1,,
+SimBA,kNN,2,8,True,0,86,-1,,
+SimBA,kNN,2,9,True,0,91,-1,,
+SimBA,kNN,2,10,True,0,94,-1,,
+SimBA,kNN,2,11,True,0,92,-1,,
+SimBA,kNN,2,12,True,1,50,50,1.130196333,0.25
+SimBA,kNN,2,13,True,0,83,-1,,
+SimBA,kNN,2,14,True,0,89,-1,,
+SimBA,kNN,2,15,True,1,79,79,1.202211504,0.25
+SimBA,kNN,2,16,True,0,97,-1,,
+SimBA,kNN,2,17,True,0,94,-1,,
+SimBA,kNN,2,18,True,0,89,-1,,
+SimBA,kNN,2,19,True,0,97,-1,,
+SimBA,kNN,2,20,True,0,95,-1,,
+SimBA,kNN,2,21,True,0,99,-1,,
+SimBA,kNN,2,22,True,0,91,-1,,
+SimBA,kNN,2,23,True,0,92,-1,,
+SimBA,kNN,2,24,True,0,95,-1,,
+SimBA,kNN,2,25,True,0,97,-1,,
+SimBA,kNN,2,26,True,1,79,79,1.288470508,0.25
+SimBA,kNN,2,27,True,0,91,-1,,
+SimBA,kNN,2,28,True,1,78,78,1.159202312,0.25
+SimBA,kNN,2,29,True,0,92,-1,,
+SimBA,kNN,2,30,True,0,90,-1,,
+SimBA,kNN,2,31,True,0,90,-1,,
+SimBA,kNN,2,32,True,0,91,-1,,
+SimBA,kNN,2,33,True,0,90,-1,,
+SimBA,kNN,2,34,True,0,84,-1,,
+SimBA,kNN,2,35,True,0,94,-1,,
+SimBA,kNN,2,36,True,0,92,-1,,
+SimBA,kNN,2,37,True,0,87,-1,,
+SimBA,kNN,2,38,True,0,93,-1,,
+SimBA,kNN,2,39,True,0,93,-1,,
+SimBA,kNN,2,40,True,1,6,6,0.5,0.25
+SimBA,kNN,2,41,True,0,89,-1,,
+SimBA,kNN,2,42,True,0,99,-1,,
+SimBA,kNN,2,43,True,0,88,-1,,
+SimBA,kNN,2,44,True,0,89,-1,,
+SimBA,kNN,2,45,True,1,28,28,1.009718401,0.25
+SimBA,kNN,2,46,True,1,38,38,1.032669478,0.25
+SimBA,kNN,2,47,True,0,91,-1,,
+SimBA,kNN,2,48,True,1,10,10,0.5625,0.25
+SimBA,kNN,2,49,True,0,97,-1,,
+SimBA,kNN,2,50,True,0,99,-1,,
+SimBA,kNN,2,51,True,0,91,-1,,
+SimBA,kNN,2,52,True,0,91,-1,,
+SimBA,kNN,2,53,True,0,89,-1,,
+SimBA,kNN,2,54,True,0,98,-1,,
+SimBA,kNN,2,55,True,0,89,-1,,
+SimBA,kNN,2,56,True,0,91,-1,,
+SimBA,kNN,2,57,True,0,97,-1,,
+SimBA,kNN,2,58,True,0,91,-1,,
+SimBA,kNN,2,59,True,0,96,-1,,
+SimBA,kNN,2,60,True,0,98,-1,,
+SimBA,kNN,2,61,True,0,88,-1,,
+SimBA,kNN,2,62,True,0,88,-1,,
+SimBA,kNN,2,63,True,0,100,-1,,
+SimBA,kNN,2,64,True,0,86,-1,,
+SimBA,kNN,2,65,True,0,94,-1,,
+SimBA,kNN,2,66,True,0,89,-1,,
+SimBA,kNN,2,67,True,0,93,-1,,
+SimBA,kNN,2,68,True,0,98,-1,,
+SimBA,kNN,2,69,True,0,93,-1,,
+SimBA,kNN,2,70,True,0,94,-1,,
+SimBA,kNN,2,71,True,0,88,-1,,
+SimBA,kNN,2,72,True,0,93,-1,,
+SimBA,kNN,2,73,True,0,93,-1,,
+SimBA,kNN,2,74,True,0,92,-1,,
+SimBA,kNN,2,75,True,0,90,-1,,
+SimBA,kNN,2,76,True,0,93,-1,,
+SimBA,kNN,2,77,True,0,84,-1,,
+SimBA,kNN,2,78,True,0,97,-1,,
+SimBA,kNN,2,79,True,0,87,-1,,
+SimBA,kNN,2,80,True,0,89,-1,,
+SimBA,kNN,2,81,True,0,88,-1,,
+SimBA,kNN,2,82,True,1,44,44,1.17759023,0.25
+SimBA,kNN,2,83,True,0,94,-1,,
+SimBA,kNN,2,84,True,0,92,-1,,
+SimBA,kNN,2,85,True,1,70,70,1.164246001,0.25
+SimBA,kNN,2,86,True,0,95,-1,,
+SimBA,kNN,2,87,True,0,94,-1,,
+SimBA,kNN,2,88,True,0,83,-1,,
+SimBA,kNN,2,89,True,0,97,-1,,
+SimBA,kNN,2,90,True,1,176,176,1.235857496,0.25
+SimBA,kNN,2,91,True,0,85,-1,,
+SimBA,kNN,2,92,True,0,94,-1,,
+SimBA,kNN,2,93,True,0,94,-1,,
+SimBA,kNN,2,94,True,1,74,74,1.564998003,0.25
+SimBA,kNN,2,95,True,0,95,-1,,
+SimBA,kNN,2,96,True,0,87,-1,,
+SimBA,kNN,2,97,True,0,88,-1,,
+SimBA,kNN,2,98,True,0,97,-1,,
+SimBA,kNN,2,99,True,0,92,-1,,
+SimBA,kNN,3,0,True,0,98,-1,,
+SimBA,kNN,3,1,True,0,98,-1,,
+SimBA,kNN,3,2,True,0,96,-1,,
+SimBA,kNN,3,3,True,0,94,-1,,
+SimBA,kNN,3,4,True,0,85,-1,,
+SimBA,kNN,3,5,True,0,94,-1,,
+SimBA,kNN,3,6,True,0,92,-1,,
+SimBA,kNN,3,7,True,0,93,-1,,
+SimBA,kNN,3,8,True,0,86,-1,,
+SimBA,kNN,3,9,True,0,91,-1,,
+SimBA,kNN,3,10,True,0,94,-1,,
+SimBA,kNN,3,11,True,0,92,-1,,
+SimBA,kNN,3,12,True,1,40,40,1.125,0.25
+SimBA,kNN,3,13,True,0,83,-1,,
+SimBA,kNN,3,14,True,0,89,-1,,
+SimBA,kNN,3,15,True,1,68,68,1.157516199,0.25
+SimBA,kNN,3,16,True,0,97,-1,,
+SimBA,kNN,3,17,True,0,94,-1,,
+SimBA,kNN,3,18,True,0,89,-1,,
+SimBA,kNN,3,19,True,0,97,-1,,
+SimBA,kNN,3,20,True,0,95,-1,,
+SimBA,kNN,3,21,True,0,99,-1,,
+SimBA,kNN,3,22,True,0,91,-1,,
+SimBA,kNN,3,23,True,0,92,-1,,
+SimBA,kNN,3,24,True,0,95,-1,,
+SimBA,kNN,3,25,True,0,97,-1,,
+SimBA,kNN,3,26,True,1,78,78,1.253121103,0.25
+SimBA,kNN,3,27,True,0,91,-1,,
+SimBA,kNN,3,28,True,1,133,133,1.274754878,0.25
+SimBA,kNN,3,29,True,0,92,-1,,
+SimBA,kNN,3,30,True,0,90,-1,,
+SimBA,kNN,3,31,True,0,90,-1,,
+SimBA,kNN,3,32,True,0,91,-1,,
+SimBA,kNN,3,33,True,0,90,-1,,
+SimBA,kNN,3,34,True,0,84,-1,,
+SimBA,kNN,3,35,True,0,94,-1,,
+SimBA,kNN,3,36,True,0,92,-1,,
+SimBA,kNN,3,37,True,0,87,-1,,
+SimBA,kNN,3,38,True,0,93,-1,,
+SimBA,kNN,3,39,True,0,93,-1,,
+SimBA,kNN,3,40,True,1,6,6,0.5153882032,0.25
+SimBA,kNN,3,41,True,0,89,-1,,
+SimBA,kNN,3,42,True,0,99,-1,,
+SimBA,kNN,3,43,True,0,88,-1,,
+SimBA,kNN,3,44,True,0,89,-1,,
+SimBA,kNN,3,45,True,1,22,22,0.9100137362,0.25
+SimBA,kNN,3,46,True,1,60,60,1.327297536,0.25
+SimBA,kNN,3,47,True,0,91,-1,,
+SimBA,kNN,3,48,True,1,8,8,0.5,0.25
+SimBA,kNN,3,49,True,0,97,-1,,
+SimBA,kNN,3,50,True,0,99,-1,,
+SimBA,kNN,3,51,True,0,91,-1,,
+SimBA,kNN,3,52,True,0,91,-1,,
+SimBA,kNN,3,53,True,0,89,-1,,
+SimBA,kNN,3,54,True,0,98,-1,,
+SimBA,kNN,3,55,True,0,89,-1,,
+SimBA,kNN,3,56,True,0,91,-1,,
+SimBA,kNN,3,57,True,0,97,-1,,
+SimBA,kNN,3,58,True,0,91,-1,,
+SimBA,kNN,3,59,True,0,96,-1,,
+SimBA,kNN,3,60,True,0,98,-1,,
+SimBA,kNN,3,61,True,0,88,-1,,
+SimBA,kNN,3,62,True,0,88,-1,,
+SimBA,kNN,3,63,True,0,100,-1,,
+SimBA,kNN,3,64,True,0,86,-1,,
+SimBA,kNN,3,65,True,0,94,-1,,
+SimBA,kNN,3,66,True,0,89,-1,,
+SimBA,kNN,3,67,True,0,93,-1,,
+SimBA,kNN,3,68,True,0,98,-1,,
+SimBA,kNN,3,69,True,0,93,-1,,
+SimBA,kNN,3,70,True,0,94,-1,,
+SimBA,kNN,3,71,True,0,88,-1,,
+SimBA,kNN,3,72,True,0,93,-1,,
+SimBA,kNN,3,73,True,0,93,-1,,
+SimBA,kNN,3,74,True,0,92,-1,,
+SimBA,kNN,3,75,True,0,90,-1,,
+SimBA,kNN,3,76,True,0,93,-1,,
+SimBA,kNN,3,77,True,0,84,-1,,
+SimBA,kNN,3,78,True,0,97,-1,,
+SimBA,kNN,3,79,True,0,87,-1,,
+SimBA,kNN,3,80,True,0,89,-1,,
+SimBA,kNN,3,81,True,0,88,-1,,
+SimBA,kNN,3,82,True,1,27,27,0.9100137362,0.25
+SimBA,kNN,3,83,True,0,94,-1,,
+SimBA,kNN,3,84,True,0,92,-1,,
+SimBA,kNN,3,85,True,1,77,77,1.157516199,0.25
+SimBA,kNN,3,86,True,0,95,-1,,
+SimBA,kNN,3,87,True,0,94,-1,,
+SimBA,kNN,3,88,True,0,83,-1,,
+SimBA,kNN,3,89,True,0,97,-1,,
+SimBA,kNN,3,90,True,1,211,211,1.245303678,0.25
+SimBA,kNN,3,91,True,0,85,-1,,
+SimBA,kNN,3,92,True,0,94,-1,,
+SimBA,kNN,3,93,True,0,94,-1,,
+SimBA,kNN,3,94,True,1,52,52,1.542370335,0.25
+SimBA,kNN,3,95,True,0,95,-1,,
+SimBA,kNN,3,96,True,0,87,-1,,
+SimBA,kNN,3,97,True,0,88,-1,,
+SimBA,kNN,3,98,True,0,97,-1,,
+SimBA,kNN,3,99,True,0,92,-1,,
+SimBA,kNN,4,0,True,0,98,-1,,
+SimBA,kNN,4,1,True,0,98,-1,,
+SimBA,kNN,4,2,True,0,96,-1,,
+SimBA,kNN,4,3,True,0,94,-1,,
+SimBA,kNN,4,4,True,0,85,-1,,
+SimBA,kNN,4,5,True,0,94,-1,,
+SimBA,kNN,4,6,True,0,92,-1,,
+SimBA,kNN,4,7,True,0,93,-1,,
+SimBA,kNN,4,8,True,0,86,-1,,
+SimBA,kNN,4,9,True,0,91,-1,,
+SimBA,kNN,4,10,True,0,94,-1,,
+SimBA,kNN,4,11,True,0,92,-1,,
+SimBA,kNN,4,12,True,1,47,47,1.179247642,0.25
+SimBA,kNN,4,13,True,0,83,-1,,
+SimBA,kNN,4,14,True,0,89,-1,,
+SimBA,kNN,4,15,True,1,93,93,1.060660172,0.25
+SimBA,kNN,4,16,True,0,97,-1,,
+SimBA,kNN,4,17,True,0,94,-1,,
+SimBA,kNN,4,18,True,0,89,-1,,
+SimBA,kNN,4,19,True,0,97,-1,,
+SimBA,kNN,4,20,True,0,95,-1,,
+SimBA,kNN,4,21,True,0,99,-1,,
+SimBA,kNN,4,22,True,0,91,-1,,
+SimBA,kNN,4,23,True,0,92,-1,,
+SimBA,kNN,4,24,True,0,95,-1,,
+SimBA,kNN,4,25,True,0,97,-1,,
+SimBA,kNN,4,26,True,1,82,82,1.288470508,0.25
+SimBA,kNN,4,27,True,0,91,-1,,
+SimBA,kNN,4,28,True,1,114,114,1.253121103,0.25
+SimBA,kNN,4,29,True,0,92,-1,,
+SimBA,kNN,4,30,True,0,90,-1,,
+SimBA,kNN,4,31,True,0,90,-1,,
+SimBA,kNN,4,32,True,0,91,-1,,
+SimBA,kNN,4,33,True,0,90,-1,,
+SimBA,kNN,4,34,True,0,84,-1,,
+SimBA,kNN,4,35,True,0,94,-1,,
+SimBA,kNN,4,36,True,0,92,-1,,
+SimBA,kNN,4,37,True,0,87,-1,,
+SimBA,kNN,4,38,True,0,93,-1,,
+SimBA,kNN,4,39,True,0,93,-1,,
+SimBA,kNN,4,40,True,1,7,7,0.5,0.25
+SimBA,kNN,4,41,True,0,89,-1,,
+SimBA,kNN,4,42,True,0,99,-1,,
+SimBA,kNN,4,43,True,0,88,-1,,
+SimBA,kNN,4,44,True,0,89,-1,,
+SimBA,kNN,4,45,True,1,38,38,1.164246001,0.25
+SimBA,kNN,4,46,True,1,27,27,1.013579671,0.25
+SimBA,kNN,4,47,True,0,91,-1,,
+SimBA,kNN,4,48,True,1,10,10,0.6123724357,0.25
+SimBA,kNN,4,49,True,0,97,-1,,
+SimBA,kNN,4,50,True,0,99,-1,,
+SimBA,kNN,4,51,True,0,91,-1,,
+SimBA,kNN,4,52,True,0,91,-1,,
+SimBA,kNN,4,53,True,0,89,-1,,
+SimBA,kNN,4,54,True,0,98,-1,,
+SimBA,kNN,4,55,True,0,89,-1,,
+SimBA,kNN,4,56,True,0,91,-1,,
+SimBA,kNN,4,57,True,0,97,-1,,
+SimBA,kNN,4,58,True,0,91,-1,,
+SimBA,kNN,4,59,True,0,96,-1,,
+SimBA,kNN,4,60,True,0,98,-1,,
+SimBA,kNN,4,61,True,0,88,-1,,
+SimBA,kNN,4,62,True,0,88,-1,,
+SimBA,kNN,4,63,True,0,100,-1,,
+SimBA,kNN,4,64,True,0,86,-1,,
+SimBA,kNN,4,65,True,0,94,-1,,
+SimBA,kNN,4,66,True,0,89,-1,,
+SimBA,kNN,4,67,True,0,93,-1,,
+SimBA,kNN,4,68,True,0,98,-1,,
+SimBA,kNN,4,69,True,0,93,-1,,
+SimBA,kNN,4,70,True,0,94,-1,,
+SimBA,kNN,4,71,True,0,88,-1,,
+SimBA,kNN,4,72,True,0,93,-1,,
+SimBA,kNN,4,73,True,0,93,-1,,
+SimBA,kNN,4,74,True,0,92,-1,,
+SimBA,kNN,4,75,True,0,90,-1,,
+SimBA,kNN,4,76,True,0,93,-1,,
+SimBA,kNN,4,77,True,0,84,-1,,
+SimBA,kNN,4,78,True,0,97,-1,,
+SimBA,kNN,4,79,True,0,87,-1,,
+SimBA,kNN,4,80,True,0,89,-1,,
+SimBA,kNN,4,81,True,0,88,-1,,
+SimBA,kNN,4,82,True,1,19,19,0.8682777493,0.25
+SimBA,kNN,4,83,True,0,94,-1,,
+SimBA,kNN,4,84,True,0,92,-1,,
+SimBA,kNN,4,85,True,1,70,70,1.210307296,0.25
+SimBA,kNN,4,86,True,0,95,-1,,
+SimBA,kNN,4,87,True,0,94,-1,,
+SimBA,kNN,4,88,True,0,83,-1,,
+SimBA,kNN,4,89,True,0,97,-1,,
+SimBA,kNN,4,90,True,1,153,153,1.318438944,0.25
+SimBA,kNN,4,91,True,0,85,-1,,
+SimBA,kNN,4,92,True,0,94,-1,,
+SimBA,kNN,4,93,True,0,94,-1,,
+SimBA,kNN,4,94,True,1,69,69,1.659489756,0.25
+SimBA,kNN,4,95,True,0,95,-1,,
+SimBA,kNN,4,96,True,0,87,-1,,
+SimBA,kNN,4,97,True,0,88,-1,,
+SimBA,kNN,4,98,True,0,97,-1,,
+SimBA,kNN,4,99,True,0,92,-1,,
+"GA, no L2 term",kNN,0,0,True,1,570,171,0.955981781,0.25
+"GA, no L2 term",kNN,0,1,True,0,1830,-1,,
+"GA, no L2 term",kNN,0,2,True,0,1830,-1,,
+"GA, no L2 term",kNN,0,3,True,0,1830,-1,,
+"GA, no L2 term",kNN,0,4,True,0,1830,-1,,
+"GA, no L2 term",kNN,0,5,True,0,1830,-1,,
+"GA, no L2 term",kNN,0,6,True,0,1830,-1,,
+"GA, no L2 term",kNN,0,7,True,0,1830,-1,,
+"GA, no L2 term",kNN,0,8,True,0,1830,-1,,
+"GA, no L2 term",kNN,0,9,True,1,570,186,1.042293644,0.25
+"GA, no L2 term",kNN,0,10,True,1,1200,498,1.092348929,0.25
+"GA, no L2 term",kNN,0,11,True,0,1830,-1,,
+"GA, no L2 term",kNN,0,12,True,1,420,96,0.8346225037,0.25
+"GA, no L2 term",kNN,0,13,True,1,1050,497,1.007105079,0.25
+"GA, no L2 term",kNN,0,14,True,0,1830,-1,,
+"GA, no L2 term",kNN,0,15,True,1,840,282,1.049464468,0.25
+"GA, no L2 term",kNN,0,16,True,0,1830,-1,,
+"GA, no L2 term",kNN,0,17,True,1,1830,1777,1.249373926,0.25
+"GA, no L2 term",kNN,0,18,True,1,450,147,0.9617442414,0.25
+"GA, no L2 term",kNN,0,19,True,0,1830,-1,,
+"GA, no L2 term",kNN,0,20,True,1,360,72,0.883722505,0.2443819092
+"GA, no L2 term",kNN,0,21,True,0,1830,-1,,
+"GA, no L2 term",kNN,0,22,True,0,1830,-1,,
+"GA, no L2 term",kNN,0,23,True,0,1830,-1,,
+"GA, no L2 term",kNN,0,24,True,0,1830,-1,,
+"GA, no L2 term",kNN,0,25,True,0,1830,-1,,
+"GA, no L2 term",kNN,0,26,True,1,690,147,1.026624458,0.25
+"GA, no L2 term",kNN,0,27,True,1,1830,1601,1.294155373,0.25
+"GA, no L2 term",kNN,0,28,True,1,1170,517,1.040194777,0.25
+"GA, no L2 term",kNN,0,29,True,0,1830,-1,,
+"GA, no L2 term",kNN,0,30,True,1,1380,1003,1.139444046,0.25
+"GA, no L2 term",kNN,0,31,True,0,1830,-1,,
+"GA, no L2 term",kNN,0,32,True,0,1830,-1,,
+"GA, no L2 term",kNN,0,33,True,1,630,293,0.8926018524,0.25
+"GA, no L2 term",kNN,0,34,True,0,1830,-1,,
+"GA, no L2 term",kNN,0,35,True,1,990,434,0.9040395101,0.25
+"GA, no L2 term",kNN,0,36,True,0,1830,-1,,
+"GA, no L2 term",kNN,0,37,True,1,1170,355,1.061909428,0.25
+"GA, no L2 term",kNN,0,38,True,0,1830,-1,,
+"GA, no L2 term",kNN,0,39,True,0,1830,-1,,
+"GA, no L2 term",kNN,0,40,True,1,420,2,0.8028413038,0.25
+"GA, no L2 term",kNN,0,41,True,0,1830,-1,,
+"GA, no L2 term",kNN,0,42,True,1,810,112,0.9765967994,0.25
+"GA, no L2 term",kNN,0,43,True,0,1830,-1,,
+"GA, no L2 term",kNN,0,44,True,0,1830,-1,,
+"GA, no L2 term",kNN,0,45,True,1,330,71,0.8059487183,0.2352337721
+"GA, no L2 term",kNN,0,46,True,1,450,29,0.9012673705,0.25
+"GA, no L2 term",kNN,0,47,True,0,1830,-1,,
+"GA, no L2 term",kNN,0,48,True,1,270,11,0.7367590431,0.2391589542
+"GA, no L2 term",kNN,0,49,True,1,540,34,0.8115377802,0.25
+"GA, no L2 term",kNN,0,50,True,0,1830,-1,,
+"GA, no L2 term",kNN,0,51,True,1,570,231,0.9137499363,0.25
+"GA, no L2 term",kNN,0,52,True,0,1830,-1,,
+"GA, no L2 term",kNN,0,53,True,0,1830,-1,,
+"GA, no L2 term",kNN,0,54,True,0,1830,-1,,
+"GA, no L2 term",kNN,0,55,True,0,1830,-1,,
+"GA, no L2 term",kNN,0,56,True,1,1830,1410,1.073927733,0.25
+"GA, no L2 term",kNN,0,57,True,1,1830,1500,1.157455479,0.25
+"GA, no L2 term",kNN,0,58,True,1,750,409,1.117541204,0.25
+"GA, no L2 term",kNN,0,59,True,1,1200,758,1.103875132,0.25
+"GA, no L2 term",kNN,0,60,True,1,1830,1320,1.223514325,0.25
+"GA, no L2 term",kNN,0,61,True,1,990,366,1.117117313,0.25
+"GA, no L2 term",kNN,0,62,True,0,1830,-1,,
+"GA, no L2 term",kNN,0,63,True,0,1830,-1,,
+"GA, no L2 term",kNN,0,64,True,1,1830,943,1.12610253,0.25
+"GA, no L2 term",kNN,0,65,True,1,450,63,0.8459189417,0.25
+"GA, no L2 term",kNN,0,66,True,0,1830,-1,,
+"GA, no L2 term",kNN,0,67,True,0,1830,-1,,
+"GA, no L2 term",kNN,0,68,True,0,1830,-1,,
+"GA, no L2 term",kNN,0,69,True,0,1830,-1,,
+"GA, no L2 term",kNN,0,70,True,0,1830,-1,,
+"GA, no L2 term",kNN,0,71,True,0,1830,-1,,
+"GA, no L2 term",kNN,0,72,True,0,1830,-1,,
+"GA, no L2 term",kNN,0,73,True,0,1830,-1,,
+"GA, no L2 term",kNN,0,74,True,1,1500,749,1.055772179,0.25
+"GA, no L2 term",kNN,0,75,True,0,1830,-1,,
+"GA, no L2 term",kNN,0,76,True,1,630,260,0.9487207026,0.25
+"GA, no L2 term",kNN,0,77,True,1,780,385,1.00424874,0.25
+"GA, no L2 term",kNN,0,78,True,0,1830,-1,,
+"GA, no L2 term",kNN,0,79,True,0,1830,-1,,
+"GA, no L2 term",kNN,0,80,True,1,540,174,0.8396196541,0.25
+"GA, no L2 term",kNN,0,81,True,0,1830,-1,,
+"GA, no L2 term",kNN,0,82,True,1,390,10,0.8402981548,0.2320333123
+"GA, no L2 term",kNN,0,83,True,0,1830,-1,,
+"GA, no L2 term",kNN,0,84,True,0,1830,-1,,
+"GA, no L2 term",kNN,0,85,True,1,870,440,0.9261792518,0.25
+"GA, no L2 term",kNN,0,86,True,0,1830,-1,,
+"GA, no L2 term",kNN,0,87,True,0,1830,-1,,
+"GA, no L2 term",kNN,0,88,True,0,1830,-1,,
+"GA, no L2 term",kNN,0,89,True,1,450,75,0.9351742526,0.2437931208
+"GA, no L2 term",kNN,0,90,True,1,1410,784,0.9971548651,0.25
+"GA, no L2 term",kNN,0,91,True,1,1830,1539,1.200575138,0.25
+"GA, no L2 term",kNN,0,92,True,0,1830,-1,,
+"GA, no L2 term",kNN,0,93,True,1,1080,335,1.00871784,0.25
+"GA, no L2 term",kNN,0,94,True,1,1080,552,1.255784077,0.25
+"GA, no L2 term",kNN,0,95,True,0,1830,-1,,
+"GA, no L2 term",kNN,0,96,True,0,1830,-1,,
+"GA, no L2 term",kNN,0,97,True,0,1830,-1,,
+"GA, no L2 term",kNN,0,98,True,0,1830,-1,,
+"GA, no L2 term",kNN,0,99,True,1,1530,894,1.197439517,0.25
+"GA, no L2 term",kNN,1,0,True,1,510,58,1.012148339,0.25
+"GA, no L2 term",kNN,1,1,True,0,1830,-1,,
+"GA, no L2 term",kNN,1,2,True,0,1830,-1,,
+"GA, no L2 term",kNN,1,3,True,0,1830,-1,,
+"GA, no L2 term",kNN,1,4,True,0,1830,-1,,
+"GA, no L2 term",kNN,1,5,True,0,1830,-1,,
+"GA, no L2 term",kNN,1,6,True,0,1830,-1,,
+"GA, no L2 term",kNN,1,7,True,0,1830,-1,,
+"GA, no L2 term",kNN,1,8,True,0,1830,-1,,
+"GA, no L2 term",kNN,1,9,True,0,1830,-1,,
+"GA, no L2 term",kNN,1,10,True,0,1830,-1,,
+"GA, no L2 term",kNN,1,11,True,0,1830,-1,,
+"GA, no L2 term",kNN,1,12,True,1,420,90,0.9987091279,0.25
+"GA, no L2 term",kNN,1,13,True,1,1050,285,0.9673332738,0.25
+"GA, no L2 term",kNN,1,14,True,0,1830,-1,,
+"GA, no L2 term",kNN,1,15,True,1,540,184,0.9347948659,0.25
+"GA, no L2 term",kNN,1,16,True,0,1830,-1,,
+"GA, no L2 term",kNN,1,17,True,1,1830,1541,1.076363709,0.25
+"GA, no L2 term",kNN,1,18,True,1,540,135,0.8947599385,0.25
+"GA, no L2 term",kNN,1,19,True,0,1830,-1,,
+"GA, no L2 term",kNN,1,20,True,1,810,44,0.8337465385,0.25
+"GA, no L2 term",kNN,1,21,True,1,720,155,0.8730871037,0.25
+"GA, no L2 term",kNN,1,22,True,0,1830,-1,,
+"GA, no L2 term",kNN,1,23,True,0,1830,-1,,
+"GA, no L2 term",kNN,1,24,True,0,1830,-1,,
+"GA, no L2 term",kNN,1,25,True,0,1830,-1,,
+"GA, no L2 term",kNN,1,26,True,1,1080,383,0.9936201205,0.25
+"GA, no L2 term",kNN,1,27,True,0,1830,-1,,
+"GA, no L2 term",kNN,1,28,True,1,1110,643,1.078381311,0.25
+"GA, no L2 term",kNN,1,29,True,0,1830,-1,,
+"GA, no L2 term",kNN,1,30,True,0,1830,-1,,
+"GA, no L2 term",kNN,1,31,True,0,1830,-1,,
+"GA, no L2 term",kNN,1,32,True,0,1830,-1,,
+"GA, no L2 term",kNN,1,33,True,0,1830,-1,,
+"GA, no L2 term",kNN,1,34,True,0,1830,-1,,
+"GA, no L2 term",kNN,1,35,True,1,1290,746,1.144686931,0.25
+"GA, no L2 term",kNN,1,36,True,0,1830,-1,,
+"GA, no L2 term",kNN,1,37,True,1,750,449,1.103154089,0.25
+"GA, no L2 term",kNN,1,38,True,0,1830,-1,,
+"GA, no L2 term",kNN,1,39,True,0,1830,-1,,
+"GA, no L2 term",kNN,1,40,True,1,360,3,0.8051315772,0.25
+"GA, no L2 term",kNN,1,41,True,0,1830,-1,,
+"GA, no L2 term",kNN,1,42,True,1,450,144,0.9295497177,0.25
+"GA, no L2 term",kNN,1,43,True,0,1830,-1,,
+"GA, no L2 term",kNN,1,44,True,0,1830,-1,,
+"GA, no L2 term",kNN,1,45,True,1,480,2,0.784524417,0.2362486465
+"GA, no L2 term",kNN,1,46,True,1,360,6,0.9231764657,0.25
+"GA, no L2 term",kNN,1,47,True,0,1830,-1,,
+"GA, no L2 term",kNN,1,48,True,1,390,7,0.7374560431,0.25
+"GA, no L2 term",kNN,1,49,True,1,420,14,0.8513946461,0.2404677757
+"GA, no L2 term",kNN,1,50,True,0,1830,-1,,
+"GA, no L2 term",kNN,1,51,True,1,420,68,0.8493716101,0.25
+"GA, no L2 term",kNN,1,52,True,0,1830,-1,,
+"GA, no L2 term",kNN,1,53,True,0,1830,-1,,
+"GA, no L2 term",kNN,1,54,True,0,1830,-1,,
+"GA, no L2 term",kNN,1,55,True,0,1830,-1,,
+"GA, no L2 term",kNN,1,56,True,0,1830,-1,,
+"GA, no L2 term",kNN,1,57,True,0,1830,-1,,
+"GA, no L2 term",kNN,1,58,True,1,930,364,1.023642833,0.25
+"GA, no L2 term",kNN,1,59,True,0,1830,-1,,
+"GA, no L2 term",kNN,1,60,True,1,1500,832,1.180850959,0.25
+"GA, no L2 term",kNN,1,61,True,1,870,344,1.024553695,0.25
+"GA, no L2 term",kNN,1,62,True,0,1830,-1,,
+"GA, no L2 term",kNN,1,63,True,0,1830,-1,,
+"GA, no L2 term",kNN,1,64,True,1,1800,1558,1.15000358,0.25
+"GA, no L2 term",kNN,1,65,True,1,540,78,0.8613835936,0.25
+"GA, no L2 term",kNN,1,66,True,0,1830,-1,,
+"GA, no L2 term",kNN,1,67,True,0,1830,-1,,
+"GA, no L2 term",kNN,1,68,True,0,1830,-1,,
+"GA, no L2 term",kNN,1,69,True,0,1830,-1,,
+"GA, no L2 term",kNN,1,70,True,0,1830,-1,,
+"GA, no L2 term",kNN,1,71,True,0,1830,-1,,
+"GA, no L2 term",kNN,1,72,True,0,1830,-1,,
+"GA, no L2 term",kNN,1,73,True,0,1830,-1,,
+"GA, no L2 term",kNN,1,74,True,1,630,378,1.107620048,0.25
+"GA, no L2 term",kNN,1,75,True,0,1830,-1,,
+"GA, no L2 term",kNN,1,76,True,1,630,314,0.9561889987,0.25
+"GA, no L2 term",kNN,1,77,True,1,600,304,1.048945136,0.25
+"GA, no L2 term",kNN,1,78,True,0,1830,-1,,
+"GA, no L2 term",kNN,1,79,True,0,1830,-1,,
+"GA, no L2 term",kNN,1,80,True,1,1290,470,1.044548701,0.25
+"GA, no L2 term",kNN,1,81,True,1,1830,1125,1.211627011,0.25
+"GA, no L2 term",kNN,1,82,True,1,510,2,0.7291916072,0.25
+"GA, no L2 term",kNN,1,83,True,0,1830,-1,,
+"GA, no L2 term",kNN,1,84,True,0,1830,-1,,
+"GA, no L2 term",kNN,1,85,True,1,840,191,1.165134551,0.25
+"GA, no L2 term",kNN,1,86,True,0,1830,-1,,
+"GA, no L2 term",kNN,1,87,True,0,1830,-1,,
+"GA, no L2 term",kNN,1,88,True,0,1830,-1,,
+"GA, no L2 term",kNN,1,89,True,1,450,97,0.8992718987,0.25
+"GA, no L2 term",kNN,1,90,True,1,1830,1174,1.032427103,0.25
+"GA, no L2 term",kNN,1,91,True,1,1620,1014,1.141164297,0.25
+"GA, no L2 term",kNN,1,92,True,0,1830,-1,,
+"GA, no L2 term",kNN,1,93,True,1,630,162,0.9276688546,0.25
+"GA, no L2 term",kNN,1,94,True,1,1560,663,1.254723513,0.25
+"GA, no L2 term",kNN,1,95,True,0,1830,-1,,
+"GA, no L2 term",kNN,1,96,True,0,1830,-1,,
+"GA, no L2 term",kNN,1,97,True,0,1830,-1,,
+"GA, no L2 term",kNN,1,98,True,0,1830,-1,,
+"GA, no L2 term",kNN,1,99,True,1,1080,679,1.235871584,0.25
+"GA, no L2 term",kNN,2,0,True,1,540,164,1.011112876,0.25
+"GA, no L2 term",kNN,2,1,True,0,1830,-1,,
+"GA, no L2 term",kNN,2,2,True,0,1830,-1,,
+"GA, no L2 term",kNN,2,3,True,0,1830,-1,,
+"GA, no L2 term",kNN,2,4,True,0,1830,-1,,
+"GA, no L2 term",kNN,2,5,True,0,1830,-1,,
+"GA, no L2 term",kNN,2,6,True,0,1830,-1,,
+"GA, no L2 term",kNN,2,7,True,0,1830,-1,,
+"GA, no L2 term",kNN,2,8,True,0,1830,-1,,
+"GA, no L2 term",kNN,2,9,True,0,1830,-1,,
+"GA, no L2 term",kNN,2,10,True,0,1830,-1,,
+"GA, no L2 term",kNN,2,11,True,0,1830,-1,,
+"GA, no L2 term",kNN,2,12,True,1,420,76,0.8987193857,0.25
+"GA, no L2 term",kNN,2,13,True,1,840,427,1.085134525,0.25
+"GA, no L2 term",kNN,2,14,True,0,1830,-1,,
+"GA, no L2 term",kNN,2,15,True,1,600,232,0.9901173809,0.25
+"GA, no L2 term",kNN,2,16,True,0,1830,-1,,
+"GA, no L2 term",kNN,2,17,True,0,1830,-1,,
+"GA, no L2 term",kNN,2,18,True,1,420,15,0.9245404315,0.25
+"GA, no L2 term",kNN,2,19,True,0,1830,-1,,
+"GA, no L2 term",kNN,2,20,True,1,540,45,0.8811439703,0.25
+"GA, no L2 term",kNN,2,21,True,1,1500,1036,1.145147402,0.25
+"GA, no L2 term",kNN,2,22,True,0,1830,-1,,
+"GA, no L2 term",kNN,2,23,True,0,1830,-1,,
+"GA, no L2 term",kNN,2,24,True,0,1830,-1,,
+"GA, no L2 term",kNN,2,25,True,0,1830,-1,,
+"GA, no L2 term",kNN,2,26,True,1,1050,745,1.008585046,0.25
+"GA, no L2 term",kNN,2,27,True,1,1830,1762,1.084570128,0.25
+"GA, no L2 term",kNN,2,28,True,1,1020,459,1.012013582,0.25
+"GA, no L2 term",kNN,2,29,True,0,1830,-1,,
+"GA, no L2 term",kNN,2,30,True,1,1680,760,1.118820101,0.25
+"GA, no L2 term",kNN,2,31,True,0,1830,-1,,
+"GA, no L2 term",kNN,2,32,True,0,1830,-1,,
+"GA, no L2 term",kNN,2,33,True,0,1830,-1,,
+"GA, no L2 term",kNN,2,34,True,0,1830,-1,,
+"GA, no L2 term",kNN,2,35,True,1,1830,1563,1.033800773,0.25
+"GA, no L2 term",kNN,2,36,True,0,1830,-1,,
+"GA, no L2 term",kNN,2,37,True,1,870,307,1.137805244,0.25
+"GA, no L2 term",kNN,2,38,True,0,1830,-1,,
+"GA, no L2 term",kNN,2,39,True,0,1830,-1,,
+"GA, no L2 term",kNN,2,40,True,1,300,2,0.8109934955,0.25
+"GA, no L2 term",kNN,2,41,True,0,1830,-1,,
+"GA, no L2 term",kNN,2,42,True,1,510,198,0.8901746116,0.25
+"GA, no L2 term",kNN,2,43,True,0,1830,-1,,
+"GA, no L2 term",kNN,2,44,True,0,1830,-1,,
+"GA, no L2 term",kNN,2,45,True,1,630,10,0.8372670028,0.246524861
+"GA, no L2 term",kNN,2,46,True,1,360,60,0.8946141549,0.25
+"GA, no L2 term",kNN,2,47,True,1,1590,1241,1.092696297,0.25
+"GA, no L2 term",kNN,2,48,True,1,360,4,0.6846826363,0.2499701275
+"GA, no L2 term",kNN,2,49,True,1,390,105,0.9511830436,0.25
+"GA, no L2 term",kNN,2,50,True,0,1830,-1,,
+"GA, no L2 term",kNN,2,51,True,1,570,86,0.8942785332,0.25
+"GA, no L2 term",kNN,2,52,True,0,1830,-1,,
+"GA, no L2 term",kNN,2,53,True,0,1830,-1,,
+"GA, no L2 term",kNN,2,54,True,0,1830,-1,,
+"GA, no L2 term",kNN,2,55,True,0,1830,-1,,
+"GA, no L2 term",kNN,2,56,True,0,1830,-1,,
+"GA, no L2 term",kNN,2,57,True,0,1830,-1,,
+"GA, no L2 term",kNN,2,58,True,1,1170,561,1.108448353,0.25
+"GA, no L2 term",kNN,2,59,True,1,1200,608,1.04140749,0.25
+"GA, no L2 term",kNN,2,60,True,1,1080,633,1.091390632,0.25
+"GA, no L2 term",kNN,2,61,True,1,720,372,1.072535147,0.25
+"GA, no L2 term",kNN,2,62,True,0,1830,-1,,
+"GA, no L2 term",kNN,2,63,True,0,1830,-1,,
+"GA, no L2 term",kNN,2,64,True,0,1830,-1,,
+"GA, no L2 term",kNN,2,65,True,1,600,68,0.9356204915,0.2468811082
+"GA, no L2 term",kNN,2,66,True,1,1830,1181,1.173213835,0.25
+"GA, no L2 term",kNN,2,67,True,0,1830,-1,,
+"GA, no L2 term",kNN,2,68,True,0,1830,-1,,
+"GA, no L2 term",kNN,2,69,True,0,1830,-1,,
+"GA, no L2 term",kNN,2,70,True,0,1830,-1,,
+"GA, no L2 term",kNN,2,71,True,0,1830,-1,,
+"GA, no L2 term",kNN,2,72,True,0,1830,-1,,
+"GA, no L2 term",kNN,2,73,True,0,1830,-1,,
+"GA, no L2 term",kNN,2,74,True,1,990,444,1.030896909,0.25
+"GA, no L2 term",kNN,2,75,True,0,1830,-1,,
+"GA, no L2 term",kNN,2,76,True,1,1140,686,1.064705931,0.25
+"GA, no L2 term",kNN,2,77,True,1,570,235,1.022199578,0.25
+"GA, no L2 term",kNN,2,78,True,0,1830,-1,,
+"GA, no L2 term",kNN,2,79,True,0,1830,-1,,
+"GA, no L2 term",kNN,2,80,True,0,1830,-1,,
+"GA, no L2 term",kNN,2,81,True,1,1440,1116,1.200750618,0.25
+"GA, no L2 term",kNN,2,82,True,1,300,10,0.7712385608,0.2398892923
+"GA, no L2 term",kNN,2,83,True,0,1830,-1,,
+"GA, no L2 term",kNN,2,84,True,0,1830,-1,,
+"GA, no L2 term",kNN,2,85,True,1,1140,550,1.077239227,0.25
+"GA, no L2 term",kNN,2,86,True,0,1830,-1,,
+"GA, no L2 term",kNN,2,87,True,0,1830,-1,,
+"GA, no L2 term",kNN,2,88,True,0,1830,-1,,
+"GA, no L2 term",kNN,2,89,True,1,390,19,0.9435896204,0.25
+"GA, no L2 term",kNN,2,90,True,1,840,311,0.9592573046,0.25
+"GA, no L2 term",kNN,2,91,True,1,1410,881,1.088024122,0.25
+"GA, no L2 term",kNN,2,92,True,0,1830,-1,,
+"GA, no L2 term",kNN,2,93,True,1,720,246,0.9968507915,0.25
+"GA, no L2 term",kNN,2,94,True,1,1350,424,1.224340339,0.25
+"GA, no L2 term",kNN,2,95,True,0,1830,-1,,
+"GA, no L2 term",kNN,2,96,True,0,1830,-1,,
+"GA, no L2 term",kNN,2,97,True,0,1830,-1,,
+"GA, no L2 term",kNN,2,98,True,0,1830,-1,,
+"GA, no L2 term",kNN,2,99,True,1,1470,806,1.161284516,0.25
+"GA, no L2 term",kNN,3,0,True,1,660,318,1.049473463,0.25
+"GA, no L2 term",kNN,3,1,True,0,1830,-1,,
+"GA, no L2 term",kNN,3,2,True,0,1830,-1,,
+"GA, no L2 term",kNN,3,3,True,0,1830,-1,,
+"GA, no L2 term",kNN,3,4,True,0,1830,-1,,
+"GA, no L2 term",kNN,3,5,True,0,1830,-1,,
+"GA, no L2 term",kNN,3,6,True,0,1830,-1,,
+"GA, no L2 term",kNN,3,7,True,0,1830,-1,,
+"GA, no L2 term",kNN,3,8,True,0,1830,-1,,
+"GA, no L2 term",kNN,3,9,True,1,1110,553,1.056852079,0.25
+"GA, no L2 term",kNN,3,10,True,0,1830,-1,,
+"GA, no L2 term",kNN,3,11,True,0,1830,-1,,
+"GA, no L2 term",kNN,3,12,True,1,930,33,0.8560319269,0.25
+"GA, no L2 term",kNN,3,13,True,1,420,153,1.006321554,0.25
+"GA, no L2 term",kNN,3,14,True,0,1830,-1,,
+"GA, no L2 term",kNN,3,15,True,1,630,256,0.9533357908,0.25
+"GA, no L2 term",kNN,3,16,True,0,1830,-1,,
+"GA, no L2 term",kNN,3,17,True,0,1830,-1,,
+"GA, no L2 term",kNN,3,18,True,1,480,35,0.7377536852,0.25
+"GA, no L2 term",kNN,3,19,True,0,1830,-1,,
+"GA, no L2 term",kNN,3,20,True,1,330,35,0.9113371594,0.25
+"GA, no L2 term",kNN,3,21,True,1,750,397,1.133276257,0.25
+"GA, no L2 term",kNN,3,22,True,0,1830,-1,,
+"GA, no L2 term",kNN,3,23,True,0,1830,-1,,
+"GA, no L2 term",kNN,3,24,True,0,1830,-1,,
+"GA, no L2 term",kNN,3,25,True,0,1830,-1,,
+"GA, no L2 term",kNN,3,26,True,1,1440,1072,1.079658266,0.25
+"GA, no L2 term",kNN,3,27,True,0,1830,-1,,
+"GA, no L2 term",kNN,3,28,True,1,1440,996,1.062867304,0.25
+"GA, no L2 term",kNN,3,29,True,0,1830,-1,,
+"GA, no L2 term",kNN,3,30,True,0,1830,-1,,
+"GA, no L2 term",kNN,3,31,True,0,1830,-1,,
+"GA, no L2 term",kNN,3,32,True,0,1830,-1,,
+"GA, no L2 term",kNN,3,33,True,0,1830,-1,,
+"GA, no L2 term",kNN,3,34,True,0,1830,-1,,
+"GA, no L2 term",kNN,3,35,True,1,900,398,1.114287994,0.25
+"GA, no L2 term",kNN,3,36,True,0,1830,-1,,
+"GA, no L2 term",kNN,3,37,True,1,630,339,1.126758394,0.25
+"GA, no L2 term",kNN,3,38,True,0,1830,-1,,
+"GA, no L2 term",kNN,3,39,True,0,1830,-1,,
+"GA, no L2 term",kNN,3,40,True,1,450,3,0.8082079145,0.2466835619
+"GA, no L2 term",kNN,3,41,True,0,1830,-1,,
+"GA, no L2 term",kNN,3,42,True,1,450,133,1.072851776,0.25
+"GA, no L2 term",kNN,3,43,True,0,1830,-1,,
+"GA, no L2 term",kNN,3,44,True,0,1830,-1,,
+"GA, no L2 term",kNN,3,45,True,1,390,7,0.8724662487,0.25
+"GA, no L2 term",kNN,3,46,True,1,690,94,0.9273098511,0.25
+"GA, no L2 term",kNN,3,47,True,0,1830,-1,,
+"GA, no L2 term",kNN,3,48,True,1,300,5,0.7117950667,0.2473217939
+"GA, no L2 term",kNN,3,49,True,1,600,19,0.8454949188,0.248870882
+"GA, no L2 term",kNN,3,50,True,0,1830,-1,,
+"GA, no L2 term",kNN,3,51,True,1,510,128,0.8945389477,0.2457355532
+"GA, no L2 term",kNN,3,52,True,0,1830,-1,,
+"GA, no L2 term",kNN,3,53,True,0,1830,-1,,
+"GA, no L2 term",kNN,3,54,True,0,1830,-1,,
+"GA, no L2 term",kNN,3,55,True,0,1830,-1,,
+"GA, no L2 term",kNN,3,56,True,0,1830,-1,,
+"GA, no L2 term",kNN,3,57,True,1,810,339,1.117885288,0.25
+"GA, no L2 term",kNN,3,58,True,1,600,221,1.000439491,0.25
+"GA, no L2 term",kNN,3,59,True,1,1470,718,1.099931402,0.25
+"GA, no L2 term",kNN,3,60,True,0,1830,-1,,
+"GA, no L2 term",kNN,3,61,True,1,660,316,0.9835208202,0.25
+"GA, no L2 term",kNN,3,62,True,0,1830,-1,,
+"GA, no L2 term",kNN,3,63,True,0,1830,-1,,
+"GA, no L2 term",kNN,3,64,True,1,1230,663,1.134718827,0.25
+"GA, no L2 term",kNN,3,65,True,1,720,94,0.8733544635,0.25
+"GA, no L2 term",kNN,3,66,True,1,1830,1795,1.096583493,0.25
+"GA, no L2 term",kNN,3,67,True,0,1830,-1,,
+"GA, no L2 term",kNN,3,68,True,0,1830,-1,,
+"GA, no L2 term",kNN,3,69,True,0,1830,-1,,
+"GA, no L2 term",kNN,3,70,True,0,1830,-1,,
+"GA, no L2 term",kNN,3,71,True,0,1830,-1,,
+"GA, no L2 term",kNN,3,72,True,0,1830,-1,,
+"GA, no L2 term",kNN,3,73,True,0,1830,-1,,
+"GA, no L2 term",kNN,3,74,True,1,720,317,1.058242093,0.25
+"GA, no L2 term",kNN,3,75,True,0,1830,-1,,
+"GA, no L2 term",kNN,3,76,True,1,750,338,1.030131868,0.25
+"GA, no L2 term",kNN,3,77,True,1,690,210,0.9231689433,0.25
+"GA, no L2 term",kNN,3,78,True,0,1830,-1,,
+"GA, no L2 term",kNN,3,79,True,0,1830,-1,,
+"GA, no L2 term",kNN,3,80,True,1,780,339,0.9779384094,0.25
+"GA, no L2 term",kNN,3,81,True,1,960,591,1.23131321,0.25
+"GA, no L2 term",kNN,3,82,True,1,630,20,0.673304213,0.232801099
+"GA, no L2 term",kNN,3,83,True,0,1830,-1,,
+"GA, no L2 term",kNN,3,84,True,0,1830,-1,,
+"GA, no L2 term",kNN,3,85,True,1,780,395,1.026936395,0.25
+"GA, no L2 term",kNN,3,86,True,0,1830,-1,,
+"GA, no L2 term",kNN,3,87,True,0,1830,-1,,
+"GA, no L2 term",kNN,3,88,True,0,1830,-1,,
+"GA, no L2 term",kNN,3,89,True,1,690,84,0.9128401998,0.25
+"GA, no L2 term",kNN,3,90,True,1,1050,364,1.131733573,0.25
+"GA, no L2 term",kNN,3,91,True,1,1440,789,1.15285648,0.25
+"GA, no L2 term",kNN,3,92,True,0,1830,-1,,
+"GA, no L2 term",kNN,3,93,True,1,570,283,0.937513257,0.25
+"GA, no L2 term",kNN,3,94,True,1,1290,562,1.211166305,0.25
+"GA, no L2 term",kNN,3,95,True,0,1830,-1,,
+"GA, no L2 term",kNN,3,96,True,0,1830,-1,,
+"GA, no L2 term",kNN,3,97,True,0,1830,-1,,
+"GA, no L2 term",kNN,3,98,True,0,1830,-1,,
+"GA, no L2 term",kNN,3,99,True,1,1500,939,1.125966494,0.25
+"GA, no L2 term",kNN,4,0,True,1,390,67,0.8850004741,0.245262526
+"GA, no L2 term",kNN,4,1,True,0,1830,-1,,
+"GA, no L2 term",kNN,4,2,True,0,1830,-1,,
+"GA, no L2 term",kNN,4,3,True,0,1830,-1,,
+"GA, no L2 term",kNN,4,4,True,1,1350,483,1.023553808,0.25
+"GA, no L2 term",kNN,4,5,True,0,1830,-1,,
+"GA, no L2 term",kNN,4,6,True,0,1830,-1,,
+"GA, no L2 term",kNN,4,7,True,0,1830,-1,,
+"GA, no L2 term",kNN,4,8,True,0,1830,-1,,
+"GA, no L2 term",kNN,4,9,True,1,990,475,1.082111549,0.25
+"GA, no L2 term",kNN,4,10,True,0,1830,-1,,
+"GA, no L2 term",kNN,4,11,True,0,1830,-1,,
+"GA, no L2 term",kNN,4,12,True,1,540,82,0.9054712129,0.25
+"GA, no L2 term",kNN,4,13,True,1,1080,519,1.012364392,0.25
+"GA, no L2 term",kNN,4,14,True,0,1830,-1,,
+"GA, no L2 term",kNN,4,15,True,1,450,107,0.9420610998,0.25
+"GA, no L2 term",kNN,4,16,True,0,1830,-1,,
+"GA, no L2 term",kNN,4,17,True,0,1830,-1,,
+"GA, no L2 term",kNN,4,18,True,1,390,14,0.9209586111,0.25
+"GA, no L2 term",kNN,4,19,True,0,1830,-1,,
+"GA, no L2 term",kNN,4,20,True,1,510,34,0.8671004125,0.25
+"GA, no L2 term",kNN,4,21,True,0,1830,-1,,
+"GA, no L2 term",kNN,4,22,True,0,1830,-1,,
+"GA, no L2 term",kNN,4,23,True,0,1830,-1,,
+"GA, no L2 term",kNN,4,24,True,0,1830,-1,,
+"GA, no L2 term",kNN,4,25,True,0,1830,-1,,
+"GA, no L2 term",kNN,4,26,True,1,1350,965,1.03506088,0.25
+"GA, no L2 term",kNN,4,27,True,1,960,195,0.9598353818,0.25
+"GA, no L2 term",kNN,4,28,True,1,1170,394,1.052631577,0.25
+"GA, no L2 term",kNN,4,29,True,0,1830,-1,,
+"GA, no L2 term",kNN,4,30,True,0,1830,-1,,
+"GA, no L2 term",kNN,4,31,True,0,1830,-1,,
+"GA, no L2 term",kNN,4,32,True,0,1830,-1,,
+"GA, no L2 term",kNN,4,33,True,0,1830,-1,,
+"GA, no L2 term",kNN,4,34,True,0,1830,-1,,
+"GA, no L2 term",kNN,4,35,True,1,810,365,0.9185925954,0.25
+"GA, no L2 term",kNN,4,36,True,0,1830,-1,,
+"GA, no L2 term",kNN,4,37,True,1,750,416,1.121955875,0.25
+"GA, no L2 term",kNN,4,38,True,0,1830,-1,,
+"GA, no L2 term",kNN,4,39,True,0,1830,-1,,
+"GA, no L2 term",kNN,4,40,True,1,390,21,0.8384551452,0.25
+"GA, no L2 term",kNN,4,41,True,0,1830,-1,,
+"GA, no L2 term",kNN,4,42,True,1,660,243,0.9859567025,0.25
+"GA, no L2 term",kNN,4,43,True,0,1830,-1,,
+"GA, no L2 term",kNN,4,44,True,0,1830,-1,,
+"GA, no L2 term",kNN,4,45,True,1,450,6,0.7449343903,0.2321302317
+"GA, no L2 term",kNN,4,46,True,1,450,70,0.8286494439,0.2463311765
+"GA, no L2 term",kNN,4,47,True,0,1830,-1,,
+"GA, no L2 term",kNN,4,48,True,1,270,7,0.7636824104,0.225067766
+"GA, no L2 term",kNN,4,49,True,1,450,58,0.8913156618,0.25
+"GA, no L2 term",kNN,4,50,True,0,1830,-1,,
+"GA, no L2 term",kNN,4,51,True,1,990,293,0.9608335247,0.25
+"GA, no L2 term",kNN,4,52,True,0,1830,-1,,
+"GA, no L2 term",kNN,4,53,True,0,1830,-1,,
+"GA, no L2 term",kNN,4,54,True,0,1830,-1,,
+"GA, no L2 term",kNN,4,55,True,0,1830,-1,,
+"GA, no L2 term",kNN,4,56,True,1,1830,1388,1.03820197,0.25
+"GA, no L2 term",kNN,4,57,True,1,1260,831,1.130714091,0.25
+"GA, no L2 term",kNN,4,58,True,1,810,276,1.024219622,0.25
+"GA, no L2 term",kNN,4,59,True,1,840,441,1.123738451,0.25
+"GA, no L2 term",kNN,4,60,True,0,1830,-1,,
+"GA, no L2 term",kNN,4,61,True,1,810,434,1.072946298,0.25
+"GA, no L2 term",kNN,4,62,True,0,1830,-1,,
+"GA, no L2 term",kNN,4,63,True,0,1830,-1,,
+"GA, no L2 term",kNN,4,64,True,0,1830,-1,,
+"GA, no L2 term",kNN,4,65,True,1,450,1,0.9125332392,0.25
+"GA, no L2 term",kNN,4,66,True,0,1830,-1,,
+"GA, no L2 term",kNN,4,67,True,0,1830,-1,,
+"GA, no L2 term",kNN,4,68,True,0,1830,-1,,
+"GA, no L2 term",kNN,4,69,True,0,1830,-1,,
+"GA, no L2 term",kNN,4,70,True,0,1830,-1,,
+"GA, no L2 term",kNN,4,71,True,0,1830,-1,,
+"GA, no L2 term",kNN,4,72,True,0,1830,-1,,
+"GA, no L2 term",kNN,4,73,True,0,1830,-1,,
+"GA, no L2 term",kNN,4,74,True,1,1380,693,1.030957542,0.25
+"GA, no L2 term",kNN,4,75,True,0,1830,-1,,
+"GA, no L2 term",kNN,4,76,True,1,1140,417,1.031391332,0.25
+"GA, no L2 term",kNN,4,77,True,1,870,517,0.9214962196,0.25
+"GA, no L2 term",kNN,4,78,True,0,1830,-1,,
+"GA, no L2 term",kNN,4,79,True,0,1830,-1,,
+"GA, no L2 term",kNN,4,80,True,1,900,348,0.9953731678,0.25
+"GA, no L2 term",kNN,4,81,True,1,1830,864,1.215621082,0.25
+"GA, no L2 term",kNN,4,82,True,1,600,6,0.7561767894,0.2294185369
+"GA, no L2 term",kNN,4,83,True,0,1830,-1,,
+"GA, no L2 term",kNN,4,84,True,0,1830,-1,,
+"GA, no L2 term",kNN,4,85,True,1,630,314,1.079022677,0.25
+"GA, no L2 term",kNN,4,86,True,0,1830,-1,,
+"GA, no L2 term",kNN,4,87,True,0,1830,-1,,
+"GA, no L2 term",kNN,4,88,True,0,1830,-1,,
+"GA, no L2 term",kNN,4,89,True,1,600,210,1.033487033,0.25
+"GA, no L2 term",kNN,4,90,True,1,720,339,1.078478676,0.25
+"GA, no L2 term",kNN,4,91,True,0,1830,-1,,
+"GA, no L2 term",kNN,4,92,True,0,1830,-1,,
+"GA, no L2 term",kNN,4,93,True,1,870,321,1.083273677,0.25
+"GA, no L2 term",kNN,4,94,True,1,1080,520,1.203761986,0.25
+"GA, no L2 term",kNN,4,95,True,0,1830,-1,,
+"GA, no L2 term",kNN,4,96,True,0,1830,-1,,
+"GA, no L2 term",kNN,4,97,True,0,1830,-1,,
+"GA, no L2 term",kNN,4,98,True,0,1830,-1,,
+"GA, no L2 term",kNN,4,99,True,1,1500,1153,1.270508187,0.25
+Nearest-class,kNN,0,0,True,1,2,2,0.8855392072,0.25
+Nearest-class,kNN,0,1,True,1,4,4,1.216745146,0.25
+Nearest-class,kNN,0,2,True,1,32,32,1.170937125,0.25
+Nearest-class,kNN,0,3,True,1,20,20,1.379254781,0.25
+Nearest-class,kNN,0,4,True,1,10,10,0.9815186734,0.25
+Nearest-class,kNN,0,5,True,1,125,125,1.432054905,0.25
+Nearest-class,kNN,0,6,True,1,5,5,1.312871971,0.25
+Nearest-class,kNN,0,7,True,1,6,6,1.352081728,0.25
+Nearest-class,kNN,0,8,True,1,109,109,1.167596356,0.25
+Nearest-class,kNN,0,9,True,1,2,2,0.9921567416,0.25
+Nearest-class,kNN,0,10,True,1,5,5,1.27130285,0.25
+Nearest-class,kNN,0,11,True,1,332,332,1.375,0.25
+Nearest-class,kNN,0,12,True,1,2,2,0.6569936263,0.25
+Nearest-class,kNN,0,13,True,1,2,2,0.869401734,0.25
+Nearest-class,kNN,0,14,True,1,14,14,1.322875656,0.25
+Nearest-class,kNN,0,15,True,1,11,11,1.023169096,0.25
+Nearest-class,kNN,0,16,True,1,4,4,1.116285694,0.25
+Nearest-class,kNN,0,17,True,1,3,3,0.9837547649,0.25
+Nearest-class,kNN,0,18,True,1,2,2,0.9301797541,0.25
+Nearest-class,kNN,0,19,True,1,7,7,1.473728265,0.25
+Nearest-class,kNN,0,20,True,1,4,4,1.254678744,0.25
+Nearest-class,kNN,0,21,True,1,9,9,0.92755138,0.25
+Nearest-class,kNN,0,22,True,1,47,47,1.353164693,0.25
+Nearest-class,kNN,0,23,True,1,28,28,1.433418118,0.25
+Nearest-class,kNN,0,24,True,1,397,397,1.333536768,0.25
+Nearest-class,kNN,0,25,True,1,4,4,1.175930483,0.25
+Nearest-class,kNN,0,26,True,1,14,14,1.421102125,0.25
+Nearest-class,kNN,0,27,True,1,9,9,0.8454843287,0.25
+Nearest-class,kNN,0,28,True,1,3,3,0.9884587909,0.25
+Nearest-class,kNN,0,29,True,0,1830,-1,,
+Nearest-class,kNN,0,30,True,1,12,12,1.274754878,0.25
+Nearest-class,kNN,0,31,True,0,1830,-1,,
+Nearest-class,kNN,0,32,True,1,12,12,1.196919875,0.25
+Nearest-class,kNN,0,33,True,1,2,2,0.8512399045,0.25
+Nearest-class,kNN,0,34,True,1,33,33,1.238620074,0.25
+Nearest-class,kNN,0,35,True,1,9,9,0.8184875534,0.25
+Nearest-class,kNN,0,36,True,1,3,3,1.075631174,0.25
+Nearest-class,kNN,0,37,True,1,3,3,1.11650438,0.25
+Nearest-class,kNN,0,38,True,0,1830,-1,,
+Nearest-class,kNN,0,39,True,0,1830,-1,,
+Nearest-class,kNN,0,40,True,1,1,1,0.3493856215,0.171875
+Nearest-class,kNN,0,41,True,1,5,5,1.260502752,0.25
+Nearest-class,kNN,0,42,True,1,7,7,1.391941091,0.25
+Nearest-class,kNN,0,43,True,1,40,40,1.26437052,0.25
+Nearest-class,kNN,0,44,True,1,6,6,1.318438944,0.25
+Nearest-class,kNN,0,45,True,1,2,2,0.7799989984,0.25
+Nearest-class,kNN,0,46,True,1,9,9,0.7395099729,0.25
+Nearest-class,kNN,0,47,True,1,66,66,1.073813844,0.25
+Nearest-class,kNN,0,48,True,1,1,1,0.3677688217,0.234375
+Nearest-class,kNN,0,49,True,1,1,1,0.4810876349,0.234375
+Nearest-class,kNN,0,50,True,1,1266,1266,1.50779226,0.25
+Nearest-class,kNN,0,51,True,1,2,2,0.88000799,0.25
+Nearest-class,kNN,0,52,True,1,49,49,1.37215615,0.25
+Nearest-class,kNN,0,53,True,1,73,73,1.17759023,0.25
+Nearest-class,kNN,0,54,True,1,406,406,1.488235112,0.25
+Nearest-class,kNN,0,55,True,1,49,49,1.37783798,0.25
+Nearest-class,kNN,0,56,True,1,2,2,0.7806247498,0.25
+Nearest-class,kNN,0,57,True,1,19,19,1.219150575,0.25
+Nearest-class,kNN,0,58,True,1,17,17,0.8845737409,0.25
+Nearest-class,kNN,0,59,True,1,30,30,0.790569415,0.25
+Nearest-class,kNN,0,60,True,1,17,17,1.109595049,0.25
+Nearest-class,kNN,0,61,True,1,3,3,0.9747796225,0.25
+Nearest-class,kNN,0,62,True,1,174,174,1.3125,0.25
+Nearest-class,kNN,0,63,True,1,48,48,1.390537216,0.25
+Nearest-class,kNN,0,64,True,1,42,42,1.386317063,0.25
+Nearest-class,kNN,0,65,True,1,2,2,0.65625,0.25
+Nearest-class,kNN,0,66,True,1,6,6,1.293010054,0.25
+Nearest-class,kNN,0,67,True,1,5,5,1.290742277,0.25
+Nearest-class,kNN,0,68,True,1,104,104,1.486922157,0.25
+Nearest-class,kNN,0,69,True,1,20,20,1.3125,0.25
+Nearest-class,kNN,0,70,True,1,3,3,1.0590477,0.25
+Nearest-class,kNN,0,71,True,1,54,54,1.179661631,0.25
+Nearest-class,kNN,0,72,True,1,20,20,1.356408401,0.25
+Nearest-class,kNN,0,73,True,1,6,6,1.359285198,0.25
+Nearest-class,kNN,0,74,True,1,3,3,0.9732757189,0.25
+Nearest-class,kNN,0,75,True,1,4,4,1.082531755,0.25
+Nearest-class,kNN,0,76,True,1,2,2,0.7473912964,0.25
+Nearest-class,kNN,0,77,True,1,25,25,1.034559085,0.25
+Nearest-class,kNN,0,78,True,1,77,77,1.423848219,0.25
+Nearest-class,kNN,0,79,True,1,40,40,1.120215521,0.25
+Nearest-class,kNN,0,80,True,1,10,10,0.9754055647,0.25
+Nearest-class,kNN,0,81,True,1,11,11,1.157516199,0.25
+Nearest-class,kNN,0,82,True,1,1,1,0.3566472566,0.140625
+Nearest-class,kNN,0,83,True,1,84,84,1.566245511,0.25
+Nearest-class,kNN,0,84,True,1,17,17,1.151383339,0.25
+Nearest-class,kNN,0,85,True,1,4,4,1.125,0.25
+Nearest-class,kNN,0,86,True,1,152,152,1.343023059,0.25
+Nearest-class,kNN,0,87,True,0,1830,-1,,
+Nearest-class,kNN,0,88,True,1,26,26,1.142656581,0.25
+Nearest-class,kNN,0,89,True,1,2,2,0.7119241094,0.25
+Nearest-class,kNN,0,90,True,1,19,19,1.302416624,0.25
+Nearest-class,kNN,0,91,True,1,7,7,1.318438944,0.25
+Nearest-class,kNN,0,92,True,1,79,79,1.19334499,0.25
+Nearest-class,kNN,0,93,True,1,10,10,0.9997558296,0.25
+Nearest-class,kNN,0,94,True,1,38,38,1.122284048,0.25
+Nearest-class,kNN,0,95,True,1,11,11,1.313987253,0.25
+Nearest-class,kNN,0,96,True,1,7,7,1.276286116,0.25
+Nearest-class,kNN,0,97,True,1,482,482,1.383496476,0.25
+Nearest-class,kNN,0,98,True,0,1830,-1,,
+Nearest-class,kNN,0,99,True,1,7,7,1.325825215,0.25

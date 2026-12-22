@@ -1,0 +1,9 @@
+model,test_accuracy,test_n,attack_set_accuracy,attack_set_n,attack_set_median_margin,attack_set_margin_above_0.99
+Baseline MLP,0.9755555556,450,1,100,0.999562211,0.76
+SVM,0.9844444444,450,1,100,0.9613404517,0.02
+kNN,0.9777777778,450,1,100,1,0.93
+RF,0.96,450,0.99,100,0.78,0.02
+LogReg,0.9555555556,450,0.98,100,0.9496278319,0.08
+MLP2,0.9755555556,450,1,100,0.999916161,0.86
+Soft-voting ensemble,0.9822222222,450,1,100,0.9340530229,0
+Hard-voting ensemble,0.9777777778,450,1,100,,

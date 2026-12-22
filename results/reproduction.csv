@@ -1,0 +1,55 @@
+run,target,quantity,notebook,this_code,match
+GA,Baseline MLP,asr,0.85,0.85,1
+GA,Baseline MLP,mean_queries,1647.6,1647.6,1
+GA,SVM,asr,1,1,1
+GA,SVM,mean_queries,1699.2,1699.2,1
+GA,kNN,asr,0.3,0.3,1
+GA,kNN,mean_queries,1782,1782,1
+GA,RF,asr,1,1,1
+GA,RF,mean_queries,1719.3,1719.3,1
+GA,LogReg,asr,1,1,1
+GA,LogReg,mean_queries,1662.3,1662.3,1
+GA,MLP2,asr,0.8,0.8,1
+GA,MLP2,mean_queries,1702.2,1702.2,1
+GA,Soft-voting ensemble,asr,0.99,0.99,1
+GA,Soft-voting ensemble,mean_queries,1655.1,1655.1,1
+GP seed 1,Baseline MLP,train_asr,0.683333,0.6833333333,1
+GP seed 1,Baseline MLP,test_asr,0.39,0.39,1
+GP seed 1,Baseline MLP,size,8,8,1
+GP seed 1,Baseline MLP,depth,5,5,1
+GP seed 2,Baseline MLP,train_asr,0.9,0.9,1
+GP seed 2,Baseline MLP,test_asr,0.86,0.86,1
+GP seed 2,Baseline MLP,size,23,23,1
+GP seed 2,Baseline MLP,depth,6,6,1
+GP seed 3,Baseline MLP,train_asr,0.866667,0.8666666667,1
+GP seed 3,Baseline MLP,test_asr,0.86,0.86,1
+GP seed 3,Baseline MLP,size,6,6,1
+GP seed 3,Baseline MLP,depth,5,5,1
+GP seed 4,Baseline MLP,train_asr,0.683333,0.6833333333,1
+GP seed 4,Baseline MLP,test_asr,0.39,0.39,1
+GP seed 4,Baseline MLP,size,3,3,1
+GP seed 4,Baseline MLP,depth,2,2,1
+GP seed 5,Baseline MLP,train_asr,0.7,0.7,1
+GP seed 5,Baseline MLP,test_asr,0.54,0.54,1
+GP seed 5,Baseline MLP,size,8,8,1
+GP seed 5,Baseline MLP,depth,4,4,1
+GP seed 1,Soft-voting ensemble,train_asr,0.4,0.4,1
+GP seed 1,Soft-voting ensemble,test_asr,0.29,0.29,1
+GP seed 1,Soft-voting ensemble,size,8,8,1
+GP seed 1,Soft-voting ensemble,depth,4,4,1
+GP seed 2,Soft-voting ensemble,train_asr,0.216667,0.2166666667,1
+GP seed 2,Soft-voting ensemble,test_asr,0.14,0.14,1
+GP seed 2,Soft-voting ensemble,size,13,13,1
+GP seed 2,Soft-voting ensemble,depth,4,4,1
+GP seed 3,Soft-voting ensemble,train_asr,0.6,0.6,1
+GP seed 3,Soft-voting ensemble,test_asr,0.54,0.54,1
+GP seed 3,Soft-voting ensemble,size,11,11,1
+GP seed 3,Soft-voting ensemble,depth,5,5,1
+GP seed 4,Soft-voting ensemble,train_asr,0.2,0.2,1
+GP seed 4,Soft-voting ensemble,test_asr,0.15,0.15,1
+GP seed 4,Soft-voting ensemble,size,9,9,1
+GP seed 4,Soft-voting ensemble,depth,5,5,1
+GP seed 5,Soft-voting ensemble,train_asr,0.116667,0.1166666667,1
+GP seed 5,Soft-voting ensemble,test_asr,0.04,0.04,1
+GP seed 5,Soft-voting ensemble,size,3,3,1
+GP seed 5,Soft-voting ensemble,depth,2,2,1
