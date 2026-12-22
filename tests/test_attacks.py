@@ -3,9 +3,14 @@ from dataclasses import replace
 import numpy as np
 import pytest
 
-from evoattack.baselines import nearest_class_attack, random_sign_attack, simba_attack
+from evoattack.baselines import (
+    nearest_class_attack,
+    random_sign_attack,
+    simba_attack,
+    simba_shrink_attack,
+)
 from evoattack.config import GAConfig
-from evoattack.ga import ga_attack
+from evoattack.ga import _next_generation, ga_attack
 from evoattack.models import Target
 
 SMALL = GAConfig(pop=8, gens=6, patience=3)
@@ -21,12 +26,14 @@ def run(name, target, X, y, eps, seed=1, ids=None):
         return random_sign_attack(target, X, y, eps, 60, seed, chunk=8, ids=ids)
     if name == "simba":
         return simba_attack(target, X, y, eps, 60, seed, ids=ids)
+    if name == "simba + shrink":
+        return simba_shrink_attack(target, X, y, eps, 60, seed, ids=ids)
     X_train = np.random.default_rng(9).uniform(0, 1, (40, 64))
     y_train = np.arange(40) % 10
     return nearest_class_attack(target, X, y, eps, X_train, y_train, 60)
 
 
-ATTACKS = ["ga", "two-phase ga", "random", "simba", "nearest"]
+ATTACKS = ["ga", "two-phase ga", "random", "simba", "simba + shrink", "nearest"]
 
 
 @pytest.mark.parametrize("attack", ATTACKS)
@@ -58,7 +65,7 @@ def test_deterministic(toy, attack):
     assert np.array_equal(a.queries, b.queries)
 
 
-@pytest.mark.parametrize("attack", ["ga", "two-phase ga", "random", "simba"])
+@pytest.mark.parametrize("attack", ["ga", "two-phase ga", "random", "simba", "simba + shrink"])
 def test_batch_order_does_not_matter(toy, attack):
     model, X, y = toy(2)
     order = np.array([3, 0, 5, 1, 4, 2])
@@ -105,3 +112,78 @@ def test_ga_patience_stops_early(toy):
     assert res.success.any()
     assert res.queries[res.success].max() < 8 * 61
     assert all(len(h) == q // 8 or len(h) == q // 8 - 1 for h, q in zip(res.history, res.queries))
+
+
+@pytest.mark.parametrize("seed", range(3))
+def test_shrink_keeps_simba_successes_and_only_shrinks_them(toy, seed):
+    model, X, y = toy(seed, n=10)
+    simba = simba_attack(Target("toy", model), X, y, 0.25, 200, seed)
+    shrunk = simba_shrink_attack(Target("toy", model), X, y, 0.25, 200, seed)
+    ok = simba.success
+    assert ok.any()
+    assert np.array_equal(shrunk.success, ok)
+    assert np.array_equal(shrunk.first_success_query, simba.first_success_query)
+    assert np.array_equal(shrunk.first_success_l2, simba.first_success_l2, equal_nan=True)
+    before, after = (np.linalg.norm(r.adv - X, axis=1)[ok] for r in (simba, shrunk))
+    assert np.all(after <= before) and after.mean() < 0.9 * before.mean()
+    # a fooled image gets the whole budget, a failed one only what SimBA spent
+    assert np.all(shrunk.queries[ok] == 200)
+    assert np.array_equal(shrunk.queries[~ok], simba.queries[~ok])
+
+
+def test_shrink_tries_one_change_of_eight_pixels_per_query():
+    """Always fooled, so SimBA stops at once and every later batch is one shrink candidate."""
+    seen = []
+
+    def always_fooled(batch):
+        seen.append(batch.copy())
+        p = np.full((len(batch), 10), 0.05)
+        p[:, 1] = 0.55
+        return p
+
+    X = np.full((1, 64), 0.5)
+    res = simba_shrink_attack(Target("t", always_fooled), X, [0], 0.25, 3, 1)
+    assert [len(b) for b in seen] == [1, 1, 1] and res.queries[0] == 3
+    # SimBA kept the clean image (change 0), so the first candidate is noise on 8 pixels only,
+    # and it is not kept because its L2 is not smaller than 0
+    assert (seen[1][0] != 0.5).sum() == 8
+    assert np.array_equal(res.adv, X)
+
+
+def test_patience_is_exact():
+    calls = []
+
+    def fooled_only_first(batch):
+        p = np.full((len(batch), 10), 0.05)
+        p[:, 1 if not calls else 0] = 0.55
+        calls.append(1)
+        return p
+
+    cfg = GAConfig(pop=8, gens=20, patience=3)
+    res = ga_attack(Target("t", fooled_only_first), np.full((1, 64), 0.5), [0], 0.2, cfg, 1)
+    assert res.queries[0] == 8 * (1 + 3)
+
+
+def test_final_check_keeps_gains_too_small_for_the_loop():
+    """With eps far below the loop's 1e-6 threshold, only the final check can improve."""
+    batches = []
+
+    def always_fooled(batch):
+        batches.append(batch.copy())
+        p = np.full((len(batch), 10), 0.05)
+        p[:, 1] = 0.55
+        return p
+
+    X = np.full((1, 64), 0.5)
+    cfg = GAConfig(pop=8, gens=20, patience=3)
+    res = ga_attack(Target("t", always_fooled), X, [0], 1e-8, cfg, 1)
+    smallest = [np.linalg.norm(b - X, axis=1).min() for b in batches]
+    assert len(batches) == 1 + 3 and smallest[-1] < smallest[0]
+    assert np.linalg.norm(res.adv - X) == smallest[-1]
+
+
+def test_elites_are_copied():
+    rng = np.random.default_rng(0)
+    P, fit = rng.uniform(-0.2, 0.2, (8, 64)), np.arange(8)[::-1].astype(float)
+    child = _next_generation(P, fit, rng, 0.2, 0.08, GAConfig(pop=8))
+    assert np.array_equal(child[:2], P[[7, 6]])

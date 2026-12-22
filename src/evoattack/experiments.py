@@ -13,18 +13,26 @@ import numpy as np
 import pandas as pd
 
 from . import gp
-from .baselines import nearest_class_attack, random_sign_attack, simba_attack
+from .baselines import (
+    nearest_class_attack,
+    random_sign_attack,
+    simba_attack,
+    simba_shrink_attack,
+)
 from .config import ExperimentConfig
 from .data import fixed_attack_set, gp_train_set, holdout_set, load_splits
 from .defense import harden
 from .ga import ga_attack
-from .metrics import margin, mcnemar_exact, summarise
+from .metrics import margin, mcnemar_exact, paired_l2, summarise
 from .models import BASELINE, ENSEMBLE, HARD, MEMBER_NAMES, TARGET_NAMES, ModelZoo, Target
 from .result import AttackResult
 
 MAIN_TARGETS = (BASELINE, ENSEMBLE)
 TWO_PHASE = "Two-phase GA"  # the GA with its L2 term off until the first success
+SHRINK = "SimBA + shrink"  # SimBA with the rest of its budget spent on a smaller change
 SEARCH_ATTACKS = ("GA", TWO_PHASE, "Random-sign", "SimBA")
+# SHRINK fools exactly the images SimBA does, so only the experiments that compare L2 run it
+MAIN_ATTACKS = (*SEARCH_ATTACKS, SHRINK)
 SEED_STEP = 100_000  # seed s of an attack starts at base + s * SEED_STEP
 
 NEEDS = {
@@ -76,8 +84,9 @@ class Context:
             return random_sign_attack(
                 target, X, y, eps, cfg.ga.max_queries, seed + 500, chunk=cfg.ga.pop
             )
-        if attack == "SimBA":
-            return simba_attack(target, X, y, eps, cfg.ga.max_queries, seed + 700)
+        if attack in ("SimBA", SHRINK):  # same seed: SHRINK starts from that very SimBA run
+            run = simba_shrink_attack if attack == SHRINK else simba_attack
+            return run(target, X, y, eps, cfg.ga.max_queries, seed + 700)
         raise ValueError(attack)
 
 
@@ -109,6 +118,18 @@ def _paired_row(first, second, **labels) -> dict:
         "only_b": only_b,
         "p_value": p,
     }
+
+
+def _l2_rows(X, results: dict, **labels) -> list[dict]:
+    """L2 of the two-phase GA against SimBA, shrunk and not, on the images both fooled."""
+    first = results[TWO_PHASE]
+    rows = []
+    for other in (SHRINK, "SimBA"):
+        second = results[other]
+        both = first.success & second.success
+        l2 = [np.linalg.norm(r.adv[both] - X[both], axis=1) for r in (first, second)]
+        rows.append({**labels, "a": TWO_PHASE, "b": other} | paired_l2(*l2))
+    return rows
 
 
 def clean(ctx: Context) -> dict:
@@ -166,11 +187,13 @@ def main(ctx: Context) -> dict:
     """The per-image attacks (several seeds) and GP against the baseline and the ensemble."""
     XA, yA = ctx.attack_set
     rows, images, paired, programs, gp_rows, gp_history = [], [], [], {}, [], []
-    adv_sets, first_seed = {}, {}
+    adv_sets, first_seed, l2_paired = {}, {}, []
     for target_name in MAIN_TARGETS:
-        for attack in SEARCH_ATTACKS:
+        results = [{} for _ in range(ctx.cfg.n_seeds)]  # per seed: {attack: result}
+        for attack in MAIN_ATTACKS:
             for s in range(ctx.cfg.n_seeds):
                 res = ctx.attack(attack, ctx.zoo.target(target_name), XA, yA, s)
+                results[s][attack] = res
                 labels = {"attack": attack, "target": target_name, "seed": s}
                 rows.append({**labels, **summarise(XA, res)})
                 images += _image_rows(XA, res, **labels)
@@ -178,6 +201,8 @@ def main(ctx: Context) -> dict:
                     adv_sets[f"{attack}|{target_name}"] = res.adv
                     first_seed[(attack, target_name)] = res.success
                 print(f"main: {attack} vs {target_name} seed {s}: ASR {res.success.mean():.2f}")
+        for s, by_attack in enumerate(results):
+            l2_paired += _l2_rows(XA, by_attack, target=target_name, seed=s)
 
         runs = _run_gp(ctx, target_name)
         gp_rows += [_gp_row(target_name, r) for r in runs]
@@ -245,6 +270,7 @@ def main(ctx: Context) -> dict:
         "main.csv": pd.DataFrame(rows),
         "main_images.csv": pd.DataFrame(images),
         "main_paired.csv": pd.DataFrame(paired),
+        "l2_paired.csv": pd.DataFrame(l2_paired),
         "gp_runs.csv": pd.DataFrame(gp_rows),
         "gp_history.csv": pd.DataFrame(gp_history),
         "best_programs.json": programs,
@@ -434,15 +460,15 @@ def holdout(ctx: Context) -> dict:
     models = (ctx.zoo.baseline, ctx.zoo.ensemble)
     _, _, used = fixed_attack_set(ctx.splits, models, ctx.cfg.n_attack, ctx.cfg.seed)
     X, y, _ = holdout_set(ctx.splits, models, used, ctx.cfg.n_holdout)
-    rows, paired = [], []
+    rows, paired, l2_paired = [], [], []
     for s in range(ctx.cfg.n_seeds):
         results = {}
-        for attack in SEARCH_ATTACKS:
+        for attack in MAIN_ATTACKS:
             results[attack] = ctx.attack(attack, ctx.zoo.target(BASELINE), X, y, s)
             rows.append({"attack": attack, "seed": s} | summarise(X, results[attack]))
             print(f"holdout: {attack} seed {s}: ASR {rows[-1]['asr']:.2f}")
         new = results[TWO_PHASE]
-        for other in ("GA", "Random-sign", "SimBA"):
+        for other in ("GA", "Random-sign", "SimBA", SHRINK):
             old = results[other]
             both = new.success & old.success
             l2 = [np.linalg.norm(r.adv[both] - X[both], axis=1).mean() for r in (new, old)]
@@ -450,7 +476,12 @@ def holdout(ctx: Context) -> dict:
                 _paired_row(new.success, old.success, a=TWO_PHASE, b=other, seed=s)
                 | {"images_both_fooled": int(both.sum()), "l2_a": l2[0], "l2_b": l2[1]}
             )
-    return {"holdout.csv": pd.DataFrame(rows), "holdout_paired.csv": pd.DataFrame(paired)}
+        l2_paired += _l2_rows(X, results, target=BASELINE, seed=s)
+    return {
+        "holdout.csv": pd.DataFrame(rows),
+        "holdout_paired.csv": pd.DataFrame(paired),
+        "holdout_l2_paired.csv": pd.DataFrame(l2_paired),
+    }
 
 
 def knn(ctx: Context) -> dict:

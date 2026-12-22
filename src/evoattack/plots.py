@@ -17,6 +17,7 @@ COLOR = {
     "Two-phase GA": "#123f7a",
     "Random-sign": "#f47230",
     "SimBA": "#00b894",
+    "SimBA + shrink": "#00755e",
     "GP": "#f2a600",
 }
 MARKER = {"GA": "o", "Two-phase GA": "v", "Random-sign": "s", "SimBA": "^", "GP": "D"}
@@ -52,40 +53,57 @@ def _grid(ax, axis="y") -> None:
     ax.set_axisbelow(True)
 
 
+def _n_images(out: Path) -> int:
+    """How many images were attacked, so that titles stay true for any settings."""
+    return int(pd.read_csv(out / "main.csv").n.iloc[0])
+
+
+def _value_bar(ax, pos, value, low, high, **bar) -> None:
+    """A bar with its value written above the whisker from low to high (none if they are equal)."""
+    ax.bar(pos, value, **bar)
+    if high > low:
+        yerr = [[max(value - low, 0)], [max(high - value, 0)]]  # a mean can round past its range
+        ax.errorbar(pos, value, yerr=yerr, color=INK, capsize=3, linewidth=1)
+    ax.annotate(
+        f"{value:.2f}",
+        (pos, max(value, high)),
+        xytext=(0, 3),
+        textcoords="offset points",
+        ha="center",
+        fontsize=8.5,
+    )
+
+
 def attack_success(out: Path, fig_dir: Path) -> None:
+    """Success and size of the change together: an attack can buy one with the other."""
     df = pd.read_csv(out / "main.csv")
-    fig, ax = plt.subplots(figsize=(8.2, 4.2))
-    attacks = ["GA", "Two-phase GA", "Random-sign", "SimBA", "GP"]
-    width = 0.17
+    fig, (top, bottom) = plt.subplots(2, 1, figsize=(9.2, 6.6), sharex=True)
+    attacks = ["GA", "Two-phase GA", "Random-sign", "SimBA", "SimBA + shrink", "GP"]
+    width = 0.15
     for j, attack in enumerate(attacks):
         for x, target in enumerate((BASE, ENS)):
             g = df[(df.attack == attack) & (df.target == target)].sort_values("seed")
-            first = g.iloc[0]
-            pos = x + (j - 2) * width
-            ax.bar(
-                pos,
-                first.asr,
-                width - 0.02,
-                color=COLOR[attack],
-                label=attack if x == 0 else None,
-            )
-            ax.errorbar(
-                pos,
-                first.asr,
-                yerr=[[first.asr - first.ci_low], [first.ci_high - first.asr]],
-                color=INK,
-                capsize=3,
-                linewidth=1,
-            )
-            ax.text(pos, first.ci_high + 0.02, f"{first.asr:.2f}", ha="center", fontsize=9)
-    ax.set_xticks([0, 1], ["Baseline MLP", "Soft-voting ensemble"])
-    ax.tick_params(axis="x", length=0)
-    ax.set_ylim(0, 1.12)
-    ax.set_yticks(np.arange(0, 1.01, 0.2))
-    ax.set_ylabel("share of images fooled")
-    ax.set_title("Attack success on 100 images (one run each, 95% Wilson interval)", pad=28)
-    ax.legend(ncol=5, loc="lower left", bbox_to_anchor=(0, 1.0), columnspacing=1.2)
-    _grid(ax)
+            first, l2 = g.iloc[0], g.mean_l2
+            pos = x + (j - 2.5) * width
+            bar = {"width": width - 0.02, "color": COLOR[attack]}
+            label = attack if x == 0 else None
+            _value_bar(top, pos, first.asr, first.ci_low, first.ci_high, label=label, **bar)
+            _value_bar(bottom, pos, l2.mean(), l2.min(), l2.max(), **bar)
+    top.set_ylim(0, 1.12)
+    top.set_yticks(np.arange(0, 1.01, 0.2))
+    top.set_ylabel("share of images fooled")
+    top.set_title(
+        f"Attack success on {_n_images(out)} images (one run each, 95% Wilson interval)", pad=28
+    )
+    top.legend(ncol=6, loc="lower left", bbox_to_anchor=(0, 1.0), columnspacing=1.0)
+    bottom.set_ylim(0, 1.14 * df[df.target.isin((BASE, ENS))].mean_l2.max())
+    bottom.set_ylabel("L2 of the change")
+    bottom.set_title("Size of the change on images fooled (mean of seeds, whiskers: min to max)")
+    bottom.set_xticks([0, 1], ["Baseline MLP", "Soft-voting ensemble"])
+    for ax in (top, bottom):
+        ax.tick_params(axis="x", length=0)
+        _grid(ax)
+    fig.tight_layout()
     _save(fig, fig_dir / "attack_success.png")
 
 
@@ -157,7 +175,7 @@ def transfer(out: Path, fig_dir: Path) -> None:
     ax.spines[:].set_visible(False)
     ax.set_xlabel("model being tested")
     ax.set_ylabel("adversarial images (attack and the model it was aimed at)")
-    ax.set_title("Transfer: share of the 100 images each model gets wrong")
+    ax.set_title(f"Transfer: share of the {_n_images(out)} images each model gets wrong")
     fig.colorbar(im, ax=ax, fraction=0.03, pad=0.02, label="share wrong")
     _save(fig, fig_dir / "transfer.png")
 

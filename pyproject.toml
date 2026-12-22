@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=68"]
+requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "Genetic algorithm and genetic programming adversarial attacks on digit classifiers"
 readme = "README.md"
 requires-python = ">=3.11"
-license = { text = "MIT" }
+license = "MIT"
 dependencies = ["numpy", "pandas", "scikit-learn", "matplotlib", "threadpoolctl"]
 
 [project.optional-dependencies]

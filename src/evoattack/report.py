@@ -5,9 +5,8 @@ from pathlib import Path
 
 import pandas as pd
 
+from .experiments import MAIN_ATTACKS as PER_IMAGE
 from .models import BASELINE, ENSEMBLE
-
-PER_IMAGE = ("GA", "Two-phase GA", "Random-sign", "SimBA")
 
 
 def _table(header: list[str], rows: list[list[str]]) -> str:
@@ -115,6 +114,35 @@ def paired_table(out: Path) -> str:
     return _table(header, rows)
 
 
+def _l2_table(path: Path) -> str:
+    df = pd.read_csv(path)
+    rows = [
+        [
+            r.target,
+            str(r.seed),
+            r.b,
+            str(r.n),
+            _f(r.l2_a),
+            _f(r.l2_b),
+            str(r.a_smaller),
+            str(r.b_smaller),
+            _p(r.p_value),
+        ]
+        for r in df.itertuples()
+    ]
+    header = ["Target", "Seed", "Two-phase GA against", "Images fooled by both"]
+    header += ["Two-phase L2", "Other L2", "Two-phase smaller", "Other smaller", "Sign test p"]
+    return _table(header, rows)
+
+
+def l2_table(out: Path) -> str:
+    return _l2_table(out / "l2_paired.csv")
+
+
+def holdout_l2_table(out: Path) -> str:
+    return _l2_table(out / "holdout_l2_paired.csv")
+
+
 def gp_table(out: Path) -> str:
     df = pd.read_csv(out / "gp_runs.csv")
     rows = [
@@ -187,6 +215,7 @@ def epsilon_table(out: Path) -> str:
 def budget_table(out: Path) -> str:
     df = pd.read_csv(out / "budget.csv")
     points = [q for q in (30, 90, 300, 900, 1830) if q in set(df.queries)]
+    points = points or sorted(df.queries.unique())[-4:]  # quick runs have none of those
     rows = []
     for (target, attack), g in df.groupby(["target", "attack"], sort=False):
         g = g.set_index("queries")
@@ -333,12 +362,14 @@ SECTIONS = {
     "clean": clean_table,
     "members": members_table,
     "paired": paired_table,
+    "l2": l2_table,
     "gp": gp_table,
     "breakeven": breakeven_table,
     "epsilon": epsilon_table,
     "budget": budget_table,
     "ablation": ablation_table,
     "holdout": holdout_table,
+    "holdout_l2": holdout_l2_table,
     "knn": knn_table,
     "defense": defense_table,
     "reproduction": reproduction_table,

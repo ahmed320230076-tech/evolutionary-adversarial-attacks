@@ -33,11 +33,30 @@ def mcnemar_exact(a, b) -> tuple[int, int, float]:
     """
     a, b = np.asarray(a, dtype=bool), np.asarray(b, dtype=bool)
     only_a, only_b = int((a & ~b).sum()), int((~a & b).sum())
-    n = only_a + only_b
+    return only_a, only_b, sign_test(only_a, only_b)
+
+
+def sign_test(wins_a: int, wins_b: int) -> float:
+    """Exact two-sided p-value that wins for either side are equally likely. Ties are left out."""
+    n = wins_a + wins_b
     if n == 0:
-        return only_a, only_b, 1.0
-    tail = sum(math.comb(n, i) for i in range(min(only_a, only_b) + 1)) / 2**n
-    return only_a, only_b, min(1.0, 2 * tail)
+        return 1.0
+    tail = sum(math.comb(n, i) for i in range(min(wins_a, wins_b) + 1)) / 2**n
+    return min(1.0, 2 * tail)
+
+
+def paired_l2(a, b) -> dict:
+    """Whose change is smaller, image by image. a and b are L2 distances on the same images."""
+    a, b = np.asarray(a, dtype=float), np.asarray(b, dtype=float)
+    a_smaller, b_smaller = int((a < b).sum()), int((b < a).sum())
+    return {
+        "n": len(a),
+        "l2_a": _mean(a),
+        "l2_b": _mean(b),
+        "a_smaller": a_smaller,
+        "b_smaller": b_smaller,
+        "p_value": sign_test(a_smaller, b_smaller),
+    }
 
 
 def _mean(values) -> float:

@@ -4,6 +4,7 @@ A tree is a nested tuple such as ("ADD", ("X",), ("ERC", 0.5)). The calls to ran
 happen in the same order as in the course notebook.
 """
 
+import math
 import random
 import re
 
@@ -114,8 +115,11 @@ def to_text(t) -> str:
 
 
 def from_text(text: str):
-    """Inverse of to_text."""
-    tokens = re.findall(r"[A-Z]+|-?\d+(?:\.\d+)?(?:e-?\d+)?|[(),]", text)
+    """Inverse of to_text. Anything to_text could not have written is an error, never skipped."""
+    token = r"[A-Z]+|-?\d+(?:\.\d+)?(?:e-?\d+)?|[(),]"
+    if re.sub(token, "", text).strip():
+        raise ValueError(f"cannot parse program: {text!r}")
+    tokens = re.findall(token, text)
     pos = 0
 
     def take(expected=None):
@@ -137,7 +141,10 @@ def from_text(text: str):
             return (tok, *children)
         if tok in TERMS and tok != "ERC":
             return (tok,)
-        return ("ERC", float(tok))
+        value = float(tok)
+        if not math.isfinite(value):  # float() also reads words such as NAN and INF
+            raise ValueError(f"cannot parse program: {text!r}")
+        return ("ERC", value)
 
     tree = parse()
     if pos != len(tokens):

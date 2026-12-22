@@ -97,14 +97,20 @@ def main(argv=None) -> None:
             parser.error(f"unknown experiment(s): {', '.join(unknown)}")
         with threadpool_limits(1):  # same numbers whatever the machine's core count
             run(keys, quick_config() if args.quick else ExperimentConfig(), out)
-    elif args.command == "figures":
-        from .plots import make_figures
-
-        make_figures(out)
     else:
-        from .report import write_report
+        if not (out / "main.csv").exists():  # checked first, so nothing is created
+            parser.error(f"no results in {out}; run `evoattack run` first")
+        try:
+            if args.command == "figures":
+                from .plots import make_figures
 
-        write_report(out, args.readme)
+                make_figures(out)
+            else:
+                from .report import write_report
+
+                write_report(out, args.readme)
+        except FileNotFoundError as error:  # only some of the experiments have been run
+            parser.error(f"file not found: {error.filename}; has `evoattack run` finished?")
 
 
 if __name__ == "__main__":

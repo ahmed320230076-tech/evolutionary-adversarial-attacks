@@ -4,7 +4,7 @@ import pytest
 from evoattack.config import GAConfig
 from evoattack.data import fixed_attack_set, gp_train_set, holdout_set
 from evoattack.defense import harden
-from evoattack.metrics import margin, mcnemar_exact, wilson_interval
+from evoattack.metrics import margin, mcnemar_exact, paired_l2, wilson_interval
 from evoattack.models import hard_vote
 
 
@@ -31,6 +31,14 @@ def test_mcnemar_hand_checked():
     assert mcnemar_exact([1, 0], [0, 1])[2] == 1.0
 
 
+def test_paired_l2_counts_wins_and_leaves_out_ties():
+    row = paired_l2([1, 1, 1, 1, 2, 3], [2, 2, 2, 2, 1, 3])
+    assert (row["n"], row["a_smaller"], row["b_smaller"]) == (6, 4, 1)
+    assert row["p_value"] == pytest.approx(2 * (1 + 5) / 32)  # the tie is not counted
+    assert (row["l2_a"], row["l2_b"]) == pytest.approx((1.5, 2.0))
+    assert paired_l2([], [])["p_value"] == 1.0
+
+
 class Fixed:
     def __init__(self, label, probs):
         self.label, self.probs = label, np.array(probs)
@@ -42,11 +50,11 @@ class Fixed:
         return np.tile(self.probs, (len(X), 1))
 
 
-def test_hard_vote_tie_is_broken_by_soft_score():
-    low = [0.0, 0.4, 0.6] + [0.0] * 7
-    high = [0.0, 0.9, 0.1] + [0.0] * 7
-    members = {"a": Fixed(1, high), "b": Fixed(2, low)}  # one vote each, class 1 scores higher
-    assert hard_vote(members, np.zeros((3, 64))).tolist() == [1, 1, 1]
+def test_hard_vote_tie_goes_to_higher_score_not_lower_index():
+    low = [0.0, 0.6, 0.4] + [0.0] * 7
+    high = [0.0, 0.1, 0.9] + [0.0] * 7
+    members = {"a": Fixed(1, low), "b": Fixed(2, high)}  # one vote each, class 2 scores higher
+    assert hard_vote(members, np.zeros((3, 64))).tolist() == [2, 2, 2]
 
 
 def test_ensemble_probabilities_sum_to_one(zoo, splits):
@@ -89,3 +97,12 @@ def test_harden_uses_training_images_only(zoo, splits):
     nearest = [np.abs(splits.Xtr[:20] - a).max(1).min() for a in X_adv]
     assert not nearest or max(nearest) <= 0.25 + 1e-9
     assert np.array_equal(before, zoo.baseline.predict_proba(splits.Xte[:5]))
+
+
+def test_hardening_changes_the_model(zoo, splits):
+    model, X_adv, _, _ = harden(
+        zoo.baseline, splits.Xtr, splits.ytr, 0.25, GAConfig(pop=8, gens=2), n_images=200
+    )
+    assert len(X_adv)
+    before = zoo.baseline.predict_proba(splits.Xte)
+    assert not np.array_equal(model.predict_proba(splits.Xte), before)

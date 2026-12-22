@@ -10,19 +10,21 @@ Generated from the CSV files by `evoattack report`.
 | Baseline MLP | Two-phase GA | 1.00 [0.96, 1.00] | 1.00 (1.00-1.00) | 0.63 | 1.06 | 148 | 1654 |
 | Baseline MLP | Random-sign | 0.93 [0.86, 0.97] | 0.93 (0.91-0.96) | 1.58 | 1.62 | 98 | 231 |
 | Baseline MLP | SimBA | 1.00 [0.96, 1.00] | 1.00 (1.00-1.00) | 1.01 | 1.01 | 33 | 33 |
+| Baseline MLP | SimBA + shrink | 1.00 [0.96, 1.00] | 1.00 (1.00-1.00) | 0.59 | 1.01 | 33 | 1830 |
 | Baseline MLP | GP | 0.86 [0.78, 0.91] | - | 1.65 | 1.65 | 1 | 1 |
 | Soft-voting ensemble | GA | 0.99 [0.95, 1.00] | 0.99 (0.99-1.00) | 0.80 | 1.14 | 350 | 1663 |
 | Soft-voting ensemble | Two-phase GA | 0.98 [0.93, 0.99] | 0.99 (0.98-1.00) | 0.80 | 1.15 | 343 | 1681 |
 | Soft-voting ensemble | Random-sign | 0.68 [0.58, 0.76] | 0.72 (0.68-0.75) | 1.60 | 1.62 | 233 | 696 |
 | Soft-voting ensemble | SimBA | 0.99 [0.95, 1.00] | 0.99 (0.99-1.00) | 1.39 | 1.39 | 53 | 54 |
+| Soft-voting ensemble | SimBA + shrink | 0.99 [0.95, 1.00] | 0.99 (0.99-1.00) | 0.82 | 1.39 | 53 | 1818 |
 | Soft-voting ensemble | GP | 0.54 [0.44, 0.63] | - | 1.62 | 1.62 | 1 | 1 |
 
 ## common
 
-| Target | Images | GA L2 | Two-phase GA L2 | Random-sign L2 | SimBA L2 |
-|---|---|---|---|---|---|
-| Baseline MLP | 84 | 0.58 | 0.58 | 1.57 | 0.97 |
-| Soft-voting ensemble | 68 | 0.68 | 0.67 | 1.60 | 1.24 |
+| Target | Images | GA L2 | Two-phase GA L2 | Random-sign L2 | SimBA L2 | SimBA + shrink L2 |
+|---|---|---|---|---|---|---|
+| Baseline MLP | 84 | 0.58 | 0.58 | 1.57 | 0.97 | 0.53 |
+| Soft-voting ensemble | 68 | 0.68 | 0.67 | 1.60 | 1.24 | 0.64 |
 
 ## clean
 
@@ -65,6 +67,31 @@ Generated from the CSV files by `evoattack report`.
 | both | SimBA on Baseline MLP | SimBA on Soft-voting ensemble | 1.00 | 0.99 | 1 | 0 | 1.000 |
 | both | GP on Baseline MLP | GP on Soft-voting ensemble | 0.86 | 0.54 | 32 | 0 | 4.7e-10 |
 
+## l2
+
+| Target | Seed | Two-phase GA against | Images fooled by both | Two-phase L2 | Other L2 | Two-phase smaller | Other smaller | Sign test p |
+|---|---|---|---|---|---|---|---|---|
+| Baseline MLP | 0 | SimBA + shrink | 100 | 0.63 | 0.59 | 10 | 90 | 3.1e-17 |
+| Baseline MLP | 0 | SimBA | 100 | 0.63 | 1.02 | 100 | 0 | 1.6e-30 |
+| Baseline MLP | 1 | SimBA + shrink | 100 | 0.64 | 0.58 | 13 | 87 | 1.3e-14 |
+| Baseline MLP | 1 | SimBA | 100 | 0.64 | 0.99 | 99 | 1 | 1.6e-28 |
+| Baseline MLP | 2 | SimBA + shrink | 100 | 0.63 | 0.59 | 17 | 83 | 1.3e-11 |
+| Baseline MLP | 2 | SimBA | 100 | 0.63 | 1.01 | 100 | 0 | 1.6e-30 |
+| Baseline MLP | 3 | SimBA + shrink | 100 | 0.63 | 0.59 | 17 | 83 | 1.3e-11 |
+| Baseline MLP | 3 | SimBA | 100 | 0.63 | 1.00 | 98 | 2 | 8.0e-27 |
+| Baseline MLP | 4 | SimBA + shrink | 100 | 0.63 | 0.58 | 11 | 89 | 2.5e-16 |
+| Baseline MLP | 4 | SimBA | 100 | 0.63 | 1.02 | 99 | 1 | 1.6e-28 |
+| Soft-voting ensemble | 0 | SimBA + shrink | 98 | 0.79 | 0.80 | 36 | 62 | 0.011 |
+| Soft-voting ensemble | 0 | SimBA | 98 | 0.79 | 1.37 | 98 | 0 | 6.3e-30 |
+| Soft-voting ensemble | 1 | SimBA + shrink | 98 | 0.79 | 0.81 | 37 | 61 | 0.020 |
+| Soft-voting ensemble | 1 | SimBA | 98 | 0.79 | 1.38 | 98 | 0 | 6.3e-30 |
+| Soft-voting ensemble | 2 | SimBA + shrink | 99 | 0.80 | 0.83 | 45 | 54 | 0.422 |
+| Soft-voting ensemble | 2 | SimBA | 99 | 0.80 | 1.41 | 99 | 0 | 3.2e-30 |
+| Soft-voting ensemble | 3 | SimBA + shrink | 99 | 0.79 | 0.82 | 37 | 62 | 0.015 |
+| Soft-voting ensemble | 3 | SimBA | 99 | 0.79 | 1.39 | 99 | 0 | 3.2e-30 |
+| Soft-voting ensemble | 4 | SimBA + shrink | 99 | 0.80 | 0.80 | 36 | 63 | 0.009 |
+| Soft-voting ensemble | 4 | SimBA | 99 | 0.80 | 1.39 | 99 | 0 | 3.2e-30 |
+
 ## gp
 
 | Target | Seed | Train | Test | Size | Depth | Queries | Chosen |
@@ -93,10 +120,12 @@ Generated from the CSV files by `evoattack report`.
 | Baseline MLP | Two-phase GA | 87 | 278 |
 | Baseline MLP | Random-sign | 623 | 1990 |
 | Baseline MLP | SimBA | 4390 | 14016 |
+| Baseline MLP | SimBA + shrink | 79 | 251 |
 | Soft-voting ensemble | GA | 79 | 265 |
 | Soft-voting ensemble | Two-phase GA | 78 | 262 |
 | Soft-voting ensemble | Random-sign | 189 | 633 |
 | Soft-voting ensemble | SimBA | 2426 | 8113 |
+| Soft-voting ensemble | SimBA + shrink | 72 | 242 |
 
 ## epsilon
 
@@ -146,6 +175,22 @@ Generated from the CSV files by `evoattack report`.
 | Two-phase GA | 339 | 1.000 (1.000-1.000) | - | - | 1661 | - |
 | Random-sign | 339 | 0.932 (0.912-0.941) | 1.57 | 0.59 | 241 | 1.9e-06 |
 | SimBA | 339 | 1.000 (1.000-1.000) | 0.98 | 0.61 | 31 | 1.000 |
+| SimBA + shrink | 339 | 1.000 (1.000-1.000) | 0.57 | 0.61 | 1830 | 1.000 |
+
+## holdout_l2
+
+| Target | Seed | Two-phase GA against | Images fooled by both | Two-phase L2 | Other L2 | Two-phase smaller | Other smaller | Sign test p |
+|---|---|---|---|---|---|---|---|---|
+| Baseline MLP | 0 | SimBA + shrink | 339 | 0.61 | 0.57 | 42 | 297 | 1.9e-48 |
+| Baseline MLP | 0 | SimBA | 339 | 0.61 | 0.99 | 337 | 2 | 1.0e-97 |
+| Baseline MLP | 1 | SimBA + shrink | 339 | 0.61 | 0.57 | 50 | 289 | 5.1e-42 |
+| Baseline MLP | 1 | SimBA | 339 | 0.61 | 0.99 | 339 | 0 | 1.8e-102 |
+| Baseline MLP | 2 | SimBA + shrink | 339 | 0.61 | 0.57 | 43 | 296 | 1.3e-47 |
+| Baseline MLP | 2 | SimBA | 339 | 0.61 | 0.98 | 336 | 3 | 1.2e-95 |
+| Baseline MLP | 3 | SimBA + shrink | 339 | 0.61 | 0.57 | 55 | 284 | 2.4e-38 |
+| Baseline MLP | 3 | SimBA | 339 | 0.61 | 0.98 | 337 | 2 | 1.0e-97 |
+| Baseline MLP | 4 | SimBA + shrink | 339 | 0.62 | 0.57 | 51 | 288 | 2.9e-41 |
+| Baseline MLP | 4 | SimBA | 339 | 0.62 | 0.98 | 336 | 3 | 1.2e-95 |
 
 ## knn
 
