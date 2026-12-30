@@ -1,5 +1,7 @@
 # Evolutionary adversarial attacks
 
+[![tests](../../actions/workflows/ci.yml/badge.svg)](../../actions/workflows/ci.yml)
+
 Small changes to an image can make a classifier read the wrong digit. This project searches for
 those changes without gradients, using a genetic algorithm (GA) and genetic programming (GP), on
 the 8x8 digits that ship with scikit-learn.
@@ -223,4 +225,7 @@ This began as an individual course project. The original notebook is in
 
 ## License
 
-[MIT](LICENSE).
+[MIT](LICENSE) for the code. The digits are [Optical Recognition of Handwritten
+Digits](https://archive.ics.uci.edu/dataset/80/optical+recognition+of+handwritten+digits) by Alpaydin
+and Kaynak from the UCI Machine Learning Repository (CC BY 4.0). Changed copies of some of them are in
+`results/`.
